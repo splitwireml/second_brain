@@ -1,7 +1,7 @@
 ---
 title: Code-First Launch Video Production
 created: 2026-07-12
-updated: 2026-10-07
+updated: 2026-10-24
 type: concept
 tags: [ai-video, video-generation, agent, workflow, coding, content, marketing, product, framework, x-article]
 sources: [raw/articles/xarticle-how-we-made-our-yc-launch-video-in-15-days-with-fa-2075672770483269788.md, raw/articles/xarticle-how-i-make-10k-launch-videos-for-0-with-opus-55-fu-2104446706741825818.md, raw/articles/thread-0xCodila-2107119130239185232.md]
@@ -84,6 +84,7 @@ The source's craft rules are: change shape instead of fading, derive every scene
 - [[agentic-video-hyperframes]]
 - [[viral-launch-system]]
 - [[open-montage]]
+- [[ai-motion-animation-app-demo-toolkit]] — curated renderer, skill, and workflow shortlist for motion graphics and app demos.
 
 
 ## Promotional motion-studio thread (2026-10-05)

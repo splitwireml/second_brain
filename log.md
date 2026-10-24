@@ -4376,3 +4376,10 @@ ed pre-existing issues.
 - Final verification: source slug `xarticle-how-i-make-10k-launch-videos-for-0-with-opus-55-fu-2104446706741825818` is ALREADY; exact raw wrapper/payload byte equality and payload-only SHA-256 passed; exactly one raw destination contains `2104446706741825818`; all touched first-frontmatter source arrays contain `raw/articles/xarticle-how-i-make-10k-launch-videos-for-0-with-opus-55-fu-2104446706741825818.md` exactly once; technical coverage 37/37 has zero missing; current filesystem-derived typed-page count is `1199` (`entities` 565, `concepts` 602, `comparisons` 15, `queries` 17) and matches `index.md`; exact ingest heading occurs once; finalization marker is absent.
 
 - Parent reconciliation: final live filesystem-derived typed-page count is `1199` (entities `565`, concepts `602`, comparisons `15`, queries `17`); index header matches; exact raw wrapper/payload byte equality, SHA-256(source bytes), frontmatter source coverage, and one exact ingest heading were parent-verified.
+
+## [2026-10-24] query | AI motion animation and app demo toolkit
+- Filed [[ai-motion-animation-app-demo-toolkit]]: wiki-derived shortlist of HyperFrames, Remotion, huashu-design, Lottie Creator MCP/motion-design skill, and the HTML/Playwright/FFmpeg workflow; excludes generative-video model recommendations.
+- Read linked wiki sources and checked current official docs for the named products and skill commands.
+- Updated [[code-first-launch-video-production]] with an inbound link and updated date.
+- Added query to index; filesystem-derived typed-page total: 1224.
+- Verification: all raw source paths exist, query metadata and outbound targets resolve, and index plus concept backlink each contain the query exactly once. Wiki lint: touched pages clean; 11 unrelated global issues remain (7 orphans, 2 alias-link reports, log frontmatter, 1 unrelated author field); 0 tag issues.
