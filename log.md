@@ -2,6 +2,237 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-05] ingest | thread-aiishadahir-2124815060581163015
+- Tweet ID: `2124815060581163015`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-11-23/thread-aiishadahir-2124815060581163015.md`.
+- Classification: substantive_local_single_author_religious_thread_with_unverified_attributed_dua_and_repentance_collection.
+- Raw: `raw/articles/thread-aiishadahir-2124815060581163015.md`; complete source preserved byte-for-byte (4322 bytes); SHA-256(source bytes): `3004bc68d1537033149037cbe2255a9bc4d9ff29c88982804289051c76734276`.
+- Typed pages created: `/Users/mali/wiki/concepts/dua.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/aiishadahir.md`, `/Users/mali/wiki/concepts/dua.md`.
+- Summary: Captured the complete local religious thread verbatim, reused the existing aiishadahir entity, and added a reusable Dua collection. Mechanically preserved every post body, Arabic passage, transliteration, translation, numbered item, practice, claim and reference with exact post-level provenance; source-original spelling and numbering are unchanged. Religious efficacy and prophetic attribution remain unverified source claims, with no added moral or medical advice.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | thread-ChaiAndChao5-2124907764740731197
+- Tweet ID: `2124907764740731197`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-11-23/thread-ChaiAndChao5-2124907764740731197.md`.
+- Classification: raw_only_low_context_two_post_reply_thread_unavailable_media.
+- Raw: `raw/articles/thread-ChaiAndChao5-2124907764740731197.md`; complete source preserved byte-for-byte (936 bytes); SHA-256(source bytes): `d5272bb544aa16910f2ce5935902091c12b6784f77ec6efbf7a789be310cb213`.
+- Typed pages created: none.
+- Typed pages touched: none.
+- Summary: Preserved the complete local two-post thread, including original export frontmatter, metadata, source-original dates, shortened URLs, mentions, and both thread IDs. Historic Vids says 'Jensen is officially back'; Chai and Chaos replies 'Yes and ready to rumble'. The locally unavailable media supplies no corroboration or transferable technical topic. Entity and concept coverage were evaluated; no supported author/topic cluster or substantive entity facts warrant typed-page changes. No real person/company news, identity, event, media content or linked destination was inferred.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | post-HumansNoContext-jensen-huang-returning-to-nvidia-httpstcosnhlmyahj-2124889696644002146
+- Tweet ID: `2124889696644002146`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-11-23/post-HumansNoContext-jensen-huang-returning-to-nvidia-httpstcosnhlmyahj-2124889696644002146.md`.
+- Classification: raw_only_low_context_caption_with_unavailable_media.
+- Raw: `raw/articles/post-HumansNoContext-jensen-huang-returning-to-nvidia-httpstcosnhlmyahj-2124889696644002146.md`; complete source preserved byte-for-byte (518 bytes); SHA-256(source bytes): `c1dceb56263d29fdb74bec0332fdc17afe24c76bf720031977dd38225a58b831`.
+- Typed pages created: none.
+- Typed pages touched: none.
+- Summary: Preserved the complete local NO CONTEXT HUMANS export verbatim. The brief Jensen Huang/Nvidia caption and unavailable linked media provide insufficient evidence for entity facts or a transferable concept; no actual return, news event, media content or additional context was inferred.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-claude-seo-second-brain-the-complete-guide-2117194945668714566
+- Tweet ID: `2117194945668714566`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-11-02/xarticle-claude-seo-second-brain-the-complete-guide-2117194945668714566.md`.
+- Classification: substantive_local_x_article_complete_four_layer_seo_memory_setup_with_attributed_truncation_and_hook_test.
+- Raw: `raw/articles/xarticle-claude-seo-second-brain-the-complete-guide-2117194945668714566.md`; complete source preserved byte-for-byte (17340 bytes); SHA-256(source bytes): `8e4e182fe1171251f34fa17ae3c1f1482dd722848750385ea3424e412ef4049e`.
+- Typed pages created: `/Users/mali/wiki/concepts/seo-memory-layout-and-playbooks.md`, `/Users/mali/wiki/concepts/seo-memory-operations-and-guardrails.md`, `/Users/mali/wiki/entities/nicholas-dulait.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/seo-memory-layout-and-playbooks.md`, `/Users/mali/wiki/concepts/seo-memory-operations-and-guardrails.md`, `/Users/mali/wiki/entities/nicholas-dulait.md`, `/Users/mali/wiki/entities/chatseo.md`, `/Users/mali/wiki/concepts/seo.md`, `/Users/mali/wiki/concepts/knowledge-management.md`, `/Users/mali/wiki/concepts/agent-seo-context-and-data.md`.
+- Summary: Preserved the complete local article byte-for-byte, reused ChatSEO and the mature SEO/knowledge/context cluster, added Nicholas Dulait and two bounded technical supplements, and mechanically retained every filesystem/code/setup block plus complete operational sections. Kept the source-specific Claude Code memory design distinct from Paul/Grok/Cowork; preserved all scale, index-load, hook, data-interface, audit and one-company caveats. Malformed metadata URL remains raw-only; literal valid body destination and source-original surrounding typo are unchanged. Claims and reported tests remain attributed, not independently executed or verified.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236
+- Tweet ID: `2116857257245987236`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-11-01/xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236.md`.
+- Classification: substantive_local_x_article_machine_translated_architecture_proposal_with_indicative_synthetic_scheduling_experiments_nonofficial_prototype_and_open_security_memory_boundaries.
+- Raw: `raw/articles/xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236.md`; complete source preserved byte-for-byte (44702 bytes); SHA-256(source bytes): `9dade50ff83c87ab4bdc74a5f44180078bfeb4bfb0636f57f3e4a0e68c9289f3`.
+- Typed pages created: `/Users/mali/wiki/concepts/continuous-router-worker-agents.md`, `/Users/mali/wiki/concepts/event-driven-agent-routing-context.md`, `/Users/mali/wiki/concepts/persistent-agent-runtime-control.md`, `/Users/mali/wiki/concepts/super-agent-scheduling-evidence-boundaries.md`, `/Users/mali/wiki/entities/deepseek-harness.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/continuous-router-worker-agents.md`, `/Users/mali/wiki/concepts/event-driven-agent-routing-context.md`, `/Users/mali/wiki/concepts/persistent-agent-runtime-control.md`, `/Users/mali/wiki/concepts/super-agent-scheduling-evidence-boundaries.md`, `/Users/mali/wiki/entities/deepseek-harness.md`, `/Users/mali/wiki/concepts/multi-agent-orchestration.md`, `/Users/mali/wiki/concepts/model-agnostic-agent-harness.md`, `/Users/mali/wiki/concepts/agent-memory-architecture.md`.
+- Summary: Preserved the complete machine-translated architectural source and all source wording across linked technical supplements, including Router/Worker and model/tool boundaries, event routing/recall/speculation, asynchronous interfaces and channels, cloud/state/BYOM/Watchdog, full experimental prompts/table/metrics, all open problems and exact prototype/feature caveats. Reused mature multi-agent orchestration, model-agnostic harness and agent-memory concepts; created the previously absent central DeepSeek Harness source identity. No external source, absent diagram, implementation or named model/version was inferred.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-the-2027-marketing-playbook-how-to-generate-so-muc-2116534636188729593
+- Tweet ID: `2116534636188729593`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-31/xarticle-the-2027-marketing-playbook-how-to-generate-so-muc-2116534636188729593.md`.
+- Classification: substantive_local_x_article_complete_marketing_playbook_with_literal_frameworks_scripts_case_metrics_and_unverified_platform_economic_claims.
+- Raw: `raw/articles/xarticle-the-2027-marketing-playbook-how-to-generate-so-muc-2116534636188729593.md`; complete source preserved byte-for-byte (55572 bytes); SHA-256(source bytes): `54fe6844c1ea37b8a5bddfc452ff4d68faebf361cda769a009dc9441bd6322b9`.
+- Typed pages created: `/Users/mali/wiki/concepts/demand-generation-and-brand-associations.md`, `/Users/mali/wiki/concepts/content-multiplication-system.md`, `/Users/mali/wiki/concepts/six-ps-copy-thinking.md`, `/Users/mali/wiki/concepts/persuasive-writing-hooks-and-structure.md`, `/Users/mali/wiki/concepts/paid-ad-research-and-market-diagnosis.md`, `/Users/mali/wiki/concepts/paid-ad-creative-testing-and-economics.md`, `/Users/mali/wiki/entities/jay-yang.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/demand-generation-and-brand-associations.md`, `/Users/mali/wiki/concepts/content-multiplication-system.md`, `/Users/mali/wiki/concepts/six-ps-copy-thinking.md`, `/Users/mali/wiki/concepts/persuasive-writing-hooks-and-structure.md`, `/Users/mali/wiki/concepts/paid-ad-research-and-market-diagnosis.md`, `/Users/mali/wiki/concepts/paid-ad-creative-testing-and-economics.md`, `/Users/mali/wiki/entities/jay-yang.md`, `/Users/mali/wiki/entities/content-strategy.md`, `/Users/mali/wiki/concepts/distribution.md`, `/Users/mali/wiki/concepts/personal-brand-establishment.md`, `/Users/mali/wiki/concepts/four-layer-b2b-funnel.md`, `/Users/mali/wiki/concepts/meta-ad-funnel-architectures.md`.
+- Summary: Preserved the complete local marketing playbook and mechanically retained every body section, quotation, prompt, script, example and numeric rule in workflow-domain supplements. Added the missing exact-handle Jay Yang author entity and reused the mature distribution, content, personal-brand, B2B-demand and Meta-funnel hubs. Retained distinct CPL/LTGP/AOV metrics, one-CTA versus variation interfaces, hypothetical health/income copy, five awareness and five sophistication stages, source-original examples and all evidence limits; no source commands, external destinations or adjacent implementations were executed or inferred.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575
+- Tweet ID: `2115810173830750575`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-29/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md`.
+- Classification: substantive_local_x_article_complete_five_skill_ai_income_guide_with_literal_context_and_learning_prompts_unverified_research_and_illustrative_agent_trial.
+- Raw: `raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md`; complete source preserved byte-for-byte (14644 bytes); SHA-256(source bytes): `3714707ab4074c32d44192fdf7ee2bccad78abca2571f801da9fb05bd2d7cf8a`.
+- Typed pages created: `/Users/mali/wiki/entities/notkvtwts.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/ai-productivity.md`, `/Users/mali/wiki/concepts/ai-workflow-setup-service.md`, `/Users/mali/wiki/concepts/ai-business-models-2026.md`, `/Users/mali/wiki/concepts/execution-over-consumption.md`, `/Users/mali/wiki/entities/notkvtwts.md`.
+- Summary: Preserved the full AI-income article and reused mature AI Business Models 2026, AI Productivity, AI Workflow Setup Service and Execution Over Consumption. Added the exact KV/@notkvtwts author entity; retained all five skill frameworks, three selection gates, four skill-stack choices, complete literal prompts, four-week action plan, weekly adjustment, Monday agent schedule, trial/human gates and attributed tool/research/economic details. Research and payoff claims remain source-described and the schedule illustrative; no unavailable continuation or implementation was inferred.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-how-i-built-the-most-ai-pilled-company-in-the-worl-2115623382721126826
+- Tweet ID: `2115623382721126826`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-29/xarticle-how-i-built-the-most-ai-pilled-company-in-the-worl-2115623382721126826.md`.
+- Classification: substantive_local_x_article_complete_founder_case_study_production_agent_fleet_architecture_with_unverified_metrics_and_model_anecdotes.
+- Raw: `raw/articles/xarticle-how-i-built-the-most-ai-pilled-company-in-the-worl-2115623382721126826.md`; complete source preserved byte-for-byte (21995 bytes); SHA-256(source bytes): `a83d016e347741c8c5fa00f21b41645a16d7ab2c5941e4350f8837ea7850edf8`.
+- Typed pages created: `/Users/mali/wiki/entities/jsnnsa.md`, `/Users/mali/wiki/entities/spawn.md`, `/Users/mali/wiki/concepts/production-agent-fleets.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/jsnnsa.md`, `/Users/mali/wiki/entities/spawn.md`, `/Users/mali/wiki/concepts/production-agent-fleets.md`, `/Users/mali/wiki/concepts/multi-agent-orchestration.md`, `/Users/mali/wiki/concepts/agent-teams.md`.
+- Summary: Captured the full local Spawn article, added the central author/company entities and a production-fleet technical supplement, and reused the mature orchestration/team concepts. Preserved durable identity versus unspecified environment persistence, shared-state coordination, all workflow interfaces, metrics, model judgments, recovery anecdotes, exact human prompts and original date/staffing tensions. Claims remain founder-attributed; no unavailable charts, implementation or external corroboration were invented.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | article-kinetic-film-launch-films-in-code-made-with-scenar-2115809258105115074
+- Tweet ID: `2115809258105115074`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-29/article-kinetic-film-launch-films-in-code-made-with-scenar-2115809258105115074.md`.
+- Classification: substantive_local_external_article_complete_code_authored_film_workflow_with_source_reported_render_checks_and_uninspected_linked_skill.
+- Raw: `raw/articles/article-kinetic-film-launch-films-in-code-made-with-scenar-2115809258105115074.md`; complete source preserved byte-for-byte (7639 bytes); SHA-256(source bytes): `99332aaab1d362a43cfedacbed8c6b19415cc93367076f047a97ef2a285abed8`.
+- Typed pages created: `/Users/mali/wiki/concepts/beat-synchronized-code-film-rendering.md`, `/Users/mali/wiki/entities/scenario.md`, `/Users/mali/wiki/entities/kinetic-film.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/code-first-launch-video-production.md`, `/Users/mali/wiki/concepts/beat-synchronized-code-film-rendering.md`, `/Users/mali/wiki/entities/scenario.md`, `/Users/mali/wiki/entities/kinetic-film.md`.
+- Summary: Preserved the complete local Kinetic Film external article and citation tweet; reused Code-First Launch Video Production, created its bounded beat-synchronized technical supplement and the central Scenario/Kinetic Film entities. Mechanically retained all thirteen block mechanisms and illustration assets, skill ZIP/MCP/login setup block and full citation instructions. Kept Scenario-generated score/sound kit and the demonstration's reused audio separate from code-authored motion; retained all numeric checks, dependencies, credit pricing boundary and uninspected-artifact limitations.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | post-Teknium-meshy-plugin-for-hermes-agent-going-well-full-mcp--2112456282062065690
+- Tweet ID: `2112456282062065690`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-20/post-Teknium-meshy-plugin-for-hermes-agent-going-well-full-mcp--2112456282062065690.md`.
+- Classification: substantive_local_short_post_product_plugin_progress_announcement_planned_launch_unverified.
+- Raw: `raw/articles/post-Teknium-meshy-plugin-for-hermes-agent-going-well-full-mcp--2112456282062065690.md`; complete source preserved byte-for-byte (785 bytes); SHA-256(source bytes): `adc6500a4d59255cc128129ab0afd00b2290b57e20c6ef9c7b6157acf99e5bed`.
+- Typed pages created: `/Users/mali/wiki/entities/teknium.md`, `/Users/mali/wiki/entities/meshy.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/teknium.md`, `/Users/mali/wiki/entities/meshy.md`, `/Users/mali/wiki/entities/hermes-agent.md`, `/Users/mali/wiki/concepts/hermes-tool-plugin-architecture.md`.
+- Summary: Preserved the complete local Meshy announcement mechanically; added its previously absent central product and creator, reused Hermes Agent and Hermes Tool and Plugin Architecture, and retained MCP + Skill, rendered models in chat, status-bar credits and model-gallery interfaces. The hopeful next-day launch remains a source-date plan, not a release claim; unavailable media and implementation details were not inferred.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-where-to-begin-with-ai-transformation-2112287872615387215
+- Tweet ID: `2112287872615387215`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-19/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md`.
+- Classification: substantive_local_x_article_complete_department_led_enterprise_transformation_framework_with_unverified_external_reports_and_anonymous_case_study.
+- Raw: `raw/articles/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md`; complete source preserved byte-for-byte (17123 bytes); SHA-256(source bytes): `f8bd46edb1a65a81ecb165cb2e824ad79d65851a8f00338236eeb8d256fd63f8`.
+- Typed pages created: none.
+- Typed pages touched: `/Users/mali/wiki/concepts/enterprise-ai-failure-modes.md`, `/Users/mali/wiki/entities/vas.md`, `/Users/mali/wiki/entities/varick-agents.md`, `/Users/mali/wiki/concepts/enterprise-ai-readiness-gap.md`, `/Users/mali/wiki/concepts/company-brain.md`.
+- Summary: Preserved the complete local article and reused Vas, Varick Agents, Enterprise AI Failure Modes, Enterprise AI Readiness Gap and Company Brain. Retained the full diagnostic and transformation framework, named organizations and interfaces, numeric claims, full CIO quotation, rollout gates, source tensions and evidence boundaries. Quoted reports and anonymous outcomes remain source-described; no external verification or inferred implementation.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-how-i-turn-any-question-into-a-machine-you-can-run-2111831136171151589
+- Tweet ID: `2111831136171151589`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-18/xarticle-how-i-turn-any-question-into-a-machine-you-can-run-2111831136171151589.md`.
+- Classification: substantive_local_x_article_complete_ten_prompt_interactive_explanation_skill_workflow.
+- Raw: `raw/articles/xarticle-how-i-turn-any-question-into-a-machine-you-can-run-2111831136171151589.md`; complete source preserved byte-for-byte (12108 bytes); SHA-256(source bytes): `a16d1ea462aa4bc8d8d59b6ace5aa3681bd71aa5713afc2909ed600e46b44a18`.
+- Typed pages created: `/Users/mali/wiki/concepts/model-driven-interactive-explanations.md`, `/Users/mali/wiki/entities/elvar-official.md`, `/Users/mali/wiki/entities/anatomy.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/anatomy.md`, `/Users/mali/wiki/entities/elvar-official.md`, `/Users/mali/wiki/concepts/model-driven-interactive-explanations.md`, `/Users/mali/wiki/concepts/html-as-agent-output-format.md`, `/Users/mali/wiki/concepts/skill-based-agent-architecture.md`.
+- Summary: Preserved the complete local article and all ten full prompts plus both setup commands mechanically. Added the missing exact-handle Elvar and central Anatomy entities, reused the mature HTML-output and skill-architecture concepts, and filed the complete model-driven explanation contract as one bounded technical supplement. All model numbers, interactions, visual and critic checks, deterministic video/audio, parallel isolation, site publishing and slider constraints remain source-attributed; no source command, build, link or unavailable demonstration was executed or fetched.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232
+- Tweet ID: `2111753928031531232`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-18/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md`.
+- Classification: substantive_local_short_post_harness_refinement_announcement_with_unavailable_repository_benchmarks_and_quoted_article.
+- Raw: `raw/articles/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md`; complete source preserved byte-for-byte (2428 bytes); SHA-256(source bytes): `f27114dc80ece1453a31882dfa3b6d39f89c47fb3c36ecec9ddcff34825b0fe3`.
+- Typed pages created: `/Users/mali/wiki/entities/harness-squared.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/harness-squared.md`, `/Users/mali/wiki/entities/akshay-pachaar.md`, `/Users/mali/wiki/concepts/model-agnostic-agent-harness.md`, `/Users/mali/wiki/concepts/continual-learning-for-agents.md`, `/Users/mali/wiki/entities/opik.md`.
+- Summary: Preserved the complete Harness² post mechanically; created its central product entity and reused the existing author, model-agnostic harness, continual-learning and Opik cluster. Retained named components/models/tools, candidate comparison, cross-task note handoff, wide/deep search, qualitative benchmark claims and the separate production-repair reference. No unavailable repository, image, benchmark or quoted-article details were inferred.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-top-20-opus-55-prompts-for-seo-geo-the-only-stack--2111449839242248310
+- Tweet ID: `2111449839242248310`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-17/xarticle-top-20-opus-55-prompts-for-seo-geo-the-only-stack--2111449839242248310.md`.
+- Classification: substantive_local_x_article_complete_twenty_prompt_seo_geo_library.
+- Raw: `raw/articles/xarticle-top-20-opus-55-prompts-for-seo-geo-the-only-stack--2111449839242248310.md`; complete source preserved byte-for-byte (52283 bytes); SHA-256(source bytes): `ed445c15d25803b2e838669e419bc79e3567587809c404a56d7b6fa0426a87b4`.
+- Typed pages created: `/Users/mali/wiki/concepts/agent-seo-context-and-data.md`, `/Users/mali/wiki/concepts/agent-seo-opportunity-selection.md`, `/Users/mali/wiki/concepts/agent-seo-page-production.md`, `/Users/mali/wiki/concepts/agent-seo-publishing-and-links.md`, `/Users/mali/wiki/concepts/agent-seo-citation-outreach.md`, `/Users/mali/wiki/concepts/agent-seo-review-loop.md`, `/Users/mali/wiki/entities/paul-vengeons.md`, `/Users/mali/wiki/entities/chatseo.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/agent-seo-context-and-data.md`, `/Users/mali/wiki/concepts/agent-seo-opportunity-selection.md`, `/Users/mali/wiki/concepts/agent-seo-page-production.md`, `/Users/mali/wiki/concepts/agent-seo-publishing-and-links.md`, `/Users/mali/wiki/concepts/agent-seo-citation-outreach.md`, `/Users/mali/wiki/concepts/agent-seo-review-loop.md`, `/Users/mali/wiki/entities/paul-vengeons.md`, `/Users/mali/wiki/entities/chatseo.md`, `/Users/mali/wiki/concepts/seo.md`, `/Users/mali/wiki/concepts/llm-seo.md`, `/Users/mali/wiki/concepts/programmatic-seo.md`.
+- Summary: Preserved the complete local article byte-for-byte and all twenty full prompts, business context, execution checks, weekly plan and valid literal body destinations mechanically. Reused the SEO, LLM SEO and Programmatic SEO cluster; added the previously absent central author/product and workflow-domain supplements. Local-folder/Code-tab/ChatSEO MCP mechanics remain separate from Cowork/Grok stacks. Source model, algorithm, delay, outcome and commercial claims remain attributed; malformed metadata URLs remain raw-only.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-generative-ui-101-how-to-build-live-interfaces-wit-2111457056452665697
+- Tweet ID: `2111457056452665697`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-17/xarticle-generative-ui-101-how-to-build-live-interfaces-wit-2111457056452665697.md`.
+- Classification: substantive_local_x_article_sponsored_controlled_generative_ui_setup_and_observational_model_comparison.
+- Raw: `raw/articles/xarticle-generative-ui-101-how-to-build-live-interfaces-wit-2111457056452665697.md`; complete source preserved byte-for-byte (8608 bytes); SHA-256(source bytes): `011c9e344c03761b8fbaf5388600c4296cbfd43e383e1917d116ec2f558577da`.
+- Typed pages created: `/Users/mali/wiki/entities/openui.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/exm7777.md`, `/Users/mali/wiki/concepts/generative-ui.md`, `/Users/mali/wiki/entities/openui.md`.
+- Summary: Preserved the full local sponsored article; reused Machina and Generative UI and added the central OpenUI framework entity. Retained all literal setup/launch/key instructions, configuration names, interface and streaming boundaries, six models, test customizations, refund fixture, three runs, source destinations and benchmark limitations. No missing test prompts, schemas, code, protocols or visual results were invented; source claims remain attributed.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-how-to-build-anything-with-grok-bot-full-course-2111125320590074017
+- Tweet ID: `2111125320590074017`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-16/xarticle-how-to-build-anything-with-grok-bot-full-course-2111125320590074017.md`.
+- Classification: substantive_local_x_article_full_grok_bot_product_build_course_with_incomplete_scout_instruction_and_unsupplied_addon_ceo_details.
+- Raw: `raw/articles/xarticle-how-to-build-anything-with-grok-bot-full-course-2111125320590074017.md`; complete source preserved byte-for-byte (35456 bytes); SHA-256(source bytes): `e3a6b432b763cc9633c6a806ea52dec9d960079b64b4be453103323bccc26eed`.
+- Typed pages created: `/Users/mali/wiki/entities/grok-bot.md`, `/Users/mali/wiki/concepts/agent-product-discovery-prompts.md`, `/Users/mali/wiki/concepts/agent-authorized-behavior-investigation.md`, `/Users/mali/wiki/concepts/agent-product-strategy-gates.md`, `/Users/mali/wiki/concepts/clean-room-agent-product-build.md`, `/Users/mali/wiki/concepts/scheduled-agent-build-loops.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/grok-bot.md`, `/Users/mali/wiki/concepts/agent-product-discovery-prompts.md`, `/Users/mali/wiki/concepts/agent-authorized-behavior-investigation.md`, `/Users/mali/wiki/concepts/agent-product-strategy-gates.md`, `/Users/mali/wiki/concepts/clean-room-agent-product-build.md`, `/Users/mali/wiki/concepts/scheduled-agent-build-loops.md`, `/Users/mali/wiki/entities/av1dlive.md`, `/Users/mali/wiki/concepts/multi-agent-orchestration.md`, `/Users/mali/wiki/concepts/ai-assisted-reverse-engineering.md`.
+- Summary: Preserved the complete local Grok Bot course and every fenced prompt/command mechanically; reused Avid, Multi-Agent Orchestration and AI-Assisted Reverse Engineering, with runtime and responsibility-bounded technical supplements. Retained nine roles, public core-template destinations, research/strategy/clean-room build contracts, REA setup distinctions, legal and human gates, routines, evidence limits and source timing/routing inconsistencies. Advertised add-ons, CEO instruction and truncated Scout continuation were not invented.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | post-francescoinweb3-how-i-make-videos-with-claude-in-5-steps-most-ai-v-2111190424647782538
+- Tweet ID: `2111190424647782538`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-16/post-francescoinweb3-how-i-make-videos-with-claude-in-5-steps-most-ai-v-2111190424647782538.md`.
+- Classification: substantive_short_local_post_five_step_file_handoff_workflow_unavailable_article.
+- Raw: `raw/articles/post-francescoinweb3-how-i-make-videos-with-claude-in-5-steps-most-ai-v-2111190424647782538.md`; complete source preserved byte-for-byte (1729 bytes); SHA-256(source bytes): `a73fea03073476f5181e1e992206b049909423ea5af289e8b233e8c88493cac4`.
+- Typed pages created: `/Users/mali/wiki/entities/francescoinweb3.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/francescoinweb3.md`, `/Users/mali/wiki/concepts/code-first-launch-video-production.md`.
+- Summary: Preserved the complete five-step local post mechanically and reused the mature code-first video concept; added the exact-handle creator. Retained all six named artifacts, five stage handoffs plus shipment, story constraints, illustrative direction, still/data/reference checks, approval gate and attributed repeatability claims. The full setup, prompt, 10 open-source skills and example implementation are unavailable; no adjacent source toolchain is inferred.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | post-Voxyz_ai-give-opus-55-one-url-and-it-can-search-𝟱𝟮-𝗺𝗶𝗹𝗹𝗶𝗼𝗻--2111140116572049485
+- Tweet ID: `2111140116572049485`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-16/post-Voxyz_ai-give-opus-55-one-url-and-it-can-search-𝟱𝟮-𝗺𝗶𝗹𝗹𝗶𝗼𝗻--2111140116572049485.md`.
+- Classification: substantive_short_local_post_audio_search_prompt_with_unavailable_earlier_prompt.
+- Raw: `raw/articles/post-Voxyz_ai-give-opus-55-one-url-and-it-can-search-𝟱𝟮-𝗺𝗶𝗹𝗹𝗶𝗼𝗻--2111140116572049485.md`; complete source preserved byte-for-byte (1615 bytes); SHA-256(source bytes): `68718e52d15eb70212d460dfa2ecaf8c07e173e01759be1260b333f8394c3984`.
+- Typed pages created: `/Users/mali/wiki/concepts/audio-asset-search-and-sound-design.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/voxyz_ai.md`, `/Users/mali/wiki/concepts/audio-asset-search-and-sound-design.md`.
+- Summary: Preserved the complete local short post and exact Openverse instruction; created a reusable audio asset retrieval/sound-design concept and updated Vox. Catalog counts, licensing filters, no-key/free access, anonymous limits and editing/prompt capability remain source claims; the earlier prompt and shortened-link destination remain unavailable.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | post-0xMorlex-spacexai-engineer-lauren-made-all-54-of-her-skills-2111071792500490393
+- Tweet ID: `2111071792500490393`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-16/post-0xMorlex-spacexai-engineer-lauren-made-all-54-of-her-skills-2111071792500490393.md`.
+- Classification: substantive_short_local_post_partial_skill_inventory_unavailable_image.
+- Raw: `raw/articles/post-0xMorlex-spacexai-engineer-lauren-made-all-54-of-her-skills-2111071792500490393.md`; complete source preserved byte-for-byte (967 bytes); SHA-256(source bytes): `dd2e0ba2727887684cf41924341630d922aaad617fc111baf5a7c163aa1ee1ce`.
+- Typed pages created: `/Users/mali/wiki/entities/0xmorlex.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/0xmorlex.md`, `/Users/mali/wiki/concepts/skill-based-agent-architecture.md`.
+- Summary: Preserved the complete short local post and reused Skill-Based Agent Architecture for its role-based public skill-library excerpt. The literal visible skill inventory and command remain intact; Lauren/SpaceXAI affiliation, public availability and Grok Bot one-click installation are Morlex claims. The unavailable image supplies no remaining skill names, principle texts or installation implementation.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-how-to-turn-opus-55-into-your-personal-reverse-eng-2109623079429460478
+- Tweet ID: `2109623079429460478`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-10-12/xarticle-how-to-turn-opus-55-into-your-personal-reverse-eng-2109623079429460478.md`.
+- Classification: substantive_local_x_article_authorized_reverse_engineering_setup_guide.
+- Raw: `raw/articles/xarticle-how-to-turn-opus-55-into-your-personal-reverse-eng-2109623079429460478.md`; complete source preserved byte-for-byte (12599 bytes); SHA-256(source bytes): `03927f85cd1ab18e8ebf01c7a97998d9d38a364d52c6cf4a919b9ef3cf1efead`.
+- Typed pages created: `/Users/mali/wiki/entities/rea.md`, `/Users/mali/wiki/concepts/ai-assisted-reverse-engineering.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/zodchiii.md`, `/Users/mali/wiki/entities/rea.md`, `/Users/mali/wiki/concepts/ai-assisted-reverse-engineering.md`.
+- Summary: Preserved the complete local article and updated the existing creator, adding the central REA product and a reusable reverse-engineering concept. Mechanically retained every fenced setup/configuration/prompt block and literal follow-up questions; distinguished Opus 5.5, Claude Code, MCP bridges, backends and workflow skills, all six stages, cache/turnaround claims, redaction, permission weaknesses, static versus runtime analysis, rename review and evidence limits. Source claims remain attributed; no source code, setup commands, links or demos were executed or fetched.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
+## [2026-12-05] ingest | xarticle-how-60-days-of-posting-content-can-change-your-lif-2087548852173721792
+- Tweet ID: `2087548852173721792`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-08-12/xarticle-how-60-days-of-posting-content-can-change-your-lif-2087548852173721792.md`.
+- Classification: substantive_local_x_article_complete_creator_content_framework.
+- Raw: `raw/articles/xarticle-how-60-days-of-posting-content-can-change-your-lif-2087548852173721792.md`; complete source preserved byte-for-byte (14252 bytes); SHA-256(source bytes): `7854494abafc000453ad76f3f42fb6b5655291de339f899e064a3d2d8bb846c3`.
+- Typed pages created: `/Users/mali/wiki/entities/0xhvdes.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/personal-brand-establishment.md`, `/Users/mali/wiki/entities/content-strategy.md`, `/Users/mali/wiki/entities/0xhvdes.md`.
+- Summary: Preserved the full local article byte-for-byte; created the exact-handle author and reused mature personal-brand and content-strategy concepts. Preserved all foundation stages, economic claims, weekly actions, note-taking alternatives, repurposing counts, source quotations and inconsistent 60/88/69-day horizons as attributed advice.
+- Local-source boundary: only frozen local exports used; no Bird/X/API/web access, shortened-link resolution, source command execution, or inferred image/article continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256(source bytes), frontmatter sources, valid wikilinks, source-specific technical checklist and unique catalog/log entries checked; current live typed-page count 1274 matches index.md.
+- Lint: AST parse passed; touched files clean; global wiki retains unrelated pre-existing issues.
+
 ## [2026-10-07] ingest | xarticle-how-to-stop-working-in-the-next-10-years-the-compl-2107846605999063322
 - Tweet ID: `2107846605999063322`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-10-07/2026-10-07/xarticle-how-to-stop-working-in-the-next-10-years-the-compl-2107846605999063322.md`.
 - Classification: substantive local X Article; new immutable raw, new exact-handle author entity, two existing concept updates.

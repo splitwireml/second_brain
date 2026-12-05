@@ -1,10 +1,10 @@
 ---
 title: Opik
 created: 2026-09-22
-updated: 2026-09-22
+updated: 2026-12-05
 type: entity
 tags: [product, open-source, evaluation, observability]
-sources: [raw/articles/xarticle-build-a-jev-judge-2102087107410002345.md]
+sources: [raw/articles/xarticle-build-a-jev-judge-2102087107410002345.md, raw/articles/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md]
 ---
 
 # Opik
@@ -26,6 +26,10 @@ The repository path is `patchy631/jev-as-judge`. Its offline demonstration comma
 ## Evidence boundary
 
 This local source describes an integration workflow; it supplies no independent Opik benchmark, deployment configuration, retention policy, schema, pricing, or security assessment. Its claims about TypeSafe/Jev latency, cost, and quality remain source-described and must be validated against representative, domain-reviewed labeled traces before production use.
+
+## 2026-10-18 production-repair reference
+
+In a separate short post about [[harness-squared]], [[akshay-pachaar]] says **@Cometml's Opik (open-source)** closes a production-agent repair loop from **a failing trace to a proposed fix to a regression test** that prevents the same failure recurring, instead of waiting for a person to debug the trace manually. He says an earlier piece walks through it and is quoted below, but that quoted piece is not included in the supplied local export. This preserves the named workflow as his claim, not an exercised integration, proof of repair, or additional capability inferred from the Jev adapter above. No fix-generation mechanism, test implementation, configuration, approval/rollback policy, or Harness² integration is provided by this post. See [[continual-learning-for-agents]] for the distinct harness-improvement patterns.^[raw/articles/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md]
 
 ## Related
 

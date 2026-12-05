@@ -1,10 +1,10 @@
 ---
 title: AI Productivity
 created: 2026-05-31
-updated: 2026-10-07
+updated: 2026-12-05
 type: concept
 tags: [agent, workflow, ai, automation, productivity, speech, memory, self-improvement]
-sources: [raw/articles/xarticle-how-to-stop-working-in-the-next-10-years-the-compl-2107846605999063322.md]
+sources: [raw/articles/xarticle-how-to-stop-working-in-the-next-10-years-the-compl-2107846605999063322.md, raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
 ---
 
 # AI Productivity
@@ -63,3 +63,83 @@ The **“Ban the interface”** section criticizes fixed interfaces built for ot
 - [[automation]] — task automation
 - [[hermes-agent]] — AI productivity tool
 - [[workflow]] — productivity workflows
+
+## KV: workflow design and reusable context (2026-10-29)
+
+[[notkvtwts]] connects productivity to paid professional judgment: audit the existing work, automate a bounded drafting layer, measure before/after time, and preserve the human selection/correction layer. The source separates reusable instructions from autonomous execution; Projects in Claude, custom GPTs in ChatGPT and Gems in Gemini are alternative instructions-box surfaces, not one integrated stack. Its complete setup is retained below, including examples, question/option limits and correction-to-rule feedback. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+This is the productivity foundation of [[ai-business-models-2026]] and the measured delivery loop in [[ai-workflow-setup-service]], not a claim that a saved prompt installs tools or learns automatically. The author says the user adds each suggested rule; the one-month improvement and 80%/20% split remain advice/claims rather than measured benchmarks. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+#### 1: AI Workflow Design
+
+AI workflow design means taking the work you already do and doing it with AI. It's the safest skill on this list, because you build on experience you already have. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+Let's say you're a marketer. AI can write 50 ads in a minute, and honestly, anyone can do that now. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+What's rare is knowing which 3 ads are worth testing, why the other 47 won't work, and what the results mean. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+AI can do maybe 80% of the work, super fast. The last 20% is choosing the best version, fixing it and catching mistakes. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+This last 20% needs your experience, and it's exactly what people pay for. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+How to start: ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- write down every task you do in a normal week ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- split your tasks into 3 groups: AI can do it alone, AI drafts and you fix, AI can't help yet ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- for each task in the middle group, set up an AI assistant (skill 2 shows you how) ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- time each task before and after you start using AI ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- write down what changed, like "this task used to take me 4 hours, now it takes 1" ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+Most people skip this last step, and I get it, it feels boring. But your notes show you where AI really helps, and they prove you can do the same for other people too. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+#### 2: Context Engineering
+
+Most people start every AI chat from zero. They explain who they are and what they want again and again, and get a different result every time. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+Context engineering means setting AI up once, so it already knows your work before you type anything. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+You can do this with Projects in Claude, custom GPTs in ChatGPT or Gems in Gemini. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+Paste this setup into the instructions box of your Project, GPT or Gem. It works for any kind of work, like writing, design, data or code: ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+```
+ROLE
+You are my [job, e.g. "brand designer", "sales assistant",
+"data analyst"] for [my business or my work]. You've done this
+for years and you're picky about quality.
+
+WHAT WE'RE WORKING ON
+[the business or project, who it's for, what makes it different]
+
+WHO THE WORK IS FOR
+[the customers or viewers: what they like, what they hate,
+what they already know]
+
+WHAT GOOD LOOKS LIKE
+[upload 3-5 of your best examples: texts, designs, screenshots, reports]
+What makes them good: [e.g. "simple layouts with one bold color",
+"short sentences, no jargon", "every number has a source"]
+
+RULES
+- always: [e.g. "use our brand colors", "write in British English"]
+- never: [e.g. "a stock photo look", "made-up numbers"]
+
+HOW TO WORK WITH ME
+- if my request is unclear, ask up to 3 questions before you start
+- give me [2-3 options / one finished version] unless I say otherwise
+- check everything against these rules and fix what doesn't fit
+  before you show it to me
+- when I correct you, suggest a new rule I can add here, so the
+  same mistake doesn't happen again
+```
+^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+The last rule in the setup is the most important one, by far. Every time you correct the AI, it suggests a new rule, and you add the rule to the setup. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+Give it a month, and it's kinda scary how close the AI gets to doing the work the way you would. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+Context engineering also makes every other skill on this list easier. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]

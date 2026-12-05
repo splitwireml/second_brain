@@ -1,10 +1,10 @@
 ---
 title: Hermes Agent
 created: 2026-04-27
-updated: 2026-08-10
+updated: 2026-12-05
 type: entity
 tags: [agent, ai-agent, nous-research, open-source, research]
-sources: [raw/articles/rohit-solo-founder-stack-2026-2047699770308014406.md, raw/articles/xarticle-the-10-hermes-agent-settings-most-users-never-find-2062720923942228205.md, raw/articles/xarticle-make-money-with-ai-agents-on-reddit-full-guide-2086455451429060984.md]
+sources: [raw/articles/rohit-solo-founder-stack-2026-2047699770308014406.md, raw/articles/xarticle-the-10-hermes-agent-settings-most-users-never-find-2062720923942228205.md, raw/articles/xarticle-make-money-with-ai-agents-on-reddit-full-guide-2086455451429060984.md, raw/articles/post-Teknium-meshy-plugin-for-hermes-agent-going-well-full-mcp--2112456282062065690.md]
 ---
 
 # Hermes Agent
@@ -40,3 +40,7 @@ Chris's local X Article describes Hermes as the scheduled layer for a Reddit res
 - [[hermes-agent-v0-13-tenacity-release]]
 - [[hermes-agent-use-cases-2026]]
 - [[hermes-agent-24-7-automation-patterns]]
+
+## Meshy plugin progress announcement (2026-10-20)
+
+[[teknium]] described a [[meshy]] plugin with “full MCP &amp; Skill” and desktop app integration: rendered models in chat, credits on the status bar, and a gallery of all models the user has made. The source's “Hopefully releasing tomorrow :)” is a hopeful planned October 21, 2026 launch relative to the October 20 post, not evidence of a completed release. See [[hermes-tool-plugin-architecture]] for the complete post and bounded MCP + Skill + desktop presentation synthesis; no installation/API details are supplied. ^[raw/articles/post-Teknium-meshy-plugin-for-hermes-agent-going-well-full-mcp--2112456282062065690.md]

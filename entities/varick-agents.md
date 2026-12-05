@@ -1,10 +1,10 @@
 ---
 title: Varick Agents
 created: 2026-05-03
-updated: 2026-07-09
+updated: 2026-12-05
 type: entity
 tags: [company, agent, ai-company, enterprise]
-sources: [raw/articles/if-ai-is-so-great-why-isnt-it-working-varick-2026-04-30.md, raw/articles/xarticle-httpstco4itbcdfjck-2059397823674958265.md, raw/articles/xarticle-how-to-become-an-applied-ai-engineer-2074519552277336571.md]
+sources: [raw/articles/if-ai-is-so-great-why-isnt-it-working-varick-2026-04-30.md, raw/articles/xarticle-httpstco4itbcdfjck-2059397823674958265.md, raw/articles/xarticle-how-to-become-an-applied-ai-engineer-2074519552277336571.md, raw/articles/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md]
 ---
 
 # Varick Agents
@@ -73,3 +73,9 @@ A May 26 bookmark for [[varick-agents]] failed to export locally, so the wiki ke
 - [[agent-teams]] — multi-agent collaboration; Varick's orchestration layer relates to agent team architecture
 - [[enterprise-ai-failure-modes]] — the failure taxonomy Varick's April article helped popularize in the wiki
 - [[minimax-m27]] — open-weight model with agentic capabilities
+
+## October 2026 department-led deployment account
+
+[[vas]], identifying himself as Varick's CEO, describes a pod of operators and engineers starting with department-level discovery, agreeing figures with the CFO and building agents over existing systems rather than forcing a migration or new employee login. The offered scope runs from strategy and training through process mapping/reengineering, agent build/deployment and optimization/expansion. He claims about 4 weeks per agent from build to production, around 40% of projects in the office of the CFO and 25% in Sales operations; these are provider claims, not independently checked delivery statistics. ^[raw/articles/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md]
+
+[[enterprise-ai-failure-modes]] contains the full three-state diagnosis, seven-step transformation framework and anonymous global-distribution case. The article reports a 20-day close becoming 8 days and 700 monthly AP exceptions becoming fewer than 50 after 4 months (also described as 16 weeks), with 3 human steps remaining from 20 finance steps plus escalated exceptions. Those process outcomes do not establish realized headcount savings, ROI or causal experimental evidence. The company-brain handoff to later departments is covered in [[company-brain]]; no named model, integration API or storage implementation is supplied. ^[raw/articles/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md]

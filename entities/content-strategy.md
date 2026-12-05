@@ -1,10 +1,10 @@
 ---
 title: content-strategy
 created: 2026-05-10
-updated: 2026-08-04
+updated: 2026-12-05
 type: concept
 tags: [content, content-strategy, marketing]
-sources: [raw/articles/thread-gurnoor__-2075063658523312256.md, raw/articles/xarticle-how-to-maximize-your-content-output-across-all-soc-2079228257401184282.md, raw/articles/xarticle-6-proven-ways-to-hook-your-reader-in-the-first-5-s-2079548773962047945.md, raw/articles/xarticle-how-i-built-a-viral-youtube-channel-from-zero-usin-2079148684697391164.md, raw/articles/xarticle-how-i-built-my-ai-research-engine-full-system-2080742426763723104.md, raw/articles/xarticle-how-to-turn-a-blank-page-into-a-finished-draft-in--2081358806408106390.md, raw/articles/xarticle-creating-content-is-gasoline-for-your-career-its-t-2084253831127576705.md]
+sources: [raw/articles/thread-gurnoor__-2075063658523312256.md, raw/articles/xarticle-how-to-maximize-your-content-output-across-all-soc-2079228257401184282.md, raw/articles/xarticle-6-proven-ways-to-hook-your-reader-in-the-first-5-s-2079548773962047945.md, raw/articles/xarticle-how-i-built-a-viral-youtube-channel-from-zero-usin-2079148684697391164.md, raw/articles/xarticle-how-i-built-my-ai-research-engine-full-system-2080742426763723104.md, raw/articles/xarticle-how-to-turn-a-blank-page-into-a-finished-draft-in--2081358806408106390.md, raw/articles/xarticle-creating-content-is-gasoline-for-your-career-its-t-2084253831127576705.md, raw/articles/xarticle-how-60-days-of-posting-content-can-change-your-lif-2087548852173721792.md, raw/articles/xarticle-the-2027-marketing-playbook-how-to-generate-so-muc-2116534636188729593.md]
 related_entity: [[gurnoor]]
 ---
 
@@ -70,3 +70,113 @@ This connects [[content-strategy]] to the evidence and routing discipline of [[r
 - [[chatgpt-seo-ranking]] — ChatGPT SEO approach that incorporates content strategy
 - [[intentional-relationship-building]] — Dan Martell's framework that uses content as an inbound engine
 - [[gurnoor]] — source author discussing entertainment-led ecommerce creative
+
+## Hades: manual content machine and repurposing loop (2026-08-12)
+
+[[0xhvdes]] adds an explicit operating cadence to [[personal-brand-establishment]]: Month 1 establishes destination, audience, positioning, market patterns, evergreen onboarding resources, ecosystem routing, a follow reason, and an opportunity map; Month 2 applies the weekly checklist below. The source's title says 60 days, introductory roadmap 88 days, and closing challenge 69 days; none has been silently normalized. ^[raw/articles/xarticle-how-60-days-of-posting-content-can-change-your-lif-2087548852173721792.md]
+
+The weekly handoff is experience/research/conversations → immediate idea capture → valuable posts and one evergreen resource → network conversations and cross-platform distribution → top/worst-post and hook review → further ideas and rewritten formats. The checklist's **20+** new ideas and the capture section's **20-30** ideas per week are retained as separate source wordings, not converted into a new target. The 80/20 guidance assigns 80% to consuming, researching, talking to people, building, and gaining experience, rather than 80% to content production. It gives no timesheet or precise rule for the remaining time. ^[raw/articles/xarticle-how-60-days-of-posting-content-can-change-your-lif-2087548852173721792.md]
+
+The capture surfaces are **Notion, Apple Notes, Google Docs, Obsidian**—alternatives selected by what the creator will actually open daily, not an integrated automation stack. Capture triggers are reading an article, watching a podcast, solving a problem, an interesting conversation, and seeing a good hook. Distribution includes another platform plus newsletter / Telegram, and the explicit loop transforms one article into 1 Article, 10 tweets, 5 LinkedIn posts, 1 newsletter, 10 reply ideas and 5 short posts. Repeated ideas are meant to build association with the creator; the source says people may need to hear an idea ten different times. ^[raw/articles/xarticle-how-60-days-of-posting-content-can-change-your-lif-2087548852173721792.md]
+
+### Complete Month 2 checklist, operating rules and closing challenge (verbatim)
+
+The following plaintext block mechanically preserves every nonempty line of the source's Month 2 through its conclusion; only empty separator lines are omitted. It is the exact source-specific checklist and challenge, not a second generic posting framework. ^[raw/articles/xarticle-how-60-days-of-posting-content-can-change-your-lif-2087548852173721792.md]
+
+```text
+Now that you've built the foundation, it's finally time to start creating. But before writing your first 100 posts, I want you to follow one simple rule.
+Don't rely on motivation. Build a system. Here's the weekly checklist I'd follow if I had to build a personal brand from scratch today.
+# Weekly Checklist
+Complete this every week.
+Content:
+- Save 20+ new content ideas
+- Publish 5-7 high-quality posts
+- Write one evergreen resource (guide, framework, roadmap, case study…)
+Learning
+- Analyze 20 posts from creators in your niche
+- Read 5-10 articles related to your industry
+- Learn one new skill you can immediately apply
+Network
+- Meet one new person
+- Send 5-10 thoughtful DMs
+- Leave 50-100 valuable replies
+Improvement
+- Analyze your top-performing post
+- Analyze your worst-performing post
+- Save 10 hooks you found interesting
+- Rewrite 5 successful posts in your own style
+Distribution
+- Share your best content on another platform
+- Update your newsletter / Telegram if needed
+- Repurpose one old post into a new format
+This checklist looks simple.
+Most people won't complete it even once. The creators who consistently do it for months are usually the ones everyone calls "lucky."
+# 1. Build Your Idea Capture System
+The biggest creators don't have better ideas. They just lose fewer of them. Your brain is for generating ideas, not storing them.
+Every time you:
+- read an article
+- watch a podcast
+- solve a problem
+- have an interesting conversation
+- see a great hook
+…save it immediately. Use Notion, Apple Notes, Google Docs, Obsidian, whatever you'll actually open every day. Aim for 20-30 new ideas every week. After a few months, you'll never run out of things to write about.
+# 2. The 80/20 Rule
+Don't spend 80% of your time creating content. Spend 80% consuming, researching, talking to people, building things, and gaining experience.
+Content is simply documenting what you're already learning.
+The easiest way to sound interesting is to do interesting things.
+## 3. Create Content Loops
+One of the biggest mistakes creators make is thinking every new post needs a brand-new idea.
+It doesn't.
+The best creators squeeze as much value as possible out of every piece of content they create.
+For example, one article can become:
+- 1 Article
+- 10 tweets
+- 5 LinkedIn posts
+- 1 newsletter
+- 10 reply ideas
+- 5 short posts
+What does it give you?
+Instead of constantly chasing new ideas, you're building a system where one piece of content keeps generating new content.
+This doesn't just save time.
+It helps you repeat the same ideas in different formats, which is exactly how people remember you.
+Remember:
+People rarely need to hear your idea once. They need to hear it ten different times before they associate it with your name.
+## One Last Challenge
+Don't try to complete this roadmap in one weekend. Complete it over the next 69 days. Don't optimize for:
+- followers
+- likes
+- impressions
+- viral posts
+Optimize for consistency.
+If you complete the weekly checklist every week for the next 69 days, you'll be in a completely different position than you are today.
+Maybe not because one post went viral. But because you've built a system that keeps working long after you hit Publish.
+Now here's what I actually want you to take away from all of this.
+Don't try to change your life overnight. Just complete the roadmap. Don't overthink every post, don't wait for the perfect idea, don't compare yourself to creators who’ve been doing this for years. Just keep showing up.
+The people you look up to today weren't born with great writing skills or huge audiences. They simply kept publishing while everyone else kept waiting.
+A year from now, you probably won't remember most of the posts you published. But you'll remember the opportunities they created.
+A new client. A new job. A new co-founder. A new investor. A new friend.A new product. That's why you build a personal brand.
+Wish you big results in the next 69 days ❤️
+```
+
+### Source quotations (mechanically extracted)
+
+Every double-quoted body phrase is retained literally, including punctuation inside the quoted examples. These are the source's advice/examples, not model prompts or measured findings. ^[raw/articles/xarticle-how-60-days-of-posting-content-can-change-your-lif-2087548852173721792.md]
+
+- "Just start posting"
+- "someone who posts about marketing."
+- "the marketer building AI workflows."
+- "the founder documenting every product launch."
+- "the designer obsessed with SaaS UX."
+- "I post about marketing."
+- "I simplify AI for marketers,"
+- "I document building my startup,"
+- "I share real growth experiments with data."
+- "lucky."
+
+### Evidence and implementation boundary
+
+The guide opposes random viral bets and endless pre-publication overthinking; it recommends reusable infrastructure and consistency instead. The weekly DM/reply counts are source-prescribed networking activity, not a verified response-rate or client-acquisition result. The source supplies no automation, API, schema, scheduling command, publishing permission model, analytics attribution procedure, or observed completion/outcome dataset. No named note-taking app, Telegram/Discord destination, or LinkedIn/X surface was configured or tested here. See [[personal-brand-establishment]] for the complete foundation, economic claims and their limits. ^[raw/articles/xarticle-how-60-days-of-posting-content-can-change-your-lif-2087548852173721792.md]
+
+## Jay Yang: angle validation and copy contracts
+
+[[jay-yang]] adds an organic-first path: the [[content-multiplication-system]] saves above-average X posts in a four-field Hall of Fame, then applies repost (90 days), platform-native repurpose and idea/format remix. Drafting uses [[six-ps-copy-thinking]] and [[persuasive-writing-hooks-and-structure]]; winners become paid hooks, not automatically proven ad conversions. Full literal examples and constraints are in the linked workflow supplements. ^[raw/articles/xarticle-the-2027-marketing-playbook-how-to-generate-so-muc-2116534636188729593.md]

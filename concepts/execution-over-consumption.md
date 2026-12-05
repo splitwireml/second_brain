@@ -1,10 +1,10 @@
 ---
 title: Execution Over Consumption
 created: 2026-07-12
-updated: 2026-09-24
+updated: 2026-12-05
 type: concept
 tags: [method, productivity, monetization, business-models, learning]
-sources: [raw/articles/xarticle-you-can-either-spend-the-next-6-months-scrolling-a-2075940287130824945.md, raw/articles/xarticle-how-to-remember-everything-you-read-stop-trying-2081415714636996844.md, raw/articles/xarticle-the-fastest-way-to-learn-a-skill-that-makes-you-mo-2102426156699918496.md]
+sources: [raw/articles/xarticle-you-can-either-spend-the-next-6-months-scrolling-a-2075940287130824945.md, raw/articles/xarticle-how-to-remember-everything-you-read-stop-trying-2081415714636996844.md, raw/articles/xarticle-the-fastest-way-to-learn-a-skill-that-makes-you-mo-2102426156699918496.md, raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
 related_entity: [[whotfiszackk]]
 author: [[whotfiszackk]]
 ---
@@ -85,3 +85,96 @@ The related [[faceless-digital-product-portfolio]] shows the same principle in a
 - [[reddit-problem-to-digital-product-system]] — a concrete research-to-product workflow.
 - [[manual-first-validation]] — validate manually before automating.
 - [[distribution]] — execution still needs a route to buyers.
+
+## KV: 30-day project and adaptive learning plan (2026-10-29)
+
+[[notkvtwts]] extends this mature project-first loop with one paid skill, one real problem, a four-week artifact/use/measurement/offer sequence, and a saved weekly coaching conversation. It complements Biscuit's seven-day sample loop rather than replacing it: the source separately advises **at least 3 months** before deciding whether the approach works. [[ai-business-models-2026]] preserves the five skill lanes and pair-selection rules; [[ai-productivity]] preserves the assistant context setup. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+The complete plan and literal prompt follow. The learning contract requires current skill/tool inventory (including source examples ChatGPT, Claude, Notion and Figma), goal, horizon, weekly hours, budget and preferred medium; seven outputs; up to five clarification questions; honest resource uncertainty; and weekly updates. It is a request for a plan, not evidence that a model produced verified resources or earned money. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+#### Your 30-Day Action Plan
+
+- week 1: pick ONE skill and one real problem you want to solve with it ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- week 2: build the first version, like an AI assistant, an agent or a simple app ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- week 3: use it on real work and write down how much time it saves you ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- week 4: share how you built it, and offer it to 3 people who could use it ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+A few tips: ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- don't get attached to one tool, because tools change every few months ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- learn by solving real problems, courses alone won't get you there (trust me) ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- someone with two of these skills is much harder to replace ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- give it at least 3 months before you decide if it's working ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+I could make this list very long, but you get the point. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+### The AI Learning Plan Prompt
+
+Once you've picked a skill, this prompt builds a learning plan around what you already know. Fill in the brackets, paste the prompt into your AI and answer its questions: ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+```
+I want to get really good at [the skill] so I can [your goal, e.g.
+"get a better-paid job", "sell AI agents to small businesses",
+"launch my own product"] within [time, e.g. 3 months].
+
+WHERE I AM NOW
+- what I do now: [your job or studies]
+- how I use AI today: [e.g. "ChatGPT every day for writing and research,
+  never built an automation"]
+- what I already know about this skill: [be specific]
+- tools I already use: [e.g. Claude, Notion, Figma]
+- time I can spend: [hours per week]
+- budget for courses and tools: [amount, or "free only"]
+- how I learn best: [videos / reading / building projects]
+
+Act as an expert who uses [the skill] for paid work every day and has
+trained a lot of people to do the same.
+
+Build me a learning plan with:
+
+1. The few parts of this skill that give most of the results
+2. A week-by-week plan for [time], with what to learn and one real
+   project to build each week
+3. The best resources for each week (name real courses, channels or
+   docs, and tell me if you're not sure something exists)
+4. 3 portfolio projects that prove I have this skill, from easy to hard
+5. The mistakes people at my level usually make, and how to avoid them
+6. How I'll know I'm ready: what I should be able to do by the end
+7. How people make money with this skill: who pays for it, what they
+   pay for, and how I can find my first paying client or job
+
+RULES
+- skip the basics I already know, start from where I am
+- be honest about what's hard and how long things really take
+- everything has to fit my time and budget
+
+Before you start, ask me up to 5 questions about anything that's unclear.
+After that, I'll tell you every week what I did, and you'll adjust the plan.
+```
+^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+Save the chat and come back to it every week. It's honestly like having a personal teacher who always knows where you are. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+Okay, quick recap: ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- everyone uses AI now, so the money goes to people who make AI do real work others pay for ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- AI workflow design: do your own work with AI, and show people the time you saved ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- context engineering: set AI up once, and let every correction make it better ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- AI automation and agents: build agents that do boring work for businesses ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- AI-assisted development: turn simple AI-built apps into apps people use every day ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- content and distribution: share what you build, so people know and trust you ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+- pick 1 or 2 skills, follow the 30-day plan, and use the prompt to plan the rest ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+You don't need to know what the world will look like in 5 years. You just need one skill people pay for, and AI to make you better at it. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]

@@ -1,10 +1,10 @@
 ---
 title: Skill-Based Agent Architecture
 created: 2026-05-31
-updated: 2026-07-16
+updated: 2026-12-05
 type: concept
 tags: [agent, workflow, agent-tool, architecture, skills]
-sources: [raw/articles/xarticle-the-anatomy-of-a-claude-skill-how-a-40-line-markdo-2057763612341723572.md, raw/articles/xarticle-gradient-descent-for-skillmd-files-sounds-interest-2059113412278227328.md, raw/articles/xarticle-the-dark-arts-of-skill-engineering-2077114326985687525.md]
+sources: [raw/articles/xarticle-the-anatomy-of-a-claude-skill-how-a-40-line-markdo-2057763612341723572.md, raw/articles/xarticle-gradient-descent-for-skillmd-files-sounds-interest-2059113412278227328.md, raw/articles/xarticle-the-dark-arts-of-skill-engineering-2077114326985687525.md, raw/articles/post-0xMorlex-spacexai-engineer-lauren-made-all-54-of-her-skills-2111071792500490393.md, raw/articles/xarticle-how-i-turn-any-question-into-a-machine-you-can-run-2111831136171151589.md]
 ---
 
 # Skill-Based Agent Architecture
@@ -57,6 +57,29 @@ Finally, gates must be explicit enough for the weakest model the skill intends t
 - Skills should be patched like living infrastructure, not treated as static prompts.
 - The hard problem in self-improving skill systems is still verification for open-ended tasks like writing, design, and strategy.
 
+## Public skill libraries: visible roles versus unavailable implementations
+
+[[0xmorlex]]'s October 16, 2026 post provides a short role-based skill-library example: starting, building, reviewing, understanding and writing skills, alongside decision-level principles. Morlex calls Lauren a “SpaceXAI engineer” and claims all 54 skills are public and can be added to Grok Bot “in one click.” These are source-attributed affiliation, availability and runtime claims, not verified implementation or compatibility evidence. The complete visible post is preserved below; `/poteto-mode` is the source's exact spelling, not a corrected or executed command.^[raw/articles/post-0xMorlex-spacexai-engineer-lauren-made-all-54-of-her-skills-2111071792500490393.md]
+
+```text
+SpaceXAI engineer, Lauren made all 54 of her skills public, and now you can add them to Grok Bot in one click
+
+absolutely amazing...
+
+the full list is in the image:
+
+·  3 to start: /poteto-mode runs everything else
+·  8 to build: arena, swarm, architect, blast-radius
+·  6 to review: interrogate, no-comments, verification
+·  8 to understand: how, why, teach, bro
+·  5 to write: unslop, technical-writing
+·  24 principles her agents read before every decision
+
+save the list, then add it to your Grok Bot
+```
+
+The advertised sequence is to save the list, then add it to Grok Bot; `/poteto-mode` is described as running everything else, and 24 principles are said to be read before every decision. The source lists category counts but names only some skills in each category. It says the full list is in an image; no image is present in the local export, so the remaining skills and principle texts cannot be recovered from this source. Preserve the advertised 54 and the category/principle counts as written rather than assuming their accounting relationship. No skill files, repository, installation command, import interface, parameters, review algorithm, orchestration mechanics or actual execution results are supplied; the other sources' harness implementations must not be projected onto this collection.^[raw/articles/post-0xMorlex-spacexai-engineer-lauren-made-all-54-of-her-skills-2111071792500490393.md]
+
 ## Related
 
 - [[agent-skills-framework]]
@@ -67,3 +90,9 @@ Finally, gates must be explicit enough for the weakest model the skill intends t
 - [[impeccable]]
 - [[model-agnostic-agent-harness]]
 - [[loop-engineering]]
+
+## Specialized artifact skills: model-driven explanation machines
+
+[[elvar-official]] describes [[anatomy]] by **wheresryan22** as a Claude Code skill with **8 bundled example machines**, **MIT licence**, **free/no dependencies**, while separately requiring Claude Code, **Node.js 22.20 or newer**, Google Chrome, and video-only ffmpeg/Python 3. These are source claims, not a code/licence/dependency audit. Its value as reusable procedure is the concrete contract: pure model before drawing, one model for all displayed values, ordered live-step gating, cutaway and one big idea, followed by headless stills and temporal jump checks rather than self-approval alone. ^[raw/articles/xarticle-how-i-turn-any-question-into-a-machine-you-can-run-2111831136171151589.md]
+
+[[model-driven-interactive-explanations]] preserves the ten full prompts and all output/interaction constraints, including `window.seek(t)`/`?render` deterministic recording and one-agent-per-machine folder isolation with **no shared-file edits** and **self-checked stills before reporting**. Those are this source's authoring/verification rules, not inferred skill internals or a borrowed multi-agent framework. No source command was executed; installation and all reported validation/performance results remain untested here. ^[raw/articles/xarticle-how-i-turn-any-question-into-a-machine-you-can-run-2111831136171151589.md]

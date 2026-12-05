@@ -1,10 +1,10 @@
 ---
 title: Knowledge Management
 created: 2026-05-31
-updated: 2026-07-28
+updated: 2026-12-05
 type: concept
 tags: [memory, knowledge-management, pkm, productivity, second-brain]
-sources: [raw/articles/xarticle-how-to-remember-everything-you-read-stop-trying-2081415714636996844.md]
+sources: [raw/articles/xarticle-how-to-remember-everything-you-read-stop-trying-2081415714636996844.md, raw/articles/xarticle-claude-seo-second-brain-the-complete-guide-2117194945668714566.md]
 ---
 
 # Knowledge Management
@@ -40,3 +40,11 @@ AI should remove friction rather than articulate the creator's beliefs: ask for 
 - [[second-brain]] — personal KM systems
 - obsidian — popular KM tool
 - [[rag]] — KM for AI systems
+
+## Knowledge placement by load timing: SEO working memory (November 2, 2026)
+
+[[nicholas-dulait]]'s source makes knowledge placement operational: humans write the always-loaded map and conditional rules, procedures live in relevant/invoked skills, and Claude writes the per-repository correction diary. [[seo-memory-layout-and-playbooks]] preserves the exact filesystem and templates; [[seo-memory-operations-and-guardrails]] preserves setup, launch/on-demand/compaction load order, audit and enforcement boundaries. This is a plain-Markdown Claude Code/site-folder system, not an Obsidian/MCP vault-installation recipe or evidence that every context sentence is enforced.
+
+Reported scale is a 128-line map, 17 skills and 171 auto-memory files, including 63 corrections. The index loads at most its first 200 lines or 25KB, whichever comes first, according to the source; its 213-line/32.5KB incident reportedly lost 52 lines. One line per index entry, detail in topic files and monthly size checks are its remediation. The exact loss is preserved without reconstructing an absent diagnostic. Search Console remains the performance score, and hard prohibitions require a tool-blocking hook rather than polite memory prose. The author limits the case to one company and says monthly site work may need only a 30-line CLAUDE.md.
+
+^[raw/articles/xarticle-claude-seo-second-brain-the-complete-guide-2117194945668714566.md]

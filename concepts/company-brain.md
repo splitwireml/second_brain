@@ -1,10 +1,10 @@
 ---
 title: Company Brain
 created: 2026-05-03
-updated: 2026-07-24
+updated: 2026-12-05
 type: concept
 tags: [agent, ai-agent, memory, enterprise-ai, knowledge-management]
-sources: [raw/articles/xarticle-ashwingop-2052777467732283817.md, raw/articles/company-brain-part-4-action-memory-ashwingop-2026-05-04.md, raw/articles/company-brain-part-3-interaction-memory-ashwingop-2026-05-03.md, raw/articles/xarticle-why-were-buzzing-2080056638820450400.md]
+sources: [raw/articles/xarticle-ashwingop-2052777467732283817.md, raw/articles/company-brain-part-4-action-memory-ashwingop-2026-05-04.md, raw/articles/company-brain-part-3-interaction-memory-ashwingop-2026-05-03.md, raw/articles/xarticle-why-were-buzzing-2080056638820450400.md, raw/articles/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md]
 related_entity: [[sentra]]
 author: [[ashwin-gopinath]]
 ---
@@ -73,3 +73,9 @@ Without action memory, the company keeps paying the coordination tax: the same e
 - [[mcp]] — related Model Context Protocol for tool access (contrasted with Company Brain as maintained state)
 - [[buzz]] — concrete shared-workspace example
 - [[social-ai]] — people-and-agents network framing
+
+## Varick's October 2026 cross-department handoff
+
+In a separate provider account, [[vas]] of [[varick-agents]] says to persist everything agents learn about a company in a company brain while redesigning a department, so work in a second department starts with that knowledge. The surrounding workflow builds mostly deterministic code on existing systems, using a model only for unpredictable input: a new invoice layout or general-ledger coding based on the previous 1,000 invoices. Employees should not migrate or log into a new system. ^[raw/articles/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md]
+
+This source supplies a reuse requirement, not a storage schema, permission/concurrency design, named model/version, integration API, maintained-state implementation or evidence of a Sentra connection. Do not merge Varick's generic term with Ashwin Gopinath's specific factual/interaction/action/semantic architecture as if they were one deployed stack. [[enterprise-ai-failure-modes]] retains the complete discovery-to-shadow-mode-to-expansion sequence; [[enterprise-ai-readiness-gap]] distinguishes organizational legibility from delaying transformation until data is perfect. ^[raw/articles/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md]

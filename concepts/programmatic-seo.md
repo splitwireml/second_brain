@@ -1,10 +1,10 @@
 ---
 title: Programmatic SEO
 created: 2026-04-13
-updated: 2026-04-14
+updated: 2026-12-05
 type: concept
 tags: [marketing, seo]
-sources: [raw/articles/denohawari-programmatic-seo.md]
+sources: [raw/articles/denohawari-programmatic-seo.md, raw/articles/xarticle-top-20-opus-55-prompts-for-seo-geo-the-only-stack--2111449839242248310.md]
 author: [[denohawari]]
 ---
 
@@ -120,3 +120,11 @@ From [[denohawari]]'s playbook — each pattern is a replicable page structure:
 
 - [[denohawari]]'s original thread: https://x.com/denohawari/status/2043276162701369683
 - Raw: `raw/articles/denohawari-programmatic-seo.md`
+
+## Human-reference and low-volume publishing variant (Paul Vengeons, October 17, 2026)
+
+[[paul-vengeons]]’s library builds one perfect category page with human review before duplication: select authority-feasible buy/compare categories, save the live-SERP brief to `briefs/[keyword].md`, capture a liked owned page as `templates/seo-page.html`, enforce `site-context.md` and `seo-process.md`, and stop after each first-page step for review. [[agent-seo-page-production]] retains all exact template and draft prompts; [[agent-seo-opportunity-selection]] keeps his complete category patterns and thresholds. This adds an explicit human-originality gate to the template-replication concept. ^[raw/articles/xarticle-top-20-opus-55-prompts-for-seo-geo-the-only-stack--2111449839242248310.md]
+
+Unlike unconstrained scale framing, he caps publishing at one page/day, usually about two/week (four including English) and about one/week on new sites; use one page per conversation and let template/process/roadmap carry memory. He rejects generic learn-intent priorities and fill-in-the-blank cities without genuine service/local detail. This differs in emphasis from the glossary and broad page-volume examples above; those earlier source positions are retained, not silently replaced. ^[raw/articles/xarticle-top-20-opus-55-prompts-for-seo-geo-the-only-stack--2111449839242248310.md]
+
+His list rule is also narrower than “make a clear #1 recommendation”: never put the publisher’s own tool first; rank honestly and state where rivals win. [[agent-seo-citation-outreach]] contains the exact comparison rules. [[agent-seo-publishing-and-links]] keeps the no-unrequested-removal diff gate; [[agent-seo-review-loop]] keeps the 90-day wait and full schedule. Publishing/transition/algorithm claims are author heuristics and anecdotes, not controlled causal evidence or universal limits. ^[raw/articles/xarticle-top-20-opus-55-prompts-for-seo-geo-the-only-stack--2111449839242248310.md]

@@ -1,10 +1,10 @@
 ---
 title: Multi-Agent Orchestration
 created: 2026-05-19
-updated: 2026-07-28
+updated: 2026-12-05
 type: concept
 tags: [agent, ai-agent, multi-agent, orchestration, workflow, architecture]
-sources: [raw/articles/xarticle-how-to-build-a-team-of-ai-agents-that-actually-wor-2055215784092401966.md, raw/articles/xarticle-how-to-build-a-team-of-ai-agents-that-actually-wor-2058817146411692358.md, raw/articles/xarticle-how-to-build-a-multi-agent-system-that-actually-fi-2068135133618540931.md, raw/articles/xarticle-how-to-become-an-applied-ai-engineer-2074519552277336571.md, raw/articles/xarticle-codex-built-8-features-overnight-5-step-pr-loop-2073470146115490230.md, raw/articles/xarticle-graph-engineering-how-to-run-1000-ai-agents-in-par-2079899723947712845.md, raw/articles/xarticle-how-to-build-and-scale-a-one-person-business-with--2081017272924361162.md, raw/articles/xarticle-practical-multi-agent-orchestration-in-codex-2080707291603407077.md]
+sources: [raw/articles/xarticle-how-to-build-a-team-of-ai-agents-that-actually-wor-2055215784092401966.md, raw/articles/xarticle-how-to-build-a-team-of-ai-agents-that-actually-wor-2058817146411692358.md, raw/articles/xarticle-how-to-build-a-multi-agent-system-that-actually-fi-2068135133618540931.md, raw/articles/xarticle-how-to-become-an-applied-ai-engineer-2074519552277336571.md, raw/articles/xarticle-codex-built-8-features-overnight-5-step-pr-loop-2073470146115490230.md, raw/articles/xarticle-graph-engineering-how-to-run-1000-ai-agents-in-par-2079899723947712845.md, raw/articles/xarticle-how-to-build-and-scale-a-one-person-business-with--2081017272924361162.md, raw/articles/xarticle-practical-multi-agent-orchestration-in-codex-2080707291603407077.md, raw/articles/xarticle-how-to-build-anything-with-grok-bot-full-course-2111125320590074017.md, raw/articles/xarticle-how-i-built-the-most-ai-pilled-company-in-the-worl-2115623382721126826.md, raw/articles/xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236.md]
 ---
 
 # Multi-Agent Orchestration
@@ -159,6 +159,12 @@ Stay available to the user while delegating substantive work. Send focused, read
 
 The article recommends starting with these defaults and then experimenting with **reasoning effort**, **context inheritance**, **delegation authority**, and **how agents collaborate**. Its stated objective is to learn which settings move a team forward without spending more reasoning than the task requires; it does not provide an evaluation protocol, measured benchmark, or implementation configuration beyond the named parameters.^[raw/articles/xarticle-practical-multi-agent-orchestration-in-codex-2080707291603407077.md]
 
+## Permanent production fleets and stigmergic coordination
+
+[[jsnnsa]]'s October 29, 2026 [[spawn]] account adds a different pattern: permanent named domain owners retain memory, permissions and commitments and create short-lived helper swarms. Domain ownership coexists with claimed whole-system understanding; coordination happens through evolving code, live product and database, not all-to-all intent messages. The author says Spawn removed PRs, uses independent helper review before landing, fixes forward after breakage, runs full tests every 15 minutes, restores alignment/shipping hourly and gates irreversible external actions such as payments with hard-coded checks. ^[raw/articles/xarticle-how-i-built-the-most-ai-pilled-company-in-the-worl-2115623382721126826.md]
+
+The complete technical case is [[production-agent-fleets]]: durable identity versus unspecified runtime/environment persistence; Savi bug-report→triage→fix→same-chat response, text-replayable hyper observability, small-model error routing, SEV-0 missed-hour policy, incident agents/targeted rollback and recorded-taste judges. Its literal human prompts, Fable/Fable 5.1 versus Opus 5.5 boundary, GPT Astra failure anecdote, AWS scale, throughput/cost/revert metrics and unreconciled dates/staffing are retained there. This is a founder-reported alternative to the PR/CI and constrained-state patterns above, not independent proof that shared mutation is safe or that messaging/verification can universally be removed. No scheduler, conflict-resolution mechanism or persistent per-agent machine is specified. ^[raw/articles/xarticle-how-i-built-the-most-ai-pilled-company-in-the-worl-2115623382721126826.md]
+
 ## Related
 
 - [[agent-orchestration-patterns]]
@@ -169,3 +175,17 @@ The article recommends starting with these defaults and then experimenting with 
 - [[manager-worker-pr-loop]]
 - [[paul-solt]]
 - [[pvncher]]
+
+## File-gated weekly product builds
+
+[[av1dlive]]'s October 16, 2026 [[grok-bot]] course applies specialization to product discovery → analysis → strategy/CEO → authorized behavior investigation → clean-room SPEC → original build plus launch-video planning. Its 9 bots share `/workspace/loop/week-YYYY-WW/`; each checks `HANDOFF.md`, writes its owned file, and appends `[timestamp IST] [bot] DONE -> [file] -> next: [bot]`, or BLOCKED plus a reason. One writer per file; Pain Miner + Competitor Mapper and Builder + Video Director are parallel pairs. The user alone approves publication, outreach, purchases and new binary targets. ^[raw/articles/xarticle-how-to-build-anything-with-grok-bot-full-course-2111125320590074017.md]
+
+The complete instructions are split by technical responsibility: [[agent-product-discovery-prompts]] (top-20 discovery, top-5 analysis, feedback CSV and competitor gaps), [[agent-product-strategy-gates]] (JTBD/Blue Ocean/Zero to One/7 Powers plus CEO challenge), [[agent-authorized-behavior-investigation]] (Grok-hosted REA MCP and evidence trace), [[clean-room-agent-product-build]] (SPEC/tests/original assets and launch plan), and [[scheduled-agent-build-loops]] (routines, +48h retro, memory/scoreboard and rollout). The runtime entity preserves the exact source architecture, file tree and core template links. ^[raw/articles/xarticle-how-to-build-anything-with-grok-bot-full-course-2111125320590074017.md]
+
+These are source-described operating instructions, not an implemented shared filesystem, scheduler, working connector or validated business outcome. Preserve the course's EST routine labels versus IST prompt bodies and direct Strategy Lead→Spec Writer trigger versus the overview's intervening CEO gate. CEO instructions and the advertised eight-add-on implementation are not supplied; no missing control plane or enforcement is inferred. ^[raw/articles/xarticle-how-to-build-anything-with-grok-bot-full-course-2111125320590074017.md]
+
+## Continuous Router/Worker architecture across tasks
+
+[[deepseek-harness]]'s November 1, 2026 architectural article separates a Super-agent's long-lived global Router from task-isolated Workers. Unlike a conventional Agent Team lead, Router performs all human interaction, high-level task dispatch and cross-task coordination but neither decomposes nor executes tasks and may have no Bash. A lighter unnamed Router model and most-capable unnamed Worker models are role guidance, not named model/version configuration. Workers own full tools and may internally be Agent Teams/subagents, but never reply directly to humans. ^[raw/articles/xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236.md]
+
+[[continuous-router-worker-agents]] preserves all four characteristics, five modules and the continuity/throughput tradeoff; [[event-driven-agent-routing-context]] details many-to-many Thread subscription/pass-through, shared-environment event awareness rather than peer messaging, and out-of-scope handback. [[persistent-agent-runtime-control]] covers full-duplex commands, cloud/database/BYOM and external Watchdog. [[super-agent-scheduling-evidence-boundaries]] retains complete literal prompt excerpts/table, indicative synthetic-only results, unresolved sharding/memory/UI/A2A/security and non-official prototype caveats. This is a machine-translated architectural proposal, not a DeepSeek Harness feature manual or proof that Thread notifications enforce conflict-free writes. ^[raw/articles/xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236.md]

@@ -1,10 +1,10 @@
 ---
 title: Hermes Tool and Plugin Architecture
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-12-05
 type: concept
 tags: [tools, agent, framework]
-sources: [raw/articles/hermes-deep-technical-analysis-2026-04-13.md]
+sources: [raw/articles/hermes-deep-technical-analysis-2026-04-13.md, raw/articles/post-Teknium-meshy-plugin-for-hermes-agent-going-well-full-mcp--2112456282062065690.md]
 related_entity: [[hermes-agent]]
 ---
 
@@ -120,3 +120,23 @@ Adding a command: 1 CommandDef entry + handler in `cli.py` + handler in `gateway
 - [[gsd-2-ai-vibe-coding-framework]] — standalone framework with bundled extensions, comparable extensibility pattern
 - [[paperclipai-paperclip]] — uses Hermes via plugin adapter
 - [[hermes-agent]] — the entity page for this agent platform
+
+## MCP, Skill and desktop presentation: Meshy announcement (2026-10-20)
+
+[[teknium]] describes work in progress on a [[meshy]] plugin for [[hermes-agent]], combining “full MCP &amp; Skill” with desktop app integration. The three named user interfaces are rendered models displayed in chat, credits on the status bar, and a gallery of all models the user has made. These are source-described interfaces, not independently tested capabilities. ^[raw/articles/post-Teknium-meshy-plugin-for-hermes-agent-going-well-full-mcp--2112456282062065690.md]
+
+The reusable integration pattern is **MCP + Skill + desktop presentation**: distinguish agent-facing tool/procedure coverage from artifact viewing, credit visibility and browsing prior creations. This is a synthesis of the announcement, not a newly documented API or an assertion that the four implementation layers above map one-to-one to this plugin. The April architecture source supplies no missing Meshy implementation. ^[raw/articles/post-Teknium-meshy-plugin-for-hermes-agent-going-well-full-mcp--2112456282062065690.md]
+
+### Complete source post (mechanically extracted)
+
+```text
+Meshy plugin for Hermes Agent going well, full MCP &amp; Skill, plus desktop app integration that lets it display the rendered models in chat, show credits on the status bar, and gives a gallery of all the models you've made
+
+Hopefully releasing tomorrow :) https://t.co/1GYnGSVPot
+```
+
+^[raw/articles/post-Teknium-meshy-plugin-for-hermes-agent-going-well-full-mcp--2112456282062065690.md]
+
+### Timing and evidence boundary
+
+The post is dated **October 20, 2026, 08:09:59 UTC**. “Hopefully releasing tomorrow :)” expresses a hopeful planned launch for **October 21, 2026** relative to that source date; the archive does **not** establish that the release happened. The complete local post supplies no installation command, repository, API endpoint/schema, authentication/configuration, renderer/library, model/file format, credit calculation or price. No such details are inferred from its shortened link or unavailable linked media, and this synthesis is not Hermes configuration or troubleshooting guidance. ^[raw/articles/post-Teknium-meshy-plugin-for-hermes-agent-going-well-full-mcp--2112456282062065690.md]

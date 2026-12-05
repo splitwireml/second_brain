@@ -1,10 +1,10 @@
 ---
 title: Code-First Launch Video Production
 created: 2026-07-12
-updated: 2026-10-24
+updated: 2026-12-05
 type: concept
 tags: [ai-video, video-generation, agent, workflow, coding, content, marketing, product, framework, x-article]
-sources: [raw/articles/xarticle-how-we-made-our-yc-launch-video-in-15-days-with-fa-2075672770483269788.md, raw/articles/xarticle-how-i-make-10k-launch-videos-for-0-with-opus-55-fu-2104446706741825818.md, raw/articles/thread-0xCodila-2107119130239185232.md]
+sources: [raw/articles/xarticle-how-we-made-our-yc-launch-video-in-15-days-with-fa-2075672770483269788.md, raw/articles/xarticle-how-i-make-10k-launch-videos-for-0-with-opus-55-fu-2104446706741825818.md, raw/articles/thread-0xCodila-2107119130239185232.md, raw/articles/post-francescoinweb3-how-i-make-videos-with-claude-in-5-steps-most-ai-v-2111190424647782538.md, raw/articles/article-kinetic-film-launch-films-in-code-made-with-scenar-2115809258105115074.md]
 related_entity: [[trope]]
 author: [[matt-chow]]
 ---
@@ -100,3 +100,66 @@ The source's craft rules are: change shape instead of fading, derive every scene
 ^[raw/articles/thread-0xCodila-2107119130239185232.md]
 
 No article continuation, motion-studio configuration, prompts, renderer, capture process or offer mechanics are available in this local source. Earlier Remotion/HTML/Playwright/ffmpeg workflows on this page belong to their own sources and are not inferred for Codila. ^[raw/articles/thread-0xCodila-2107119130239185232.md]
+
+## File-based five-step Claude/Remotion workflow (2026-10-16)
+
+[[francescoinweb3]] (Francesco) describes a five-step workflow with explicit file handoffs, followed by shipping: reference → `spec.md`; data → `data.json`; story → `story.md`; motion → `Scene.tsx`; direct → `timing.ts`; ship → `final.mp4`. Reference analysis covers pacing, first-motion placement and cut rhythm; sourced figures precede animation; story fixes one point, one hero number and three beats before motion. Remotion plus an unnamed motion-design skill supplies editable frame code, while plain-language direction changes timing. Stills are compared against both the reference and data, and the author retains approval before release. ^[raw/articles/post-francescoinweb3-how-i-make-videos-with-claude-in-5-steps-most-ai-v-2111190424647782538.md]
+
+### Complete local post (mechanically preserved)
+
+```text
+how I make videos with Claude in 5 steps
+
+most AI videos look the same because people skip straight to “make me a video”
+
+I run every video through the same 5 steps instead. each one hands a real file to the next
+
+> reference  spec.md
+I show Claude a video I actually like
+it breaks down why it works: the pacing, where the first motion lands, the cut rhythm
+
+> data  data.json
+real numbers before anything moves
+every figure has a source, so nothing on screen is made up
+
+> story  story.md
+one point, one hero number, three beats
+decided before the motion, so the video is about something
+
+> motion  Scene.tsx
+every frame written as code with Remotion and a motion-design skill
+nothing is random, so every word, number and timing stays editable
+
+> direct  timing.ts
+I give notes in plain words
+“title is a beat late”  one line changes, nothing else breaks
+
+ship  final.mp4
+it renders stills and checks them against the reference and the data
+nothing goes out until I approve it
+
+why it works:
+
+no video model, so no re-rolls
+same input, same result, every time
+you always know which step is the problem
+
+most people jump to step 4. the real difference is step 1 and step 5
+
+full setup, prompt and the 10 open-source skills are in the article
+```
+
+^[raw/articles/post-francescoinweb3-how-i-make-videos-with-claude-in-5-steps-most-ai-v-2111190424647782538.md]
+
+### Scope and evidence boundary
+
+The post contrasts skipping straight to “make me a video”/step 4 with investing in step 1 and step 5. “no video model”, “no re-rolls”, “same input, same result, every time”, localized edits without breakage and knowing which step failed are Francesco's claims, not reproduced determinism or correctness guarantees. The “title is a beat late” note is an illustrative direction, not a measured numeric timing value. ^[raw/articles/post-francescoinweb3-how-i-make-videos-with-claude-in-5-steps-most-ai-v-2111190424647782538.md]
+
+The promised full setup, prompt and 10 open-source skills are in an article unavailable in this local source. No reference video, example `spec.md`, `data.json`, `story.md`, `Scene.tsx`, `timing.ts` or `final.mp4`, skill names, install/render commands, exact numeric timing settings or demonstrated renders are supplied. This excerpt establishes the named handoff design, not a recovered implementation. Do not borrow Fable, HTML/Playwright/ffmpeg, audio tooling or other sources' configurations to fill those omissions; this source names Claude, Remotion and an unnamed motion-design skill only. ^[raw/articles/post-francescoinweb3-how-i-make-videos-with-claude-in-5-steps-most-ai-v-2111190424647782538.md]
+
+
+## Beat-synchronized Scenario/Kinetic Film branch (2026-10-29)
+
+[[scenario]]'s [[kinetic-film]] is a distinct `scenario-kinetic-film` Claude-skill branch: brief → beat sheet → exact-tempo Scenario MCP music → measured downbeats/drop and one-shot sound kit → beat-grid block spec → one-web-page code motion → headless Chrome 4K render → frame-level checks. Scenario supplies music/sound effects; the moving camera, whip pans, colour flips/grounds, extruded 3D type, fly-through letters and real motion blur are code, not generated motion. The shown film reuses earlier Scenario audio and recorded key clicks, whereas new films use the MCP generation workflow. ^[raw/articles/article-kinetic-film-launch-films-in-code-made-with-scenar-2115809258105115074.md]
+
+The shown demonstration claims fourteen scenes at 174 BPM, `51.8 s · 3,108 frames`, a thirteen-block engine, `30%` stillness against `40% or less`, `0` holds longer than `0.6 s` before the end card, `8.5` hard cuts per `10 seconds`, and a `< 1 GB` 4K master checked for phone/QuickTime hardware decoding. Detailed block mechanisms, literal illustration assets, skill ZIP/MCP/login destinations, Node 18/Playwright/ffmpeg/Python 3/numpy/OpenCV requirements, pricing boundary, complete citation post and uninspected-artifact caveats are in [[beat-synchronized-code-film-rendering]]. These are source-described checks, not reproduced results; do not import other branches' Remotion, Fable, Mixkit, `seek(t)`, frame-rate, subframe, codec or loudness settings. ^[raw/articles/article-kinetic-film-launch-films-in-code-made-with-scenar-2115809258105115074.md]

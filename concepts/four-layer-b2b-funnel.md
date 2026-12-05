@@ -1,10 +1,10 @@
 ---
 title: Four-Layer B2B Funnel
 created: 2026-04-14
-updated: 2026-04-14
+updated: 2026-12-05
 type: concept
 tags: [agency, b2b, content-marketing, marketing, outbound, seo]
-sources: [raw/articles/michlieben-coldiq-4-layer-funnel-2026-04-14.md]
+sources: [raw/articles/michlieben-coldiq-4-layer-funnel-2026-04-14.md, raw/articles/xarticle-the-2027-marketing-playbook-how-to-generate-so-muc-2116534636188729593.md]
 related_entity: [[coldiq]]
 author: [[coldiq]]
 ---
@@ -97,3 +97,7 @@ The four-layer funnel is an Offer × Traffic multiplication system. Strong offer
 
 - [[llm-seo]] — Layer 3 reframes content as lead management rather than lead generation; Layer 1's mini-tools/programmatic SEO overlaps with LLM SEO patterns (AI-generated pages at scale)
 - [[claude-cowork-seo-system]] — another content/SEO system documented in the wiki; ColdIQ's approach is more tool-centric and programmatic
+
+## Adjacent model: future versus current demand
+
+[[jay-yang]] adds a distinct association-and-creative loop, not a replacement for ColdIQ’s lead capture/management stack: **PTL → Hall of Fame / 3 Rs → 6 Ps / 5 Cs → organic winners into paid**. The complete contracts are in [[demand-generation-and-brand-associations]], [[content-multiplication-system]] and [[paid-ad-research-and-market-diagnosis]]. Their source supplies no CRM, email nurture or lead-scoring implementation, so none is inferred from this page’s ColdIQ stack. ^[raw/articles/xarticle-the-2027-marketing-playbook-how-to-generate-so-muc-2116534636188729593.md]

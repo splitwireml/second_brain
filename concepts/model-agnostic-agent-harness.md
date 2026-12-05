@@ -1,10 +1,10 @@
 ---
 title: Model-Agnostic Agent Harness
 created: 2026-07-08
-updated: 2026-09-22
+updated: 2026-12-05
 type: concept
 tags: [agent, workflow, orchestration, claude-code, ai-agent, tools]
-sources: [raw/articles/xarticle-how-i-get-frontier-results-from-any-model-the-harn-2074195371920666718.md, raw/articles/xarticle-you-have-a-few-days-to-clone-fable-5-into-opus-48-2074198124898181121.md, raw/articles/xarticle-how-to-become-an-applied-ai-engineer-2074519552277336571.md, raw/articles/xarticle-building-against-the-big-labs-that-are-trying-to-e-2076767931053294017.md, raw/articles/thread-alex_prompter-2076727080402948561.md, raw/articles/xarticle-the-dark-arts-of-skill-engineering-2077114326985687525.md, raw/articles/sydney-runkle-x-article-2100754364545761643.md]
+sources: [raw/articles/xarticle-how-i-get-frontier-results-from-any-model-the-harn-2074195371920666718.md, raw/articles/xarticle-you-have-a-few-days-to-clone-fable-5-into-opus-48-2074198124898181121.md, raw/articles/xarticle-how-to-become-an-applied-ai-engineer-2074519552277336571.md, raw/articles/xarticle-building-against-the-big-labs-that-are-trying-to-e-2076767931053294017.md, raw/articles/thread-alex_prompter-2076727080402948561.md, raw/articles/xarticle-the-dark-arts-of-skill-engineering-2077114326985687525.md, raw/articles/sydney-runkle-x-article-2100754364545761643.md, raw/articles/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md, raw/articles/xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236.md]
 related_entity: [[phosphenq]]
 ---
 
@@ -54,6 +54,12 @@ Sydney Runkle's Jev article adds a narrower component to the five-layer harness:
 
 The guide is unusually explicit about when not to build the harness: if the work does not repeat, has no automatic check, lacks real tools, or cannot absorb token waste, the setup cost is not earned back. Its failure list maps directly onto existing [[loop-engineering]] concerns: silent early success, goal drift across long sessions, self-preferential checking, comprehension debt, and unattended security blast radius.^[raw/articles/xarticle-how-i-get-frontier-results-from-any-model-the-harn-2074195371920666718.md]
 
+## Per-task harness refinement: Harness²
+
+[[akshay-pachaar]] describes [[harness-squared]] as moving from a person-designed fixed harness to task-specific refinement with **model weights left untouched**. The editable surface is explicitly **system prompt, tools, memory, skills, and subagents**. On every task the agent proposes edits, runs a few candidate versions, compares how runs behaved, and composes a better harness; Akshay claims the differences between runs remove the need for a correct answer or grader for that task.^[raw/articles/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md]
+
+The same post adds a cross-task handoff: save the selected harness plus lessons that held up across runs, then begin the next refinement from those notes. Search can go wide with simultaneous candidates or deep through sequential refinement, using OpenCode or Codex. The reported Gemini 3.5 Flash/GLM-5 legal, office, and professional benchmark gains are qualitative source claims: one editing round beats original harnesses and more rounds increase scores, but no numeric scores or benchmark artifacts are supplied. See [[continual-learning-for-agents]] for the stage-by-stage pattern; this does not establish that run comparison guarantees correctness or replaces independent acceptance checks in the other sources above.^[raw/articles/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md]
+
 ## Related
 
 - [[phosphenq]]
@@ -69,3 +75,9 @@ The guide is unusually explicit about when not to build the harness: if the work
 - [[peter-wang]]
 - [[shortcut]]
 - [[ai-cost-optimization]]
+
+## Continuous event-driven harness: DeepSeek Harness proposal
+
+[[deepseek-harness]]'s machine-translated November 1, 2026 article argues that CLIs/MCP/connectors alone do not make a synchronous, device-bound single-session agent continuous. [[continuous-router-worker-agents]] keeps the Router non-executing and human-facing while isolated Workers use full tools. [[event-driven-agent-routing-context]] separates deterministic Fast Path admission/subscription delivery from semantic Slow Path policy/cold-start dispatch and supplies budgeted reference-graph recall. These are architectural responsibilities, not a specified implementation stack or named model/version. ^[raw/articles/xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236.md]
+
+[[persistent-agent-runtime-control]] retains the exact `run()` → asynchronous `start()`/`stop()` interface, immediate `"Started"`, completion-as-event and current-inference-step input boundary. It separates stateless cloud Agent Loop containers, database session state and state-free BYOM endpoint daemons, then adds an independent scheduled, fully tooled Watchdog for infrastructure and substantive progress. The source says only the asynchronous task mechanism is already implemented and not enabled by default. Its broader proposal is not a released-product manual; [[super-agent-scheduling-evidence-boundaries]] preserves the indicative synthetic benchmark, implicit cloud↔endpoint trust, credential-exposure problem and exact non-official prototype caveat. ^[raw/articles/xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236.md]

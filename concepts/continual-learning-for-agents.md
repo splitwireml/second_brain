@@ -1,10 +1,10 @@
 ---
 title: Continual Learning for Agents
 created: 2026-07-08
-updated: 2026-08-03
+updated: 2026-12-05
 type: concept
 tags: [ai-agent, evaluation, benchmark, vibe-coding, reliability]
-sources: [raw/articles/xarticle-continual-learning-for-agents-2074118901143679414.md, raw/articles/thread-leerob-2080467752897146898.md, raw/articles/xarticle-eval-engineering-build-the-gate-that-lets-your-age-2083540339147567268.md]
+sources: [raw/articles/xarticle-continual-learning-for-agents-2074118901143679414.md, raw/articles/thread-leerob-2080467752897146898.md, raw/articles/xarticle-eval-engineering-build-the-gate-that-lets-your-age-2083540339147567268.md, raw/articles/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md]
 related_entity: [[michele-catasta]]
 ---
 
@@ -37,6 +37,25 @@ The verifier is tested with one clearly correct result and one plausible wrong r
 ## Human Gatekeeping
 
 The source is explicit that autonomous improvement does not remove human taste. Humans still choose which failure clusters matter, decide implementation architecture, curate the eval hill, and approve launches. The agent loop can search, synthesize, patch, and measure; engineers keep ownership over product direction and rollout risk. ^[raw/articles/xarticle-continual-learning-for-agents-2074118901143679414.md]
+
+## Harness²: within-task search and cross-task notes
+
+The October 18 [[akshay-pachaar]] post describes [[harness-squared]] as another **harness/context improvement, not weight learning** approach. Its editable surface is system prompt, tools, memory, skills, and subagents; the contrast is with a person designing a fixed harness once for every later task. The reusable pattern has two timescales rather than one undifferentiated self-improvement loop.^[raw/articles/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md]
+
+| Stage | Source-described action and handoff |
+|---|---|
+| New-task refinement | Propose edits to the harness for the new task, with model weights untouched. |
+| Candidate runs | Run a few candidate harness versions. |
+| Compare and compose | Compare how the runs behaved and compose a better harness from their differences; the post claims no correct answer or grader for the task is needed. |
+| Finish and retain | After each task, save the harness settled on together with lessons that held up across the runs. |
+| Next-task initialization | Start the next harness refinement from those notes instead of from scratch, making the next edits more informed. |
+| Additional search rounds | Go wide by trying several candidate harnesses at once, or deep by refining a single harness step by step; OpenCode or Codex carries out the work. |
+
+All stages above are Akshay's description, not an exercised implementation.^[raw/articles/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md]
+
+He reports Google tests with **Gemini 3.5 Flash** and **GLM-5** on **legal, office, and professional work benchmarks**: **one round of edits** reportedly beats the original harnesses, while more rounds push scores higher. The post supplies no benchmark names, numeric scores, metric definitions, sample sizes, candidate counts beyond “a few,” round budgets, or reproducible benchmark artifacts. The claim that candidate-run differences need no grader is kept separate from the source-reported benchmark scores; no scorer-free benchmark protocol is inferred.^[raw/articles/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md]
+
+The post's production-repair comparison is **failing trace → proposed fix → regression test**, attributed to **@Cometml's Opik (open-source)**, instead of a human manually debugging the trace after failure. That earlier quoted piece is not present, so its prompts, adapter, patching policy, test code, approval/rollback rules and integration cannot be supplied by this post. This is not the same demonstrated workflow as the earlier [[opik]]/Jev evaluator. Repository, image and benchmark material are unavailable here, so storage schemas, comparison algorithms, installation details and safety/economic guarantees remain unspecified. Complete mechanical text is retained on [[harness-squared]].^[raw/articles/post-akshay_pachaar-google-just-open-sourced-harness²-turn-any-harness-2111753928031531232.md]
 
 ## Related
 

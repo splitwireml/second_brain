@@ -1,10 +1,10 @@
 ---
 title: LLM SEO
 created: 2026-04-13
-updated: 2026-07-10
+updated: 2026-12-05
 type: concept
 tags: [llm, marketing, seo]
-sources: [raw/articles/denohawari-llm-seo-2026-04-13.md, raw/articles/xarticle-2026-ai-visibility-audit-do-or-die-2074830918167015884.md]
+sources: [raw/articles/denohawari-llm-seo-2026-04-13.md, raw/articles/xarticle-2026-ai-visibility-audit-do-or-die-2074830918167015884.md, raw/articles/xarticle-top-20-opus-55-prompts-for-seo-geo-the-only-stack--2111449839242248310.md]
 related_entity: [[trailblazer-marketing]]
 author: [[denohawari]]
 ---
@@ -68,3 +68,11 @@ Borja's Distribb article adds an operator-facing audit loop for AI-mediated bran
 - Original tweet: https://x.com/denohawari/status/2043586544972247457
 - Raw source: `raw/articles/xarticle-2026-ai-visibility-audit-do-or-die-2074830918167015884.md`
 - Original tweet: https://x.com/borjafat/status/2074830918167015884
+
+## Evaluation-query and third-party placement variant (Paul Vengeons, October 17, 2026)
+
+The local full article by [[paul-vengeons]] adds complete source-specific operational detail in [[agent-seo-citation-outreach]]: 5–10 real buyer evaluation questions, 3–5 proposed assistant-search variants per question, live Google top-five ownership mapping, honest third-party profiles/tests/corrections/outreach, disclosed useful forum replies and an evidence-linked first-person comparison page. This is a proposed retrieval map, not observed logs proving that ChatGPT, Claude, Gemini and Perplexity all use the same engine. His local-folder/Code-tab/ChatSEO MCP setup remains distinct from Cowork/Grok browser stacks. ^[raw/articles/xarticle-top-20-opus-55-prompts-for-seo-geo-the-only-stack--2111449839242248310.md]
+
+His rule is never rank yourself first on your own tool list; earn placement in other people’s lists and admit where a competitor is better. He attributes 29–49% Google visibility losses and 69% rival recommendations to ChatSEO’s playbook, but supplies no controlled analysis. An unnamed shop’s claimed revenue x3 in six months and last-28-day 4,804 AI-assistant visits versus 4,876 Google visits remain source reports. He argues classic rankings/query fan-out and external reputation matter more than llms.txt, schema/chunking obsessions, paid visibility scores or blocking AI crawlers. These are attributed positions, not a newly verified retrieval algorithm or universal causal finding. ^[raw/articles/xarticle-top-20-opus-55-prompts-for-seo-geo-the-only-stack--2111449839242248310.md]
+
+[[agent-seo-review-loop]] preserves the exact Monday loop: 3–5 weekly buyer questions in private ChatGPT, Claude and Gemini sessions, citation logs, Bing Webmaster Tools → AI Performance and at most five impact-ranked tasks. The source provides no citation-log schema, actual tracking dataset, scheduling setup or ranking guarantee. [[seo]] maps all twenty prompts; the raw source and detailed supplements preserve the complete instructions rather than borrowing an adjacent implementation. ^[raw/articles/xarticle-top-20-opus-55-prompts-for-seo-geo-the-only-stack--2111449839242248310.md]

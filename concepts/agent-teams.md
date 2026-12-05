@@ -1,10 +1,10 @@
 ---
 title: Agent Teams
 created: 2026-04-15
-updated: 2026-07-28
+updated: 2026-12-05
 type: concept
 tags: [agent, ai-agent, multi-agent, orchestration, claude-code]
-sources: [raw/articles/minimax-m27-huggingface-2026-04-15.md, raw/articles/xarticle-how-to-build-a-claude-agent-team-in-7-steps-from-s-2058475548242784649.md, raw/articles/xarticle-how-to-build-a-team-of-ai-agents-that-actually-wor-2058817146411692358.md, raw/articles/xarticle-how-to-build-a-multi-agent-system-that-actually-fi-2068135133618540931.md, raw/articles/xarticle-practical-multi-agent-orchestration-in-codex-2080707291603407077.md]
+sources: [raw/articles/minimax-m27-huggingface-2026-04-15.md, raw/articles/xarticle-how-to-build-a-claude-agent-team-in-7-steps-from-s-2058475548242784649.md, raw/articles/xarticle-how-to-build-a-team-of-ai-agents-that-actually-wor-2058817146411692358.md, raw/articles/xarticle-how-to-build-a-multi-agent-system-that-actually-fi-2068135133618540931.md, raw/articles/xarticle-practical-multi-agent-orchestration-in-codex-2080707291603407077.md, raw/articles/xarticle-how-i-built-the-most-ai-pilled-company-in-the-worl-2115623382721126826.md]
 related_entity: [[minimax-m27]]
 ---
 
@@ -106,6 +106,12 @@ MiniMax's internal research agent harness uses Agent Teams to drive the RL exper
 - **Eval difficulty:** Harder to evaluate multi-agent systems than single-agent
 - **Security and cost:** Parallel workers can multiply permissions mistakes and token burn if you skip routing or budget caps
 - **Over-design:** Hierarchical teams are attractive, but many workflows only need a simple pipeline plus review
+
+## Permanent domain owners versus task-scoped teams
+
+[[spawn]] founder [[jsnnsa]] describes a fleet whose identity lasts beyond a task: named agents remember prior work, have real permissions, make commitments and own engine, Savi, ops, finance, bug triage or deploys. They create 1,000s of helpers on most days; helpers that did not write a change attempt to break it before landing. He distinguishes domain ownership from narrow specialist knowledge, claiming each agent understands the whole system. Permanent identity does not establish a persistent desktop, container, memory backend or recovery protocol; those are not supplied. ^[raw/articles/xarticle-how-i-built-the-most-ai-pilled-company-in-the-worl-2115623382721126826.md]
+
+Unlike the explicit peer-messaging pattern above, this account favors stigmergy through shared live code/product/database, periodic global tests, hourly shipment and fast repair. AI judges apply recorded human taste: cite a previous decision, return a malformed question or hold new judgment for humans, learning from subsequent corrections. [[production-agent-fleets]] preserves the complete architecture, exact taste/ambition prompts, production interfaces, irreversible-action gates, metrics and evidence limits. All model judgments and operational outcomes remain source-reported, not a benchmark or permission to generalize the source's production-risk policy. ^[raw/articles/xarticle-how-i-built-the-most-ai-pilled-company-in-the-worl-2115623382721126826.md]
 
 ## Related
 

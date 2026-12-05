@@ -1,10 +1,10 @@
 ---
 title: Meta Ad Funnel Architectures
 created: 2026-07-20
-updated: 2026-07-28
+updated: 2026-12-05
 type: concept
 tags: [marketing, paid-ads, meta-ads, funnel, conversion, lead-gen, sales, copywriting, strategy, framework, x-article]
-sources: [raw/articles/xarticle-every-winning-meta-ad-funnel-explained-in-1-articl-2078498450430382470.md, raw/articles/xarticle-how-100m-brands-write-listicles-2081349274227409116.md]
+sources: [raw/articles/xarticle-every-winning-meta-ad-funnel-explained-in-1-articl-2078498450430382470.md, raw/articles/xarticle-how-100m-brands-write-listicles-2081349274227409116.md, raw/articles/xarticle-the-2027-marketing-playbook-how-to-generate-so-muc-2116534636188729593.md]
 related_entity: [[whotfiszackk]]
 author: [[whotfiszackk]]
 ---
@@ -132,3 +132,7 @@ The source reports the author's experience across service-business Meta ad spend
 - [[ecommerce-funnel-training]] — DTC Meta ads, pain-point pages, quiz capture, and retention
 - [[conversion]] — core outcome metric
 - [[ai-generated-ads]] — adjacent AI advertising production layer
+
+## Jay Yang: upstream research and creative economics
+
+Yang’s separate awareness model names **unaware, problem aware, solution aware, product aware, most aware**; sophistication has five different market-competition stages. [[paid-ad-research-and-market-diagnosis]] preserves their research handoffs and literal examples. [[paid-ad-creative-testing-and-economics]] retains kaleidoscoping (**5 hooks / one 180–210-word body / 3 CTA candidates**), one CTA per executed ad, truth guardrails and the incomparable LTGP/AOV case metrics. The source provides no page-builder or event-schema implementation. ^[raw/articles/xarticle-the-2027-marketing-playbook-how-to-generate-so-muc-2116534636188729593.md]
