@@ -1,10 +1,10 @@
 ---
 title: ai-video-virality-formats
 created: 2026-04-20
-updated: 2026-07-30
+updated: 2026-12-11
 type: concept
 tags: [content-marketing, seedance-2-0, tiktok, virality, ai-video, ai-ugc]
-sources: [raw/articles/frederikfeldt-ai-video-formats-2026-04-20.md, raw/articles/xarticle-every-viral-ai-video-format-explained-in-1-article-2074886930479620587.md, raw/articles/xarticle-how-i-predict-viral-videos-before-they-explode-2074798903124259223.md, raw/articles/xarticle-weve-generated-5b-views-heres-how-to-go-viral-ever-2082122676580098492.md]
+sources: [raw/articles/frederikfeldt-ai-video-formats-2026-04-20.md, raw/articles/xarticle-every-viral-ai-video-format-explained-in-1-article-2074886930479620587.md, raw/articles/xarticle-how-i-predict-viral-videos-before-they-explode-2074798903124259223.md, raw/articles/xarticle-weve-generated-5b-views-heres-how-to-go-viral-ever-2082122676580098492.md, raw/articles/thread-Deserclaude-2131088324253344150.md, raw/articles/thread-finnardley-2131019245681050075.md]
 ---
 
 # ai-video-virality-formats
@@ -96,6 +96,58 @@ The named production stack is Claude (56 hook variations/week, $20), ElevenLabs 
 
 The source claims the system produces 112 clips over 14 days and can move from 2K views to 50M+ cumulative views by combining volume, velocity, and signal density. Those reach figures, the 5M post-hit rule, the claimed 72-hour baseline reweighting, and the $264 four-platform total remain unverified promotional/operational claims rather than evidence that any particular format or model generalizes. ^[raw/articles/xarticle-weve-generated-5b-views-heres-how-to-go-viral-ever-2082122676580098492.md]
 
+
+## Deser apps: contested skill-to-views promotion (2026-12-10)
+
+[[deserclaude]] (@Deserclaude) claims “not 1 single video under 4.8M views” and calls the Zack D Films-style format a “money glitch”. The advertised process is only **grab the free skill → send it to Claude → print millions of views**. The capture contains one creator post and 35 replies, not an author-written tutorial or a demonstrated production pipeline. The 4.8M floor, authorship, quality, revenue and repeatability are unverified promotional claims; no channel, video sample count, analytics export, monetization data or production run establishes them. ^[raw/articles/thread-Deserclaude-2131088324253344150.md]
+
+### Complete root post (mechanically extracted)
+
+```text
+I just killed Zack D Films
+not 1 single video under 4.8M views.
+
+this format is literally a money glitch 
+
+1. Grab the free skill at https://t.co/d5NBZspSMv
+2. Send it to claude
+3. Print millions of views
+
+thank me later. https://t.co/rB9lMiCqZU
+```
+
+^[raw/articles/thread-Deserclaude-2131088324253344150.md]
+
+### Reply evidence is not creator clarification
+
+| Reply author | Visible claim/question and boundary |
+|---|---|
+| a s (@48djds4mrtj) | Says the post appears coded with Claude while the linked material appears to use a video model; supplies `https://t.co/YvCUakQw8w`. This is a viewer's unresolved mechanism question, not evidence for code rendering or a named video model. |
+| jalen erso (@elvendor31) | Asks whether Claude was connected to Higgsfield and asserts Claude cannot make such 3D characters. This question does not establish a Higgsfield integration or a capability limit. |
+| MAILLUM (@AilenBoyy) | Asks for the skill name for rapidly escalating camera movement; no name or camera-control implementation is supplied. |
+| Luke (@lukeforstrategy) | Alleges the video is not the creator's and the creator is selling a skill that did not make it. This conflicts with the root's free-skill framing but establishes neither ownership nor actual payment terms. |
+| MD Shakib Hasan (@WestonShakib) | Says they grabbed the free skill and are still waiting for millions; an anecdotal reply, not a reproducibility test. |
+| Yash (@DalviYashraj) | Contrasts “Printing millions of views” with “Wasting millions/billions of tokens”; rhetorical cost criticism, not measured token use. |
+| Berry Belfout (@BerryBelfout), not fidelio (@fideliowastaken), Gabe (@Gabeeyiw) | Respectively question earnings, ask why a profitable operator is promoting it, and allege viewbotting; none supplies revenue or fraud evidence. |
+| Krish Bhakta (@KrishBhakta05), kaanumay (@kaanumay) | Criticize animation quality and excessive camera movement; these are viewer reactions, not inspected-media findings or objective benchmarks. |
+
+^[raw/articles/thread-Deserclaude-2131088324253344150.md]
+
+Other replies mix thanks/praise, Zack D Films defenses, objections to AI/slop and dead-internet-style content saturation, attribution complaints, and jokes; they do not supply missing implementation evidence. Omar (@kouhxp) mentions @atmoio and asks about “enjoy content studio”; this does not establish a tool relationship. Wordz (@crassusclay) posts only `https://t.co/KwctBuGzJR` after the mention. All reply bodies and authors remain verbatim in the raw source. No additional @Deserclaude post appears in this capture, so no creator clarification resolves the mechanism, ownership, free-versus-selling or outcome questions. ^[raw/articles/thread-Deserclaude-2131088324253344150.md]
+
+### Unavailable skill/media and workflow boundary
+
+The free-skill destination `https://t.co/d5NBZspSMv`, the root media/link `https://t.co/rB9lMiCqZU`, and the reply links are preserved literally but were not expanded, fetched or inspected. No skill name/file/content, installation interface, prompt, model/version, renderer, video-generation model, API/MCP connection, code, asset provenance, camera parameters, editing/render/export settings, execution cost or payment amount is available. Claude is named, not Claude Code. A skill promotion does not establish the [[skill-based-agent-architecture]] implementation or any code-first renderer; neither Remotion/HTML/Playwright/ffmpeg nor a Higgsfield pipeline should be imported from adjacent sources. This is a contested format/offer example, not an executable tutorial or independent validation. ^[raw/articles/thread-Deserclaude-2131088324253344150.md]
+
+## Finn: Vox/Kurzgesagt style-replication promotion (2026-12-10)
+
+[[finnardley]] claims “1 month ago i killed kurzgesagt with 1 prompt” and now replaced Vox's animator team with a free self-built Claude skill (`https://t.co/TlpzlaZog2`); the root describes Vox as **12.7M subs, 4B+ views**. The source contains 202 posts, including 10 by Finn, not a recovered workflow or evidence of channel replacement. His “$0 in ai generations” claim is explicitly qualified: an existing **Claude subscription**, with **nothing extra** paid. Free skill, no incremental generation spend and zero total production cost are different claims. ^[raw/articles/thread-finnardley-2131019245681050075.md]
+
+Finn says he built the skill himself, denies the suggested extra tweaks beyond one prompt plus skill, says it works on **antigravity**, and separately mentions **gemini**. The actual prompt, skill implementation, renderer, demo model/version/effort and voice tool remain unavailable. [[explainer-video-skill-workflows]] preserves complete literal posts and attributed technical questions; a question naming `opus 5.5`, `claude code`, higgsfield or `11labs` does not establish those as the stack, while `opus 6` is a viewer's speculation. Do not merge this mechanism with the separate Deser claim or import adjacent code-first/AI-generation pipelines. ^[raw/articles/thread-finnardley-2131019245681050075.md]
+
+Third-party feedback is mixed: @OftenWrong reports one-shotting from a topic in **10 minutes**, and @max4scale says they tried it; neither provides an inspected result or controlled reproduction. @PiotrUr90378992 alleges a Maryland/Taiwan size error; @animiotics and @Itsyopahadiboy criticize jiggly graphics/shaky motion tracking; @MalpaniSaket praises smooth easing. @PhillipsCarter_ contrasts visual replication with **25M subs**, **8M views per long-form video**, thousands of patrons and audience trust; these are the reply's figures, not verified analytics. Other replies criticize writing, deliberate animation, originality and video quality. This is audience-response evidence, not an independently viewed-media benchmark. ^[raw/articles/thread-finnardley-2131019245681050075.md]
+
+The free-skill website is also described by viewers as a funnel requiring a link to an X post, with several reports of broken links, already-following gates and failed downloads. No linked destination or interface was inspected, so the actual gate, download format, access terms, YouTube monetization eligibility and any channel outcome remain unverified. Complete source-specific access, quality and model/cost distinctions are in [[explainer-video-skill-workflows]]; all other reply authors/bodies remain in immutable raw. ^[raw/articles/thread-finnardley-2131019245681050075.md]
 
 ## Related
 

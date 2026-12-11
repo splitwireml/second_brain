@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-05 | Total pages: 1274
+> Last updated: 2026-12-11 | Total pages: 1283
 ## Entities
 <!-- People, programs, organizations, products, models -->
 [[0x-fokki]] — X creator documenting AI-native animation factories and viral short-form video research loops.
@@ -52,6 +52,7 @@
 [[andrus-better-stack]] — title: Andrus (Better Stack)
 [[anson-lin]] — Founder-content operator documenting repeatable X post formats: numbers, scars, build logs, proof receipts, contrast hooks, and outlier reuse.
 [[anthropic]] — title: Anthropic
+[[antibearthesis]] — Noah (@antibearthesis), source author of Wealth Day: time ownership, Enough, annual Operating Manual and source-bounded personal drawdown testimony; not independently verified investment advice.
 [[aparna-dhinakaran]] — X article author who maps AI "loop" discourse into execution, task, product, system, and human oversight layers.
 [[apify]] — source-described broad scraper library presented as the breadth-first MCP choice for Claude workflows.
 [[appcreator]] — AppCreator, a Paul Solt skill for making Xcode projects agent-friendly through scaffolding, Makefile build actions, and readable test output.
@@ -154,6 +155,7 @@
 [[denohawari]] — title: denohawari
 [[denohawari-chatgpt-seo-ranking]] — title: "How To Rank On ChatGPT in 100 Days (Complete Roadmap)"
 [[deronin]] — title: DeRonin
+[[deserclaude]] — Deser apps (@Deserclaude), source author of a contested free-Claude-skill/4.8M-view video promotion; ownership, payment and production mechanism remain unresolved.
 [[dflash]] — title: DFlash
 [[dhruvtwt]] — title: Dhruv
 [[dickie-bush]] — title: Dickie Bush
@@ -188,6 +190,7 @@
 [[falkordb]] — title: FalkorDB
 [[fatimarizwan]] — Fama (@fatimarizwan), X article author and Okara launch operator documenting a preparation-heavy viral product-launch sequence.
 [[figma]] — title: Figma
+[[finnardley]] — Finn (@finnardley), source-described free Vox-style Claude skill creator; subscription-qualified $0, antigravity claim and unavailable implementation remain bounded.
 [[firecracker]] — title: Firecracker
 [[firecrawl]] — title: Firecrawl
 [[florian-darroman]] — title: Florian Darroman
@@ -663,7 +666,7 @@
 [[ai-video]] — AI-assisted video generation and delivery, including property walkthroughs, shot-first directing, and Grok Imagine short-film production.
 [[ai-video-director-workflow]] — source-described shot-first cinematic AI-video pipeline with reference bibles, timed beats, model-per-shot routing, sound/edit/color control, and a Grok Imagine sealed-prompt branch.
 [[ai-video-marketing-used-car-reports]] — strategy for using AI-assisted video to market a trust-sensitive used-car background-report product.
-[[ai-video-virality-formats]] — reusable AI/short-form video structures plus outlier-score research and Three-Vector TikTok volume/velocity/signal-density execution.
+[[ai-video-virality-formats]] — Reusable AI-video formats and discovery/volume loops, with distinct contested Deser and Finn skill promotions, attributed cost/runtime clarifications and reply evidence.
 [[ai-website-production-loop]] — repeatable AI website workflow: references, design constraints, generated assets, agent implementation, polish, deployment, and reuse.
 [[ai-workflow-setup-service]] — AI workflow setup services with a source-separated weekly-agent validation sequence, Monday report schedule, approval gate and measured-hours-before-resale boundary.
 [[ai-youtube-channel-playbook]] — research-first and analytics-connected long-form YouTube workflow, including Nexlev MCP + Opus 5 and retention diagnosis.
@@ -721,6 +724,7 @@
 [[eval-engineering]] — evidence-driven agent gates covering judge bias, verdict-controlled runs, trajectory/component evals, trace-derived tests, and blast-radius rollout.
 [[event-driven-agent-routing-context]] — Exact Trigger filtering, Thread/Worker many-to-many pass-through, Inline & Spill and Chain of Recall contracts, plus gated speculative background execution.
 [[execution-over-consumption]] — Project-first learning and market feedback with seven-day sample-to-offer and complete 30-day/adaptive weekly AI learning-plan contracts.
+[[explainer-video-skill-workflows]] — Literal explainer-skill claim and reply evidence: authorship, prompt versus procedure, subscription costs, model/runtime/generator distinctions, downloads and unverified one-shot/quality reports.
 [[faceless-content-system]] — faceless publishing and monetization system extended with analytics-led FacelessOS research-to-script loops.
 [[faceless-digital-product-portfolio]] — zack’s faceless low-ticket PDF/template portfolio model, now connected to a clarity-first X growth loop and asset-light operations.
 [[faceless-x-growth-loop]] — X-specific faceless growth loop: unresolved conversation → saveable utility → insight replies → audience-described pain → product.
@@ -746,6 +750,7 @@
 [[human-in-the-loop]] — workflow architecture placing human judgment at goals, constraints, sampling, audit evidence, and final verdict checkpoints rather than every AI action.
 [[human-nature-meta-skill]] — Dan Koe framework treating human nature as the durable meta-skill beneath AI-era skills: survival, identity, and progress tensions translated into persuasion levers.
 [[instagram-ugc-system]] — AI-generated UGC distribution on Instagram/TikTok, including Seedance multi-account and source-described R.A.C.E./email-capture variants.
+[[investment-survival-valuation-and-return-evidence]] — Source-attributed survival, return skew, valuation and behavior evidence: complete historical figures, Company X illustration, quotations and causal limits, not verified returns.
 [[ios-app-mrr-guide]] — iOS app MRR playbooks spanning TikTok Smart+ paid acquisition and the ASO-first portfolio-factory variant.
 [[knowledge-management]] — Knowledge-management hub spanning goal-directed learning, capture-to-creation and source-bounded load-timed map/rules/skills/correction-diary design.
 [[lead-gen]] — B2B lead sourcing and qualification with owned-data/public-intent/net-new triggers, spend gates, ownership routing, and fast form/visitor follow-up.
@@ -769,6 +774,7 @@
 [[obsidian-knowledge-vault-system]] — Obsidian vault architecture for type-organized capture, automation, synthesis, and AI instruction layers.
 [[one-click-local-ai-deployment]] — product pattern for packaging hardware detection, model selection, local inference startup, and dashboard/workflow layers into a beginner-safe local AI server.
 [[one-person-business-2026]] — one-person AI business model extended with Machina's five-lane Viktor blueprint, custom agent decomposition, vault structure, memory levels, gates, and build sheet.
+[[ontology-velocity-investment-framework]] — Antonio Linares’s company-data/AI compounding investment framework, cross-linked to Noah’s distinct survival, valuation and annual operating-system counterweight without validating either source’s returns.
 [[outbound]] — Multichannel B2B outreach from intent/account mapping to source-specific reply-to-call, champion-move, and five-list cold-calling handoffs.
 [[paid-ad-creative-testing-and-economics]] — Kaleidoscoping title/5-hooks/180–210-word-body/3-CTA contract, five hook sources and checks, seven body formats, truth guardrails, LTGP case metrics and creative/conversion rules.
 [[paid-ad-research-and-market-diagnosis]] — Organic-to-paid gate, Andromeda/broad-targeting claims, three offer vectors and market filters, story bible/why-they-buy sheet/PCP, awareness and sophistication stages, big idea and belief research.
@@ -814,6 +820,10 @@
 [[viral-launch-system]] — Product-launch cluster spanning research, hooks, coordinated creator attention, conversion and buyer recall: caption-independent product naming, next-day memory tests, recurring creator posts, update mini-launches and qualitative attribution.
 [[virality-mechanics]] — behavioral-signal and platform-specific amplification mechanics, now including TikTok Three-Vector volume/velocity/signal-density and X sampled-distribution variants.
 [[viv-deep-agents-evals]] — Evaluation patterns for deep/compound agents, including separate grading of final outcome and tool-call trajectory.
+[[wealth-day]] — Noah’s annual Wealth Day operating system: full nine-block handoff, three investor types, one-page manual, yearly review and unverified bibliography, linked to domain detail.
+[[wealth-day-balance-sheet-and-zero-audit]] — Wealth Day Blocks 0–3 with literal net-worth/runway/freedom/savings formulas, Alex figures, Enough prompt, complete Zero Audit, US-tax caveats and first-timer/veteran paths.
+[[wealth-day-decision-cards-and-crash-manual]] — Wealth Day Blocks 6–8 with all seven decision-card fields, complete Crash Letter prompts/urgent exceptions, Alex and blank Operating Manuals, and annual review questions.
+[[wealth-day-investor-audit-and-portfolio]] — Wealth Day Blocks 4–5: exact cash-flow-matched XIRR benchmark method, all six scored prompts/cutoffs, four portfolio layers, sleeve limits, Alex automation and evidence constraints.
 [[x-organic-b2b-sales]] — X/Twitter content-to-inbound framework now extended with founder post formats: build logs, failures, value posts, receipts, contrast hooks, and milestone chapters.
 [[xarticle-httpstcooyx7sflxbj-2074526361159626959]] — Export-failure placeholder for a Shubham Saboo X article whose local bookmark export retained only metadata and a t.co shortlink.
 

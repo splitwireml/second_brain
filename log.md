@@ -2,6 +2,39 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-11] ingest | thread-Deserclaude-2131088324253344150
+- Tweet ID: `2131088324253344150`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-10/2026-12-10/thread-Deserclaude-2131088324253344150.md`.
+- Classification: substantive_local_promotional_thread_contested_skill_to_video_virality_claim_unavailable_skill_media.
+- Raw: `raw/articles/thread-Deserclaude-2131088324253344150.md`; complete source preserved byte-for-byte (8946 bytes); SHA-256(source bytes): `50251dc5ffafba7687afd301f83091b53559ad199368dcd028e4748bfe656fcf`.
+- Typed pages created: `/Users/mali/wiki/entities/deserclaude.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/deserclaude.md`, `/Users/mali/wiki/concepts/ai-video-virality-formats.md`.
+- Summary: Preserved the complete Deser apps thread and reused AI Video Virality Formats rather than inventing a renderer or a new tutorial concept. Added the central exact-handle creator entity; mechanically preserved the complete root post, free-skill/Claude/4.8M-view claims, reply questions on code versus video models and Higgsfield/3D/camera movement, ownership/selling/earnings/viewbotting allegations, token-cost rhetoric and the absence of creator clarifications. Root claims and reply claims remain separate; linked skill/media, implementation, payment terms and outcomes are unverified.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred media/linked continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes), live frontmatter sources/tags/links, source-specific technical preservation (68 exact terms), unique catalog/log entries; current live typed-page count 1283 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unchanged unrelated pre-existing global issues.
+
+## [2026-12-11] ingest | thread-finnardley-2131019245681050075
+- Tweet ID: `2131019245681050075`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-10/2026-12-10/thread-finnardley-2131019245681050075.md`.
+- Classification: substantive_local_promotional_thread_contested_explainer_skill_with_creator_cost_runtime_clarifications_unavailable_skill_media.
+- Raw: `raw/articles/thread-finnardley-2131019245681050075.md`; complete source preserved byte-for-byte (47913 bytes); SHA-256(source bytes): `b421fe81ae48e3640b4af9d01df3b1ab4dfe940059d1f4f714bd4795b02c368b`.
+- Typed pages created: `/Users/mali/wiki/entities/finnardley.md`, `/Users/mali/wiki/concepts/explainer-video-skill-workflows.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/finnardley.md`, `/Users/mali/wiki/concepts/ai-video-virality-formats.md`, `/Users/mali/wiki/concepts/explainer-video-skill-workflows.md`.
+- Summary: Preserved the full 202-post local Finn thread and all 10 creator posts. Added the exact-handle author and a bounded technical-evidence supplement to the mature AI-video formats concept, retaining its Deser section. Mechanically retained the complete root and relevant full reply bodies, separating creator authorship/one-prompt/Claude subscription/antigravity/gemini clarifications from third-party opus 5.5, Claude Code, opus 6, Higgsfield, 11labs, mobile/model/effort questions, download/follow-gate reports, 10-minute one-shot anecdote and data/motion/audience-quality criticism. Prompt, skill, renderer, media, voice stack, workflow files/settings and channel outcomes remain unavailable or unverified; no adjacent implementation was inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred media/linked continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes), live frontmatter sources/tags/links, source-specific technical preservation (206 exact terms), unique catalog/log entries; current live typed-page count 1283 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unchanged unrelated pre-existing global issues.
+
+## [2026-12-11] ingest | xarticle-how-to-master-the-game-of-money-2130369758831034744
+- Tweet ID: `2130369758831034744`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-10/2026-12-08/xarticle-how-to-master-the-game-of-money-2130369758831034744.md`.
+- Classification: substantive_local_x_article_personal_finance_framework_attributed_archival_content_unverified_returns_research_and_us_tax_rules.
+- Raw: `raw/articles/xarticle-how-to-master-the-game-of-money-2130369758831034744.md`; complete source preserved byte-for-byte (46913 bytes); SHA-256(source bytes): `48c5561bffe3ff3cd0a0cfbda74422e457f374fcd1d7e9c8f432c91ed46b4227`.
+- Typed pages created: `/Users/mali/wiki/entities/antibearthesis.md`, `/Users/mali/wiki/concepts/wealth-day.md`, `/Users/mali/wiki/concepts/investment-survival-valuation-and-return-evidence.md`, `/Users/mali/wiki/concepts/wealth-day-balance-sheet-and-zero-audit.md`, `/Users/mali/wiki/concepts/wealth-day-investor-audit-and-portfolio.md`, `/Users/mali/wiki/concepts/wealth-day-decision-cards-and-crash-manual.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/antibearthesis.md`, `/Users/mali/wiki/concepts/wealth-day.md`, `/Users/mali/wiki/concepts/investment-survival-valuation-and-return-evidence.md`, `/Users/mali/wiki/concepts/wealth-day-balance-sheet-and-zero-audit.md`, `/Users/mali/wiki/concepts/wealth-day-investor-audit-and-portfolio.md`, `/Users/mali/wiki/concepts/wealth-day-decision-cards-and-crash-manual.md`, `/Users/mali/wiki/concepts/ontology-velocity-investment-framework.md`.
+- Summary: Preserved Noah’s complete local money article and all original source sections. Added the exact-handle author and a Wealth Day hub with workflow-domain concepts for historical return/valuation/survival evidence, cash runway/Enough/Zero Audit, matched-cash-flow benchmarking/investor reflection/portfolio layers, and decision cards/Crash Letter/complete Operating Manuals. Connected the existing Ontology Velocity investment framework without treating business growth as proof of investment returns. Retained all numbers, quotations, hypothetical Alex/Company X calculations, prompts, allocation/score/waiting-period settings, veteran/first-timer variants, sources and caveats mechanically. Personal performance, cited studies, historical returns and US tax rules remain source-attributed and unverified; no personalized financial advice, external research, repaired metadata URL, implementation or missing artifact was invented.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred media/linked continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes), live frontmatter sources/tags/links, source-specific technical preservation (205 exact terms), unique catalog/log entries; current live typed-page count 1283 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unchanged unrelated pre-existing global issues.
+
 ## [2026-12-05] ingest | thread-aiishadahir-2124815060581163015
 - Tweet ID: `2124815060581163015`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-04/2026-11-23/thread-aiishadahir-2124815060581163015.md`.
 - Classification: substantive_local_single_author_religious_thread_with_unverified_attributed_dua_and_repentance_collection.

@@ -1,10 +1,10 @@
 ---
 title: "Ontology Velocity Investment Framework"
 created: 2026-04-11
-updated: 2026-04-11
+updated: 2026-12-11
 type: concept
 tags: [llm, marketing, method, monetization]
-sources: [raw/articles/antonio-linares-stock-market-wealth-2026-04-10.md]
+sources: [raw/articles/antonio-linares-stock-market-wealth-2026-04-10.md, raw/articles/xarticle-how-to-master-the-game-of-money-2130369758831034744.md]
 ---
 
 # Ontology Velocity Investment Framework
@@ -73,6 +73,12 @@ These properties cause revenue to rise faster than costs over the long term — 
 If a stock drops 90%, you can buy 10x more shares per dollar. At $1M allocated, that's $9M in extra purchasing power handed by the market's confusion. At $10M, $90M. At $100M, $900M.
 
 **The more confused the market, the bigger the gift.**
+
+## Source-separated counterweight: survival and price
+
+[[antibearthesis]] (Noah), in his December 8, 2026 article, supplies [[wealth-day]] as a separate personal-finance operating system rather than another AI-company selection thesis. Its [[investment-survival-valuation-and-return-evidence]] distinguishes a transformative technology, a durable company advantage, profitable reinvestment and a purchase price that does not already assume the upside. He pairs that analysis with cash runway, a forced-sale/Zero Audit, cash-flow-matched index benchmarking, explicit position limits, business-fact sell clauses and a prewritten Crash Letter. Noah does not establish or refute Linares's specific company theses; this cross-reference does not convert either source's examples into independently validated returns. ^[raw/articles/xarticle-how-to-master-the-game-of-money-2130369758831034744.md]
+
+This is attributed archival synthesis, not personalized investment or tax advice. Noah's cited studies, historical-return figures and US tax statements were not independently checked, and his Alex/Company X numbers are hypothetical. His claim that one can be right about the future and still lose money is a useful question to put beside this page's growth/moat narrative, not a verified finding about AMD, Tesla or Palantir. ^[raw/articles/xarticle-how-to-master-the-game-of-money-2130369758831034744.md]
 
 ## Related Concepts
 
