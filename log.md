@@ -2,6 +2,28 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-14] ingest | thread-lxd87257936-2131695511816298567
+- Tweet ID: `2131695511816298567`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-13/2026-12-12/thread-lxd87257936-2131695511816298567.md`.
+- Classification: substantive_local_secondary_technical_thread_moe_topk_calibration_with_mathematical_correction_conflicting_reproductions_and_unverified_portability.
+- Raw: `raw/articles/thread-lxd87257936-2131695511816298567.md`; complete source preserved byte-for-byte; SHA-256(source bytes): `b755b3b7419313174d9dac983e3a877a270591123dfd5327691f1932a6b76803`.
+- Typed pages created: `/Users/mali/wiki/entities/lxd87257936.md`, `/Users/mali/wiki/concepts/moe-topk-calibration-routing-evidence.md`, `/Users/mali/wiki/concepts/moe-topk-calibration-reproduction-evidence.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/moe-topk-norm-calibration.md`, `/Users/mali/wiki/concepts/mixture-of-experts.md`, `/Users/mali/wiki/entities/lxd87257936.md`, `/Users/mali/wiki/concepts/moe-topk-calibration-routing-evidence.md`, `/Users/mali/wiki/concepts/moe-topk-calibration-reproduction-evidence.md`.
+- Summary: Preserved the complete local Chinese secondary thread and integrated it into the existing MoE top-k norm-calibration cluster. Added the central lxd李先生 author and routing/portability plus reproduction-evidence supplements, retaining every full post body mechanically. Preserved the root metrics and claimed reduction-to-expansion origin while foregrounding eikoung’s coefficient/denominator correction, source-date unmerged-PR caveat, conflicting Basalt anecdotes and Sanurai’s corrected CUDA/RTX 5090 negative LiveBench results. Kept high/xhigh score/timing differences, necessarily-long-output limits, memory/QSA speculation, compatibility questions and peripheral tool/model mentions distinct from demonstrated capabilities. Existing AgentSparko bodies, technical terms, sources and interfaces remain unchanged and separately attributed; no paper, patch, port, model identity, merge status or benchmark result was independently verified.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred linked continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes), live frontmatter sources/tags/links, source-specific technical preservation (92 exact terms), unique catalog/log entries; current live typed-page count 1288 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues.
+
+## [2026-12-14] ingest | thread-AgentSparko-2131757665315369230
+- Tweet ID: `2131757665315369230`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-13/2026-12-12/thread-AgentSparko-2131757665315369230.md`.
+- Classification: substantive_local_secondary_technical_thread_training_free_moe_topk_token_alpha_norm_calibration_with_contested_runtime_throughput_claims_unavailable_paper_researcher_pr.
+- Raw: `raw/articles/thread-AgentSparko-2131757665315369230.md`; complete source preserved byte-for-byte; SHA-256(source bytes): `38a883bc61e8c315f6c6ffbdea89637617d7bd791142cc06abee9c16c3d1ee46`.
+- Typed pages created: `/Users/mali/wiki/entities/agentsparko.md`, `/Users/mali/wiki/concepts/moe-topk-norm-calibration.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/agentsparko.md`, `/Users/mali/wiki/concepts/moe-topk-norm-calibration.md`, `/Users/mali/wiki/concepts/mixture-of-experts.md`.
+- Summary: Preserved the complete local thread; added the central AgentSparko author and reusable MoE Top-k Norm Calibration concept, and integrated the existing Mixture of Experts hub. Mechanically retained every complete post body, proposed SGLang flags, manual path/methods/formula, token/global-alpha distinction, claimed numerical outcomes and technical replies. Separated throughput objections/anecdotes, unanswered compatibility/compounding questions and the unrelated handoff.md/Raspberry Pi4/Betelgeuse aside from the proposed technique. Original researcher, paper and proposed PR remain unavailable; no result, merge status, model identity or implementation was independently verified.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred linked continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes), live frontmatter sources/tags/links, source-specific technical preservation (44 exact terms), unique catalog/log entries; current live typed-page count 1288 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues.
+
 ## [2026-12-11] ingest | thread-Deserclaude-2131088324253344150
 - Tweet ID: `2131088324253344150`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-10/2026-12-10/thread-Deserclaude-2131088324253344150.md`.
 - Classification: substantive_local_promotional_thread_contested_skill_to_video_virality_claim_unavailable_skill_media.

@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-11 | Total pages: 1283
+> Last updated: 2026-12-14 | Total pages: 1288
 ## Entities
 <!-- People, programs, organizations, products, models -->
 [[0x-fokki]] — X creator documenting AI-native animation factories and viral short-form video research loops.
@@ -26,6 +26,7 @@
 [[adriansolarzz]] — title: adriansolarzz
 [[afwlaur]] — title: afwLaur
 [[agent]] — title: agent.md
+[[agentsparko]] — AgentSparko (@AgentSparko), secondary source relaying claimed Qwen4-35B-A3B token-alpha expert-count calibration, proposed SGLang interfaces and contested runtime/throughput evidence.
 [[ai-edge]] — AI content brand behind practical model setup and coding-workflow explainers on X.
 [[ai-growth-lab]] — title: AI Growth Lab
 [[ai-guides]] — AI Guides publishes practical AI workflow explainers, including a beginner-friendly Claude Code loop-engineering walkthrough.
@@ -270,8 +271,8 @@
 [[jack]] — source author of the Buzz launch article on shared human/agent workspaces.
 [[jacob-klug]] — Jacob Klug (@Jacobsklug), X article author documenting spec-driven autonomous coding loops with verifiers, trackers, and parallel runs.
 [[jakezward]] — Jake Ward (@jakezward), source author of a single-Google-AI-Overview, seven-day tracking, AI-pattern, citation-analysis, and page-building workflow.
-[[JayaGup10]] — title: JayaGup10
 [[jay-yang]] — Jay Yang (@Jayyanginspires), source author of the 2027 marketing playbook linking future-demand associations, organic angle validation, copy frameworks and paid creative economics.
+[[JayaGup10]] — title: JayaGup10
 [[jayanth]] — title: Jayanth
 [[jenni-ai]] — Brand/client in Matt's UGC guide, with source-described $1M MRR, distinct attributed video-revenue anecdotes, and a 40-follower promotional-post gate.
 [[jev]] — TypeSafe AI System One model for typed, calibrated agent decisions rather than text generation.
@@ -317,6 +318,7 @@
 [[lovable-dev]] — hosted no-code app builder with a source-described multi-task route for parallel spec-driven build-test-fix loops.
 [[ltx-2-3]] — title: LTX-2.3
 [[lumenxbt]] — Lumen (@lumenxbt), X creator whose local thread preserves Patrick Winston's source-described “How to Speak” public-speaking framework.
+[[lxd87257936]] — lxd李先生 (@lxd87257936), secondary source relaying Qwen4 expert-count calibration with root metrics, mathematical corrections, contradictory replication reports and workload limits.
 [[lyra-2-0]] — title: Lyra 2.0
 [[m0h]] — title: m0h
 [[mahnoor-fatima]] — title: Mahnoor Fatima
@@ -763,9 +765,13 @@
 [[mascot-driven-app-growth]] — Mascot-led growth framework for utility apps, persistent characters, and faceless AI UGC.
 [[meta-ad-funnel-architectures]] — Meta-ad funnel architectures, listicle pre-sell and awareness-matched conversion, linked to separate market-diagnosis and kaleidoscoped creative/economic contracts.
 [[metacognition-human-ai-systems]] — computational-debugging framework for the human half of human–AI work: operating level, search phase, reality contact, and budget.
+[[mixture-of-experts]] — Sparse expert routing with source-bounded inference-time calibration, original-coefficient correction and unresolved quality/runtime/throughput replication disagreement.
 [[mobile-app-organic-virality]] — Organic mobile-app growth from visual product ideas and conversion-weighted short-form research, now including format-first product design, ICP casting, and cross-creator propagation.
 [[model-agnostic-agent-harness]] — Model-swappable harness scaffolding with task-specific refinement and a distinct continuous event-driven Router/Worker, asynchronous runtime, BYOM/state and Watchdog architecture proposal.
 [[model-driven-interactive-explanations]] — Model-driven HTML explanation machines: ten exact prompts, causal model and step interactions, still/frame checks, seeked recording/audio, isolated parallel builds, publishing and parameter exploration.
+[[moe-topk-calibration-reproduction-evidence]] — MoE calibration reproduction evidence: Basalt/Spark anecdotes versus corrected CUDA/RTX 5090 LiveBench results, full high/xhigh timings and necessarily-long-output boundary.
+[[moe-topk-calibration-routing-evidence]] — MoE calibration routing evidence: full Chinese root, original-top-eight denominator correction, claimed paper origin, source-specific interfaces and unverified memory/portability speculation.
+[[moe-topk-norm-calibration]] — Shared MoE top-k calibration method with separately attributed SGLang interfaces, coefficient/denominator correction, root metrics and conflicting reproduction evidence.
 [[motion-website-service-playbook]] — source-described productized motion-website workflow using Higgsfield MCP, Claude/Claude Code, reusable skills, and niche-specific reskinning.
 [[multi-agent-orchestration]] — Agent coordination across explicit handoffs, production fleets and continuous global Router/task-isolated Worker architectures, with source-specific gates, state and evidence boundaries.
 [[multilingual-faceless-product-arbitrage]] — AI-assisted expansion of faceless digital products into underserved language markets with native review, local pricing, and local operators.
@@ -846,6 +852,10 @@
 
 
 
+
+
+
+
 ## Queries
 [[ai-motion-animation-app-demo-toolkit]] — curated code-authored motion graphics, app-demo renderers, skills, and HTML-to-MP4 workflows.
 [[buzz-for-graph-loop-pipelines]] — evaluates Buzz as a control plane/evidence layer versus a native graph or loop executor.
@@ -856,3 +866,4 @@
 [[landing-page-implementation-map]] — detailed implementation map for animated, 3D, cinematic, and 10k-level landing pages, including levels, appropriateness, techniques, stack, and verification.
 [[reddit-research-source-vs-twitter-distribution]] — Disambiguates the article’s platform roles: Reddit is the source of pain language; Twitter/X appears to be the stated posting channel; the “page” is the faceless niche distribution asset/product line.
 [[why-people-post-problems-in-threads-in-ai-age]] — Explains why public threads remain valuable market evidence: people seek lived experience, validation, social proof, and multiple perspectives rather than only private answers.
+
