@@ -1,12 +1,13 @@
 ---
 title: TikTok Account Infrastructure
 created: 2026-05-06
-updated: 2026-10-07
+updated: 2026-12-15
 type: concept
 tags: [account-warming, content-infrastructure, distribution, tiktok]
-sources: [raw/articles/thread-codi_fyy-2050594569675481584.md, raw/articles/xarticle-no-bs-guide-to-ai-ugc-at-scale-2049286061105483868.md, raw/articles/xarticle-i-went-from-filming-ugc-in-my-room-to-14b-views-in-2107530746923823444.md]
+sources: [raw/articles/thread-codi_fyy-2050594569675481584.md, raw/articles/xarticle-no-bs-guide-to-ai-ugc-at-scale-2049286061105483868.md, raw/articles/xarticle-i-went-from-filming-ugc-in-my-room-to-14b-views-in-2107530746923823444.md, raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
 related_entity: [[codi-fyy]]
 author: [[codi-fyy]]
+contradictions: [ai-ugc-persona-factory]
 ---
 
 # TikTok Account Infrastructure
@@ -71,3 +72,17 @@ The overlapping day 4 boundary and ‘three days’ description are preserved ra
 Matt warns against rewriting good formats because of account health. This heuristic provides no formal diagnostic interface, baseline, shadowban test, appeal method, or disambiguation of other causes; it remains attributed rather than a verified platform diagnosis. ^[raw/articles/xarticle-i-went-from-filming-ugc-in-my-room-to-14b-views-in-2107530746923823444.md]
 
 For campaign health, [[format-propagation]] adds the distinct account concentration rule: no single account should drive most views; one account supplying **50%** is Matt's single-point-of-failure/shadowban example. Monitor account health and rotate underperforming creators; no score or rotation threshold is given. The detailed four-stage human-UGC protocol, ICP/recommender selection and product-conversion work are in [[ugc]]. ^[raw/articles/xarticle-i-went-from-filming-ugc-in-my-room-to-14b-views-in-2107530746923823444.md]
+
+## Conflicting same-day/no-SIM variant (Ernesto Lopez, December 12, 2026)
+
+[[ernesto-software]] reports **30 TikTok accounts on 4 cheap phones**, bought on **Amazon for about $100 each**, **7 or 8 accounts per phone**, **no SIM card**, **wifi only**, and **one Outlook email per account**. This is a source-described setup, not a verified capacity limit or platform policy. It differs from the SIM/in-country emphasis and one-to-three-account persona protocol above; no phone model, country, OS, device fingerprint, VPN/proxy settings, IP geography or account-security controls are disclosed. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+The handoff is **Viktor writes usernames and bios in Slack → VA creates accounts using those details**. The founder does not post personally, and the **VA charges about $100 per account for 60 post/month**. [[viktor]] reportedly sends a **daily** report for **20-30 pages**: published posts/missed pages, top pages, and formats with **high converting comments**, then drafts VA pay from actual posting. No report schema, attribution, connector setup, permissions, payment execution or exact schedule is supplied. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+### Keep warmup and account-health disagreement explicit
+
+Lopez rejects scrolling **for a week** before posting. They allegedly scrolled **10-15 minutes**, posted **the same day**, initially saw **24 - 100 views** on some accounts and **1,000** on others, and later reached **70,000 in 1 post** on accounts that began at **24 views**. He says shadow bans do not exist and low views reflect content not worth distributing. His recap says **no warmup is needed**, while his body describes brief use. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+These are **conflicting attributed positions**, not an update that erases Matt's **days 1–4 / days 4–7**, **15–30 minutes a day**, **40-follower Jenni gate**, account-health/shadowban explanation, or the earlier persona protocol in [[ai-ugc-persona-factory]]. The anecdote does not establish a universal diagnostic or disprove suppression. The broad SIM/warmup assertions in this page's older overview should be read as earlier sources' framing, not settled platform facts. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+Lopez reports **30 new accounts → 101k views in 3 days** and **20 more for another app → 589,000 views in 4 days**, not a controlled comparison with warmed accounts. See [[mobile-app-organic-virality]] for research, production, four laws, numeric inconsistencies and promo boundaries. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]

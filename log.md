@@ -2,6 +2,61 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-15] ingest | thread-MiaAI_lab-2132521664357240889
+- Tweet ID: `2132521664357240889`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-14/2026-12-14/thread-MiaAI_lab-2132521664357240889.md`.
+- Classification: substantive model-announcement excerpt in an export-error thread; full thread unavailable.
+- Raw: `raw/articles/thread-MiaAI_lab-2132521664357240889.md`; complete source preserved byte-for-byte; SHA-256(source bytes): `8dfa6a5a98ccce1dbe377c1c228603fa7c80a21479e2cac5c9f914d8ae49639d`.
+- Typed pages created: `/Users/mali/wiki/entities/miaai-lab.md`, `/Users/mali/wiki/entities/realtime-1-mini.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/miaai-lab.md`, `/Users/mali/wiki/entities/realtime-1-mini.md`, `/Users/mali/wiki/concepts/speech.md`.
+- Summary: Mia's surviving announcement excerpt attributes Realtime-1-Mini, an open-weights 35B-A3B audio model, to Fish Audio. Simultaneous listening/thinking, tone and hesitation understanding, interruption handling and sentence-completion turn-taking remain source claims, as do downloadable/free/private availability and DGX Spark co-location alongside literal Qwen4-35B. The existing Speech concept separates interaction behavior from recognition/synthesis and unverified deployment; unavailable thread content, architecture, license, repository, commands and configuration are not reconstructed.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes), live frontmatter sources/tags/links, source-specific technical preservation (99 exact terms), unique catalog/log entries; current live typed-page count 1300 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues.
+
+## [2026-12-15] ingest | thread-TokenGremlin-2132062028676112460
+- Tweet ID: `2132062028676112460`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-14/2026-12-13/thread-TokenGremlin-2132062028676112460.md`.
+- Classification: substantive local thread; two-prompt browser racing/cyberpunk build claim with exact prompts, creator clarifications and attributed competing technical replies.
+- Raw: `raw/articles/thread-TokenGremlin-2132062028676112460.md`; complete source preserved byte-for-byte; SHA-256(source bytes): `42d5459813bc40594964e91dc106f8591e73117e6d1d9d2431c1af3cb3583cd0`.
+- Typed pages created: `/Users/mali/wiki/concepts/browser-racing-game-build-prompts.md`, `/Users/mali/wiki/concepts/browser-game-effort-and-reproduction.md`, `/Users/mali/wiki/concepts/browser-racing-game-runtime-and-gameplay.md`, `/Users/mali/wiki/concepts/browser-game-art-direction-and-comparisons.md`, `/Users/mali/wiki/concepts/browser-game-interface-and-handoff-questions.md`, `/Users/mali/wiki/entities/tokengremlin.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/browser-racing-game-build-prompts.md`, `/Users/mali/wiki/concepts/browser-game-effort-and-reproduction.md`, `/Users/mali/wiki/concepts/browser-racing-game-runtime-and-gameplay.md`, `/Users/mali/wiki/concepts/browser-game-art-direction-and-comparisons.md`, `/Users/mali/wiki/concepts/browser-game-interface-and-handoff-questions.md`, `/Users/mali/wiki/entities/tokengremlin.md`, `/Users/mali/wiki/concepts/playable-web-game-brief.md`, `/Users/mali/wiki/concepts/blender.md`.
+- Summary: Creator claims two prompts, 1 hour and 2 minutes, 3.6% of $200 Pro quota, Python-generated Blender projects and a 9.99 MB Three.js/WebGPU racer. Exact prompts and relevant post bodies retain procedural asset/audio/physics claims; quota-cutoff dispute, unspecified interface/effort/skills, heterogeneous play reports and handling/art criticism remain attributed and unresolved. No artifact, linked evidence or current model capability was verified.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes), live frontmatter sources/tags/links, source-specific technical preservation (222 exact terms), unique catalog/log entries; current live typed-page count 1300 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues.
+
+## [2026-12-15] ingest | xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675
+- Tweet ID: `2131771037737992675`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-14/2026-12-12/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md`.
+- Classification: substantive_local_x_article.
+- Raw: `raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md`; complete source preserved byte-for-byte; SHA-256(source bytes): `b176a4857664cce7de7a941609fb0c12ca25f4ed92d2b11586a3fe151c63d3c4`.
+- Typed pages created: `/Users/mali/wiki/entities/volumereel.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/ernesto-software.md`, `/Users/mali/wiki/entities/viktor.md`, `/Users/mali/wiki/entities/volumereel.md`, `/Users/mali/wiki/concepts/mobile-app-organic-virality.md`, `/Users/mali/wiki/concepts/tiktok-account-infrastructure.md`.
+- Summary: Organic TikTok app acquisition through Claude/Gemini-assisted format research, reaction-plus-demo content, cross-account hook iteration and human detail review; VA account creation and posting coordinated by Viktor in Slack, with conflicting warmup/shadowban positions, source arithmetic inconsistencies and unverified promotional results kept explicit.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes), live frontmatter sources/tags/links, source-specific technical preservation (138 exact terms), unique catalog/log entries; current live typed-page count 1300 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues.
+
+## [2026-12-15] ingest | thread-anstapnever-2131756494874108124
+- Tweet ID: `2131756494874108124`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-14/2026-12-12/thread-anstapnever-2131756494874108124.md`.
+- Classification: substantive_local_promotional_3d_animation_game_toolkit_tier_list_with_creator_clarification_and_unverified_engineer_leak.
+- Raw: `raw/articles/thread-anstapnever-2131756494874108124.md`; complete source preserved byte-for-byte; SHA-256(source bytes): `104634ebb5f001ced7d0f1d6cbab5d3427eaf918b1dd6e589867d5e3d79adc20`.
+- Typed pages created: `/Users/mali/wiki/entities/anstapnever.md`, `/Users/mali/wiki/concepts/agent-assisted-3d-animation-and-game-toolkit.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/anstapnever.md`, `/Users/mali/wiki/concepts/agent-assisted-3d-animation-and-game-toolkit.md`, `/Users/mali/wiki/concepts/code-first-launch-video-production.md`.
+- Summary: Preserved the complete local tier-list thread and added the central anstap author plus a bounded 3D-animation/game-toolkit supplement to the existing code-first video cluster. Mechanically retained every post body, all twenty tool descriptions and tier positions, literal model/count strings, unresolved URLs and the creator’s reusable-repository clarification. Kept truth-check, engineer-name, firsthand-use, disbelief and industry-reaction replies separately attributed. The alleged OpenAI-engineer leak, model reality, one-prompt outcomes, repository identities and promised guide remain unverified or unavailable; Carrera and earlier source-specific toolchains are unchanged.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes), live frontmatter sources/tags/links, source-specific technical preservation (218 exact terms), unique catalog/log entries; current live typed-page count 1300 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues.
+
+## [2026-12-15] ingest | thread-0xCarrera-2131787198781440277
+- Tweet ID: `2131787198781440277`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-14/2026-12-12/thread-0xCarrera-2131787198781440277.md`.
+- Classification: substantive 14-repo promotional excerpt with export_error; not empty stub; not recovered thread.
+- Raw: `raw/articles/thread-0xCarrera-2131787198781440277.md`; complete source preserved byte-for-byte; SHA-256(source bytes): `c30c492aff50ae3d6a4ac53a859cba272c48696046b66277fa69da729c5de0a7`.
+- Typed pages created: `/Users/mali/wiki/entities/0xcarrera.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/0xcarrera.md`, `/Users/mali/wiki/concepts/code-first-launch-video-production.md`.
+- Summary: substantive 14-repo promotional excerpt with export_error; not empty stub; not recovered thread
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes), live frontmatter sources/tags/links, source-specific technical preservation (75 exact terms), unique catalog/log entries; current live typed-page count 1300 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues.
+
 ## [2026-12-14] ingest | thread-lxd87257936-2131695511816298567
 - Tweet ID: `2131695511816298567`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-13/2026-12-12/thread-lxd87257936-2131695511816298567.md`.
 - Classification: substantive_local_secondary_technical_thread_moe_topk_calibration_with_mathematical_correction_conflicting_reproductions_and_unverified_portability.

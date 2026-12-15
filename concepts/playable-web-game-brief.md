@@ -1,10 +1,10 @@
 ---
 title: Playable Web-Game Brief
 created: 2026-07-30
-updated: 2026-07-30
+updated: 2026-12-15
 type: concept
 tags: [workflow, web-development, ui-design, creative]
-sources: [raw/articles/thread-zeuuss_01-2081837342726214087.md]
+sources: [raw/articles/thread-zeuuss_01-2081837342726214087.md, raw/articles/thread-TokenGremlin-2132062028676112460.md]
 related_entity: [[zeuuss-01]]
 ---
 
@@ -46,6 +46,14 @@ The HUD must show score top-right, a coin counter, a BOOST energy bar, 3 hit-poi
 ## Delivery constraints and evidence boundary
 
 The requested outcome is “smooth, juicy, and instantly playable in the browser,” with original assets and characters only—no logos, no brand marks, and no real game titles. This is a source-provided design/build brief, not evidence that an implementation exists, runs, or passed QA. The source names no command, configuration, parameter beyond the gameplay/UI values above, file format, path, deployment host, audio pipeline, accessibility behavior, performance target, browser compatibility matrix, or testing/evaluation procedure; none is inferred here. ^[raw/articles/thread-zeuuss_01-2081837342726214087.md]
+
+## Racing/cyberpunk brief: richer artifact claims, still source-bounded
+
+The December 13–14, 2026 [[tokengremlin]] thread extends this concept from the earlier magic-carpet design request to a claimed playable artifact. GPT-6.3 Astra is the source's model label, not a verified current product fact. Prompt 1 asks for a photorealistic AAA Forza Horizon-inspired Japanese open-world racer with architecture/storefronts/crowds/traffic, sports cars, drifting/suspension/collisions, engine audio/racing AI, wet asphalt/weather/reflections/clouds/rain, chase camera/minimap/speedometer/objectives/free roam and smooth 60+ FPS. Prompt 2 asks to replace placeholders with Blender assets and transform it into a cyberpunk/nature world with robotic dragons, autonomous robots, wildlife, waterfalls/rivers/vegetation/landscapes; it specifies PBR/procedural generation/volumetrics/lighting/physics/animation and permits several hours of iterative polish. Both prohibit external assets. This does not change the earlier source's separate no-existing-IP/no-real-game-title constraint. ^[raw/articles/thread-TokenGremlin-2132062028676112460.md]
+
+The creator claims two user prompts, 1 hour and 2 minutes, 3.6% of a $200 Pro quota; Python-generated 10 Blender projects; over 112,000 triangles per playable sports car with interiors/mirrors/driver-arm inverse kinematics; 120 Hz physics; procedural engine/rain/waterfall/train audio; J cinematic tour; one 9.99 MB HTML file using Three.js/WebGPU. The reusable distinction is brief → generated asset projects → browser artifact → runtime/gameplay evaluation: two user messages do not imply no agent iteration, and 60+ FPS is a request, not a measurement. [[browser-racing-game-build-prompts]] preserves complete creator prompts and all creator bodies. No source scripts/commands/file paths/version pins/export or packaging method are available. ^[raw/articles/thread-TokenGremlin-2132062028676112460.md]
+
+A third party claims exact counts of 112,946 and 112,498 triangles for two cars including 4 wheels and 1/120-second physics, yet questions whether the local-0:08 second prompt falls within a December-13-00:00-UTC quota screenshot; unresolved in the export. No conversion of quota share to API spend is justified. [[browser-game-effort-and-reproduction]] retains quota/reproduction/model/interface/effort/skills questions and contrary anecdotes; [[browser-game-interface-and-handoff-questions]] preserves complete setup, engine, release and multiplayer questions. [[browser-racing-game-runtime-and-gameplay]] retains laptop/mobile play reports, access failure, handling/audio/AI/objective criticisms and requested mechanics; [[browser-game-art-direction-and-comparisons]] keeps art-direction/template allegations, engine alternatives and speculative ports separate. Neither a source-claimed playable demo nor favorable anecdotes establish AAA completeness, compatibility or production readiness. No game, links or code were fetched/executed, and no Carrera/anstap toolchain is inferred. ^[raw/articles/thread-TokenGremlin-2132062028676112460.md]
 
 ## Related
 

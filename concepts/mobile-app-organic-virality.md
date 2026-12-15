@@ -1,11 +1,12 @@
 ---
 title: Mobile App Organic Virality
 created: 2026-07-10
-updated: 2026-10-07
+updated: 2026-12-15
 type: concept
 tags: [mobile-apps, viral-marketing, virality, user-acquisition, instagram]
-sources: [raw/articles/xarticle-how-i-marketed-my-screen-time-app-to-1000000-with--2074524268285538350.md, raw/articles/xarticle-how-to-turn-a-boring-study-app-into-5m-with-one-ma-2074823642798563727.md, raw/articles/xarticle-how-to-promote-your-app-on-reddit-2079081162014904353.md, raw/articles/xarticle-i-manually-studied-30600-ios-apps-making-20k-100km-2100537116635672690.md, raw/articles/xarticle-i-went-from-filming-ugc-in-my-room-to-14b-views-in-2107530746923823444.md]
+sources: [raw/articles/xarticle-how-i-marketed-my-screen-time-app-to-1000000-with--2074524268285538350.md, raw/articles/xarticle-how-to-turn-a-boring-study-app-into-5m-with-one-ma-2074823642798563727.md, raw/articles/xarticle-how-to-promote-your-app-on-reddit-2079081162014904353.md, raw/articles/xarticle-i-manually-studied-30600-ios-apps-making-20k-100km-2100537116635672690.md, raw/articles/xarticle-i-went-from-filming-ugc-in-my-room-to-14b-views-in-2107530746923823444.md, raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
 related_entity: [[pushscroll]]
+contradictions: [format-propagation]
 ---
 
 # Mobile App Organic Virality
@@ -78,3 +79,64 @@ His claimed evidence includes one product-purpose video above 15M views, another
 Comment conversion work starts at 10–20k views: intent/principles rather than scripted wording, informal lowercase/occasional typo, personal-account seeding mixed with campaign accounts, answers to ‘what app is this?’, and distinguishing engagement-producing arguments from flat-out negativity he removes ASAP. Founder-owned taste prescribes formats/hooks and rejects AI-written scripts; creators execute. The days 1–4/days 4–7 warmup and 40-follower Jenni gate are preserved in [[tiktok-account-infrastructure]], not merged with other creators' different timing. ^[raw/articles/xarticle-i-went-from-filming-ugc-in-my-room-to-14b-views-in-2107530746923823444.md]
 
 For scale, [[format-propagation]] preserves additive one-variable tests, cross-account/cross-face replication, the **50% proven / 25% iterations / 25% moonshots** portfolio, and account concentration risk (one account at 50% of views). Matt retains **20% upfront direction / 5% final taste** and delegates **75% execution/management**. These human-creator operations are distinct from AI-avatar/model production chains elsewhere in the wiki. ^[raw/articles/xarticle-i-went-from-filming-ugc-in-my-room-to-14b-views-in-2107530746923823444.md]
+
+## AI-assisted multi-account volume variant (Ernesto Lopez, December 12, 2026)
+
+[[ernesto-software]] proposes an organic **TikTok** operation: multiply accounts and hook variants, use AI for research/production, retain human detail review, and delegate posting to a VA coordinated through [[viktor]] in **Slack**. The source title claims **$25k/mo in 30 days**, whereas the body says his **first app hit $20k/mo in its first 30 days with 0 experience**; these are distinct assertions, not a reconciled or verified MRR result. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+### Reported outcomes and operating inputs
+
+- **30 brand-new accounts:** **101k views in their first 3 days** for a new app.
+- **20 more accounts for another app using volumereel.com:** **589,000 views within 4 days**, plus **100s of trials** for his new app. No attribution join, exact trial count or fully resolved app/cohort mapping is provided.
+- **Claude** and the literal source model label **GPT 6.3 astra** allegedly enable volume for basically **$0 spend**. No Claude model version or GPT 6.3 astra configuration is supplied; no capability or zero-cost claim was tested.
+- All **30 accounts** reportedly run on **4 cheap phones** bought on **Amazon for about $100 each**, **7 or 8 TikTok accounts on each**, **no SIM card**, **wifi**, and **one Outlook email per account**.
+- The founder says they do not post themselves: a **VA charges about $100 per account for 60 post/month**. **Viktor writes usernames and bios in Slack → VA makes accounts with those details**. No phone model, OS, country, VPN/proxy setup, account-security procedure, email automation or scheduler is specified. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+### Conflicting warmup prescription
+
+Lopez disputes needing to scroll **for a week** to avoid a shadowban: he reports **10-15 minutes** of scrolling and posting the **same day** as creation. Initial results were **24 - 100 views** on some accounts and **1,000 views** on others; he says accounts starting at **24 views** later got **70,000 in 1 post**. He asserts shadow bans are a myth and TikTok simply knows whether content deserves distribution. His recap's no-warmup claim is stronger than the body, which includes brief use. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+This disagrees with the multi-day/warmed-account and shadowban explanations in [[tiktok-account-infrastructure]] and [[format-propagation]]. These anecdotes do not establish absence of suppression, universal account capacity, or safety/compliance of replication. Neither position supplies a controlled account-health test; newer publication alone does not settle the conflict. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+### Research → format library → variant tests
+
+1. **Start with what already went viral**, not guesses. Tell **Claude to scrape TikTok and find competitors**; Lopez also uses a **gemini api Key** so Claude can analyze video contents and explain why they work. No scraper, API endpoint, permissions, Gemini version or output is supplied.
+2. Have **Claude make a website containing the formats**. Study them **one by one** for replicability and conversion indications **in comments**; comments are a proxy, not measured conversion attribution.
+3. The line below is literal source text, checked against the complete local bytes. **No prompt text follows it in the export**, so there is no recoverable literal prompt to reproduce:
+
+> then I send this prompt to Claude.
+
+4. Make each format **a few different ways across different pages**, holding the format but varying **hooks**. After **a few days**, identify the winner and double down. His contrast is **2 post a day** versus **40 or 60 post a day**, each hitting a different angle. The recap calls this **A/B testing**, but supplies no randomization, sample-size gate, metric definition or statistical method.
+5. His **Steal like an artist** / **virality is not luck, its engineered** thesis means inspect **music, font, timing between cuts, lighting, enviroment, and hook**. His adaptation of a **200k-view** format allegedly reached **549k**, later **1.6M**, which he calls **almost 10x**. Arithmetic from those figures is **8×** for 1.6M/200k; retain the source's claim without endorsing its ratio. Human review adjusts the details. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+### Production and workload limits
+
+- Lopez reports **500,000 views using volumereel.com**, allegedly containing **3500 reactions**. The recipe is **Claude makes batches using those reactions + attaches an app demo**, which Claude supposedly **records itself using computer use**. [[volumereel]] is the reaction-library role, not a specified computer-use interface.
+- **Slideshows** are another replicable format: send the reference link, let Claude make a copy, then **review and adjust details** because virality is in the details. No literal slideshow prompt, permission grant or demonstrated quality result is supplied.
+- He also mentions viral animations **100% made with code**, costing **$0 to make**, but names **no animation library, renderer, command, code, generation parameter or handoff**. No adjacent motion/video stack is inferred.
+- The literal workload claim below is internally inconsistent: **20 × 2 = 40**, not 60. The recap separately instructs Claude to make 60 posts/day; no extra account cohort is invented to reconcile the statements.
+
+> 20 accounts posting 2 times a day is 60 posts
+
+- **Basically $0** content spend and **$0** animation cost exclude or fail to account for the stated phone and VA costs. No all-in budget, token usage, subscription/API bill or profitability calculation is given. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+### Four laws and daily operations
+
+The four laws are **volume, iteration, consistency, quality**: post **every single day no matter what**; take **unreasonable levels of action** because more posts supply more data; try many angles; and maintain **Steal like an artist** detail quality even though volume makes it hard. He says quality is probably most important and without it the result is **spamming**. Mastering all four supposedly leaves **0% chance you will fail**: promotional certainty, not an established success probability. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+Checking **20-30 pages per day** is delegated to **Viktor in Slack**. Its reported **daily** handoff is **which posts went up and which pages missed → top pages → formats with high converting comments**. It also **drafts VA pay based on what actually went up**. No report schema, conversion definition, attribution system, collection connector, payroll execution, approval control, run transcript, posting API, schedule time or timezone is provided. Human creative review is explicit; autonomous account creation or payment is not. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+### Literal recap and commercial boundary
+
+The following recap is checked byte-for-byte against a mechanically extracted local-source block. Its page-writing wording is imprecise: the body assigns **usernames/bios** to Viktor and **account creation** to the VA:
+
+> 4 cheap phones, 7 or 8 accounts each, 1 Outlook email per account
+> no warmup is needed, shadowbans do not exist
+> find viral formats and A/B test your own versions
+> let Claude make 60 posts a day
+> get better at volume, iteration, consistency and quality every week
+> Viktor writes the new pages and checks the numbers for you in Slack
+
+Lopez promotes **@viktor_com**, **free to start**, code **ERNESTO100**, a link in the **first reply**, and **#AIemployee**. That reply, any phone images, the referenced Slack example, a hidden prompt and example media are absent from the supplied article. No media or continuation was reconstructed. Revenue, trials, views, timing, tool abilities, cost and promo terms are **source-attributed, not independently verified**. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+This is an **organic VA/account portfolio**, not the paid-social backend in [[ai-ugc-ad-scaling-system]]. It shares winning-mechanism adaptation with [[format-propagation]], but Lopez explicitly uses AI for production while Matt rejects AI-written hooks/scripts. Neither local source compares the methods experimentally. The feedback heuristic does not prove profitable growth or grant rights to original assets. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]

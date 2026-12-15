@@ -1,10 +1,10 @@
 ---
 title: Code-First Launch Video Production
 created: 2026-07-12
-updated: 2026-12-05
+updated: 2026-12-15
 type: concept
 tags: [ai-video, video-generation, agent, workflow, coding, content, marketing, product, framework, x-article]
-sources: [raw/articles/xarticle-how-we-made-our-yc-launch-video-in-15-days-with-fa-2075672770483269788.md, raw/articles/xarticle-how-i-make-10k-launch-videos-for-0-with-opus-55-fu-2104446706741825818.md, raw/articles/thread-0xCodila-2107119130239185232.md, raw/articles/post-francescoinweb3-how-i-make-videos-with-claude-in-5-steps-most-ai-v-2111190424647782538.md, raw/articles/article-kinetic-film-launch-films-in-code-made-with-scenar-2115809258105115074.md]
+sources: [raw/articles/xarticle-how-we-made-our-yc-launch-video-in-15-days-with-fa-2075672770483269788.md, raw/articles/xarticle-how-i-make-10k-launch-videos-for-0-with-opus-55-fu-2104446706741825818.md, raw/articles/thread-0xCodila-2107119130239185232.md, raw/articles/post-francescoinweb3-how-i-make-videos-with-claude-in-5-steps-most-ai-v-2111190424647782538.md, raw/articles/article-kinetic-film-launch-films-in-code-made-with-scenar-2115809258105115074.md, raw/articles/thread-0xCarrera-2131787198781440277.md, raw/articles/thread-anstapnever-2131756494874108124.md]
 related_entity: [[trope]]
 author: [[matt-chow]]
 ---
@@ -163,3 +163,35 @@ The promised full setup, prompt and 10 open-source skills are in an article unav
 [[scenario]]'s [[kinetic-film]] is a distinct `scenario-kinetic-film` Claude-skill branch: brief → beat sheet → exact-tempo Scenario MCP music → measured downbeats/drop and one-shot sound kit → beat-grid block spec → one-web-page code motion → headless Chrome 4K render → frame-level checks. Scenario supplies music/sound effects; the moving camera, whip pans, colour flips/grounds, extruded 3D type, fly-through letters and real motion blur are code, not generated motion. The shown film reuses earlier Scenario audio and recorded key clicks, whereas new films use the MCP generation workflow. ^[raw/articles/article-kinetic-film-launch-films-in-code-made-with-scenar-2115809258105115074.md]
 
 The shown demonstration claims fourteen scenes at 174 BPM, `51.8 s · 3,108 frames`, a thirteen-block engine, `30%` stillness against `40% or less`, `0` holds longer than `0.6 s` before the end card, `8.5` hard cuts per `10 seconds`, and a `< 1 GB` 4K master checked for phone/QuickTime hardware decoding. Detailed block mechanisms, literal illustration assets, skill ZIP/MCP/login destinations, Node 18/Playwright/ffmpeg/Python 3/numpy/OpenCV requirements, pricing boundary, complete citation post and uninspected-artifact caveats are in [[beat-synchronized-code-film-rendering]]. These are source-described checks, not reproduced results; do not import other branches' Remotion, Fable, Mixkit, `seek(t)`, frame-rate, subframe, codec or loudness settings. ^[raw/articles/article-kinetic-film-launch-films-in-code-made-with-scenar-2115809258105115074.md]
+
+## Carrera's broader motion-design repo palette (2026-12-12)
+
+[[0xcarrera]] promotes `GPT 6.3 Astra` and `Fable 5.2` as motion designers supported by `14 GitHub repos`. This is a substantive promotional excerpt despite `export_error`, not an empty stub or recovered thread. Its palette spans `Sketches. Paper. Motion. Canvas. 3D. Design.`; it does not supply a launch-video implementation. All capabilities in the table are Carrera's wording, mechanically extracted from the saved local post, not tested tool findings. ^[raw/articles/thread-0xCarrera-2131787198781440277.md]
+
+| Source tool name | Source-described capability (exact wording) | Unresolved source URL |
+|---|---|---|
+| Three.js | 3D that runs right in your browser | https://t.co/Ola6ED6nxS |
+| Remotion | turn code into real videos | https://t.co/Gy7NaJdjzp |
+| GSAP | the animation engine behind award-winning websites | https://t.co/9plYq39abf |
+| Excalidraw | sketch any idea in seconds | https://t.co/B8YZ6LEQAH |
+| Rough.js | a hand-drawn look for anything | https://t.co/tF4IAyeSev |
+| anidoodle | doodles that draw themselves | https://t.co/dXnwoHsr08 |
+| papercraft | pop-up paper worlds made in code | https://t.co/IE4q48ElrH |
+| Lottie | After Effects magic on any website | https://t.co/3dGAzMQ24s |
+| Motion | app animations that feel like Apple made them | https://t.co/wuXZLcsVSq |
+| anime.js | big animations from a few lines of code | https://t.co/Rt23uz3LA5 |
+| tldraw | plan every animation on one giant board | https://t.co/fIbVGVauwJ |
+| unslop | kills the generic AI look in your UI | https://t.co/5GEe7E2IrJ |
+| Open Design | your own AI design studio for free | https://t.co/vAi9qr4Sea |
+| huashu-design | a pro designer inside your agent | https://t.co/Eq4tXgokVM |
+
+The exact source workflow is `Sketch → design → animate → polish → post.` It states five stages but supplies no stage-to-tool assignment, prompts, configuration, install/render commands, project files, timing, output specifications or working demonstration. ^[raw/articles/thread-0xCarrera-2131787198781440277.md]
+
+Synthesis: distinguish planning/sketch surfaces (Excalidraw, tldraw), illustrative styles (Rough.js, anidoodle, papercraft), animation/video surfaces (Three.js, Remotion, GSAP, Lottie, Motion, anime.js), and design/polish aids (unslop, Open Design, huashu-design). This grouping follows the post's one-line descriptions, not a demonstrated integrated toolchain; neither an ordering among tools nor use of all fourteen together is established. Existing [[remotion]], [[huashu-design]] and [[ai-motion-animation-app-demo-toolkit]] supply separately sourced context, not missing Carrera instructions. ^[raw/articles/thread-0xCarrera-2131787198781440277.md]
+
+Evidence boundary: the promised guide below the post is unavailable in this local export; the `14` shortened URLs remain unresolved and do not verify exact repositories, owners, revisions, licences or downloads. `After Effects`, `Apple`, `free`, award-winning quality, speed and anti-generic-UI language are source comparisons/claims, not validated equivalence, cost or performance. Preserve `Motion` and `Open Design` literally rather than guessing product identities. The export reports a `120 seconds` expansion timeout; no expansion was retried. Do not import HyperFrames, Claude Code, Playwright, ffmpeg, Scenario, another author's prompts or any later overlapping source's tools into this palette. ^[raw/articles/thread-0xCarrera-2131787198781440277.md]
+
+
+## Separate 3D/game toolkit tier-list evidence (2026-12-12)
+
+[[anstapnever]]'s `20 GitHub repos` tier list for `GPT-6.3 Astra`/`Codex` is preserved with all S/A/B/C/D placements, descriptions and creator/third-party replies in [[agent-assisted-3d-animation-and-game-toolkit]]. The alleged OpenAI-engineer leak, model identity/availability and one-prompt outcomes are unverified source claims; links and the promised guide are unresolved/unavailable. This is a separate selection palette, not Carrera's fourteen-tool workflow or an integrated launch-video implementation. ^[raw/articles/thread-anstapnever-2131756494874108124.md]

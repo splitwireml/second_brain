@@ -1,10 +1,10 @@
 ---
 title: Viktor
 created: 2026-07-27
-updated: 2026-09-24
+updated: 2026-12-15
 type: entity
 tags: [product, ai-agent, ai-tools, ai-business, workflow, platform]
-sources: [raw/articles/xarticle-how-to-build-and-scale-a-one-person-business-with--2081017272924361162.md, raw/articles/xarticle-how-to-automate-seo-with-opus-55-full-course-2102758425386172842.md]
+sources: [raw/articles/xarticle-how-to-build-and-scale-a-one-person-business-with--2081017272924361162.md, raw/articles/xarticle-how-to-automate-seo-with-opus-55-full-course-2102758425386172842.md, raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
 ---
 
 # Viktor
@@ -36,3 +36,13 @@ Machina's later source describes a separate SEO route for Viktor: it lives in Sl
 - [[ai-business-workflow-autopilot]] — adjacent workflow-autopilot concept
 - [[services-as-software]] — outcome-oriented delivery model
 - [[multi-agent-orchestration]] — custom specialist decomposition pattern
+
+## TikTok VA operations (Ernesto Lopez, December 12, 2026)
+
+[[ernesto-software]] describes Viktor as the **Slack** coordination layer for a multi-account app-content operation, not as its video generator or autonomous publisher. When new pages are needed, **Viktor writes usernames and bios in Slack → VA creates accounts with those details**. The source says the **VA charges about $100 per account for 60 post/month**, while the founder does not post personally. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+Because checking **20-30 pages per day** manually takes time, Viktor allegedly sends a **daily report** covering **which posts went up and which pages missed**, **the top pages**, and **which formats have high converting comments**. It also **drafts VA pay based on what actually went up**. A draft is not verified payroll execution or payment authorization; no payroll integration, connector setup, permissions, tracking schema, metrics definition, approval workflow, schedule time or timezone is supplied. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+The recap says Viktor writes the new pages and checks the numbers in Slack, but the body narrows the writing to **usernames/bios** and makes the **VA the account creator**. The article references a Slack example without supplying its contents, and gives no literal Viktor prompt or run log. Lopez promotes **@viktor_com**, **free to start**, code **ERNESTO100**, and a link in the **first reply**; that reply/link is absent and was not recovered. This promotion is distinct from Machina's earlier $100-credit offer, not evidence that either offer is valid now. ^[raw/articles/xarticle-how-i-scale-apps-to-25kmo-in-30-days-2131771037737992675.md]
+
+See [[mobile-app-organic-virality]] for the full loop and [[tiktok-account-infrastructure]] for hardware and contested warmup rules.
