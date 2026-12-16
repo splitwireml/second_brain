@@ -1,10 +1,10 @@
 ---
 title: "AI Business Models 2026"
 created: 2026-05-09
-updated: 2026-12-05
+updated: 2026-12-16
 type: concept
 tags: [ai-business, entrepreneurship, monetization]
-sources: [raw/articles/xarticle-how-id-make-10-million-with-ai-agents-2076733920834371585.md, raw/articles/xarticle-how-creators-can-actually-grow-their-business-with-2077109780498227601.md, raw/articles/xarticle-the-fastest-path-from-zero-to-10kmonth-online-righ-2079543867683025123.md, raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+sources: [raw/articles/xarticle-how-id-make-10-million-with-ai-agents-2076733920834371585.md, raw/articles/xarticle-how-creators-can-actually-grow-their-business-with-2077109780498227601.md, raw/articles/xarticle-the-fastest-path-from-zero-to-10kmonth-online-righ-2079543867683025123.md, raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md, raw/articles/xarticle-were-in-the-middle-of-the-ai-gold-rush-heres-how-t-2132534797230829933.md]
 related_entity: [[Atenov_D]]
 author: [[Atenov_D]]
 ---
@@ -178,3 +178,9 @@ You don't need all 5 skills (please don't try to learn all 5 at once). Most peop
 ### Evidence boundary
 
 PwC, Lightcast, Stanford and MIT findings, relative growth periods, the 2025 young-worker comparison, app-in-an-afternoon claim, months-to-distribution payoff and the linked guide's over 1M views remain KV's attributions. No papers, linked posts, unavailable media or product demonstrations were fetched. The embedded tweets identify suggested continuations only; no missing guide instructions or stack is inferred. ^[raw/articles/xarticle-how-to-actually-make-money-with-ai-full-guide-2115810173830750575.md]
+
+## Parker: seven demo-first lanes (2026-12-14)
+
+[[dotcomparker]] adds a zero-follower model-selection variant: receptionists, automations, small paid tools/templates/micro-SaaS, content services, profession-specific kits, workshops and AI-operations employment. The full historical/economic framing, exact timeline/income cheat sheet and recurring-pain/result/demo rules are retained in [[ai-side-hustle-models]]; all seven complete offer contracts and eight Grok Bot prompts plus the complete 30-day execution plan are in [[ai-business-offer-delivery-workflows]]. ^[raw/articles/xarticle-were-in-the-middle-of-the-ai-gold-rush-heres-how-t-2132534797230829933.md]
+
+This source starts with a demo, unlike earlier pre-sell-first formulations; keep both attributed variants rather than replacing the existing launch formula. Named apps are Zapier, Make, n8n, Stripe, Gumroad and Whop; the voice platform and AI app builder are unspecified. The prompts request plans/scripts, not proven runtime integrations. Prices, first-dollar timelines, typical income, seven named-person stories, historical analogies, labor-capability claims and Altman/Musk universal-income attributions are unverified. No financial guidance or extrapolated implementation is added. ^[raw/articles/xarticle-were-in-the-middle-of-the-ai-gold-rush-heres-how-t-2132534797230829933.md]

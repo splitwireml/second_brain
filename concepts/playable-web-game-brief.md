@@ -1,10 +1,10 @@
 ---
 title: Playable Web-Game Brief
 created: 2026-07-30
-updated: 2026-12-15
+updated: 2026-12-16
 type: concept
 tags: [workflow, web-development, ui-design, creative]
-sources: [raw/articles/thread-zeuuss_01-2081837342726214087.md, raw/articles/thread-TokenGremlin-2132062028676112460.md]
+sources: ["raw/articles/thread-zeuuss_01-2081837342726214087.md", "raw/articles/thread-TokenGremlin-2132062028676112460.md", "raw/articles/xarticle-95-essential-game-dev-words-every-vibe-coder-shoul-2132415643630579765.md"]
 related_entity: [[zeuuss-01]]
 ---
 
@@ -61,3 +61,109 @@ A third party claims exact counts of 112,946 and 112,498 triangles for two cars 
 - [[ui-design]] — HUD, controls, interaction, and visual-direction context.
 - [[website]] — broader browser/web presence concept.
 - [[ai-website-production-loop]] — adjacent constraint-first web-production loop; this source does not specify that its tools or stages were used.
+
+## Vocabulary-driven polish: Meta Alchemist, December 14, 2026
+
+[[meta-alchemist]] argues that naming one specific game-development system, describing the player-visible change, protecting unrelated speed/score/art and comparing via an off toggle improves game-polish prompts. Claude, Cursor, Codex and Lovable are named as adjacent prompting tools, not an established implementation stack. These definitions are simplified source explanations, not verified engine documentation. ^[raw/articles/xarticle-95-essential-game-dev-words-every-vibe-coder-shoul-2132415643630579765.md]
+
+The advertised 95 terms match the numbered glossary: 95 unique entries, #1–#95, each with one Don't prompt / Prompt instead pair. There is also one introductory worked pair, making 96 pairs across the complete body versus the advertised 95 pairs; the numbered-entry and whole-body scopes are kept separate. All 6 prompt stacks are present. The generic “Putting five together” description coexists with 6 bullet instructions in each of stacks 1 and 2, and 5 in each of stacks 3–6; nothing is silently repaired. The 24 clips/labs and free interactive Gaming Dictionary are advertised, not embedded or tested in this export. The 48-minute demo, 6,595 players, 26,649 hours, 56,767 matches and 280 Battle Passes are creator-reported history/results, not independently established metrics. ^[raw/articles/xarticle-95-essential-game-dev-words-every-vibe-coder-shoul-2132415643630579765.md]
+
+### Domain supplements: complete definitions and prompts
+
+- [[game-glossary-movement-and-input]] — Movement vocabulary for ledge forgiveness, buffered inputs, asymmetric jumping, kinematic control, wall sliding, frame-independent damping and diagonal normalization; retains the complete Crisp Platformer stack.
+- [[game-glossary-combat-and-feedback]] — Combat and feedback vocabulary retaining exact hitbox, state, invulnerability, anticipation, projectile, sound and impact definitions plus complete Juice and Fair Combat prompt stacks.
+- [[game-glossary-world-ai-and-progression]] — World-building, enemy decision/pathing and progression definitions with complete prompts for grayboxing, terrain, navigation, procedural seeds, config tables, ECS/events, patrols, loot and XP.
+- [[game-glossary-rendering-and-materials]] — Exact rendering/material/animation definitions and prompts for atlases, instancing, LOD, filtering, blending, fog, PBR, shadows, shaders, UVs and depth, plus the Instant-Beauty stack.
+- [[game-glossary-camera-ui-and-space]] — Camera, interface and coordinate-space glossary preserving complete prompts for billboards, follow/look-ahead, easing/FOV, HUD, orthographic view, safe areas, axes, rotation and draw order.
+- [[game-glossary-runtime-and-performance]] — Complete timing, collision and runtime-allocation definitions and prompts, retaining frame-pacing thresholds, pooling/spatial partitioning, CCD and the Smooth 60 FPS stack.
+- [[game-glossary-multiplayer-and-netcode]] — Online-game glossary with complete authority, prediction, interpolation, rewind, rollback, rubber-banding, tick/compression and transport prompts plus the Smooth Multiplayer stack.
+
+### Source introduction and three-step use instructions (verbatim)
+
+# 95 Essential Game Dev Words Every Vibe Coder Should Know For  Better Prompting [FULL GUIDE]
+
+95 Essential Game Dev Words Every Vibe Coder Should Know For  Better Prompting [FULL GUIDE]
+
+If you wanna vibe code better games, you just gotta learn more words. 
+
+So that you can more specifically direct your LLMs, and get better results.
+
+This guide will help you with that.
+
+[Embedded Tweet: https://x.com/i/status/2132279637657235527]
+
+I vibe coded Vibe Vibers Battlegrounds (https://bg.vibevibe.fun) on a livestream. We had a playable demo in 48 minutes. Getting it to feel polished took much longer of course, and these words will help you especially when you wanna make your game better.
+
+In season one of Vibe Vibers Battlegrounds, 6,595 players logged 26,649 hours across 56,767 matches. Players bought 280 Battle Passes.
+
+[Embedded Tweet: https://x.com/i/status/2128090734196850787]
+
+You only get there when a game feels right.
+
+Most people who vibe code a game quickly find out that it's not polished and smooth enough.
+
+Here is the trick: AI does not make stiff/unpolished games because it cannot code. But it skips the key nuances in many parts. What's missing after prompt is playing your game a lot, and the right keywords to polish it.
+
+That is why I put this A to Z list together. They will help you a ton.
+
+Also the 6 simple prompt stacks will combine certain game dev pipeline loops together, to take your game to the next level.
+
+Make sure to save this article, as it will help you in every single game you vibe code pretty much.
+
+Here is what's inside this guide:
+
+- All 95 key game words (#1 to #95) from A to Z, in plain English.
+
+- 95 simple Don't prompt / Prompt instead pairs you can copy for any game, any genre, and any AI tool.
+
+- 24 short visual clips so you can see the before and after right away.
+
+- 6 simple prompt stacks at the end to fix feel, combat, speed, and looks in one go.
+
+## How to Use This Guide in 3 Simple Steps
+
+You do not need to memorize all 95 words. Keep this page open next to Claude, Cursor, Codex, or Lovable.
+
+When something feels off in your game, follow these 3 steps:
+
+1. Name the one word. Pick the exact game word for the fix you want, like Coyote Time or Hitstop.
+
+2. Say what the player sees or feels. Use plain words, like "a brief freeze on big hits" or "let me jump a split second late."
+
+3. Keep the rest safe. Tell the AI not to change your speed, score, or art, and let you toggle the change off to compare.
+
+Here is how that looks in practice:
+
+> Don't prompt: "Make sword hits feel way better."
+
+> Prompt instead: "Add a short Hitstop pause when a hit lands, plus a bright flash and sparks so each blow feels heavy."
+
+Short. Clear. No math or engine jargon. It works in 2D, 3D, mobile, or browser games.
+
+Now let us walk through all 95 words from A to Z.
+
+### Source prompt-stack framing (verbatim)
+
+## 6 Copy-Paste Prompt Stacks (Use in Any Game)
+
+One keyword fixes one thing. Putting five together in one clear prompt makes an AI build feel like a real game on the first try.
+
+Pick the stack that fits your game. Paste it in, play the result, and tweak from there.
+
+### Source interactive-lab and live-game offer (verbatim)
+
+## Play All 24 Interactive Labs Free
+
+Reading a keyword is a great start. Playing with it makes it stick for good.
+
+You can toggle Hitstop on and off yourself. You can race a slow screen against a fast screen with Delta Time. You can drag characters behind walls and watch Raycasts snap in real time.
+
+We put the full 95-term interactive Gaming Dictionary online for free. It has an instant A to Z sidebar, category filters, all 24 live browser labs, and one-click Copy Prompt buttons on every card.
+
+- Feel These Systems in a Live Game: Jump into a match of Vibe Vibers Battlegrounds at https://bg.vibevibe.fun. Play with the vibe vibers crew and feel every hitbox, camera, rim light, and netcode trick live in your browser.
+
+Don't forget to bookmark this guide before your next builds.
+
+Hope you build really dope games, good luck!
+
+The live-game body destination is retained literally as source text; it was not opened. Embedded tweets, game/lab media, linked dictionary behavior, backend/security/latency claims and business metrics were not verified. No renderer, model version, engine, Blender/Python, Three.js/WebGPU or adjacent creator toolchain is inferred from this vocabulary guide. ^[raw/articles/xarticle-95-essential-game-dev-words-every-vibe-coder-shoul-2132415643630579765.md]

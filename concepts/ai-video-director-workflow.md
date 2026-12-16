@@ -1,10 +1,10 @@
 ---
 title: AI Video Director Workflow
 created: 2026-08-04
-updated: 2026-08-08
+updated: 2026-12-16
 type: concept
 tags: [ai-video, video-generation, image-generation, prompting, workflow, audio, optimization]
-sources: [raw/articles/xarticle-ai-video-workflow-2026-cinematic-masterpiece-2078133327714738454.md, raw/articles/xarticle-how-to-master-seedance-25-full-course-2084666171446726767.md, raw/articles/xarticle-how-to-prompt-seedance-25-the-200iq-guide-2085364884154560549.md, raw/articles/xarticle-how-to-make-a-short-film-with-grok-imagine-start-t-2085365652509040768.md]
+sources: [raw/articles/xarticle-ai-video-workflow-2026-cinematic-masterpiece-2078133327714738454.md, raw/articles/xarticle-how-to-master-seedance-25-full-course-2084666171446726767.md, raw/articles/xarticle-how-to-prompt-seedance-25-the-200iq-guide-2085364884154560549.md, raw/articles/xarticle-how-to-make-a-short-film-with-grok-imagine-start-t-2085365652509040768.md, raw/articles/thread-itsphotogptai-2132147901971550262.md, raw/articles/xarticle-a-one-shot-45-second-clip-generated-from-a-single--2132440401092997335.md]
 related_entity: [[voyzlab]]
 author: [[voyzlab]]
 ---
@@ -172,6 +172,17 @@ For continuity, reuse the same references, environment, and lighting through one
 Tetsuo's local X Article applies the director pattern to Grok Imagine: write a `CHARACTERS`/`LOCATIONS`/`PROPS`/`SCRIPT` bible, create references before video, map each beat to one shot, and seal every prompt with active state. Its runtime rule is 6–10 beats/minute (45 seconds → 5 beats; 2 minutes → 15–20), with a current three-reference `@`-tag ceiling, a 47°/63°/29°/18°/12° FOV ladder, explicit transition mechanics, roughly four generations per beat, optional `extend`, CapCut post-processing, and a web-beta Agent Mode. The detailed Grok-specific stack, API parameter, skill commands, camera/lighting values, and evidence boundaries are preserved in [[grok-imagine-short-film-pipeline]]. ^[raw/articles/xarticle-how-to-make-a-short-film-with-grok-imagine-start-t-2085365652509040768.md]
 
 This is a product-specific branch rather than a new umbrella concept: [[grok-imagine]] records the product/interface claims and [[tetsuoai]] records the source attribution. Availability, `grok-imagine-video-1.5`, `reference_image_urls`, rollout, native 1080p, skill behavior, and quality claims remain source-described and unverified. ^[raw/articles/xarticle-how-to-make-a-short-film-with-grok-imagine-start-t-2085365652509040768.md]
+
+
+## Manga-to-Video production branch (PhotoGPT, 2026-12-13)
+
+[[photogpt]]’s locally available tutorial uses story-led timing → approved breakdown → individual color references in Nano Banana 3 → approved three-panel monochrome pages → five-part timed full-color 2D animation prompt → HappyWan multimodal reference generation → accepted-state joins → panel-by-panel review. The quiet example is 14 seconds, five pages and 15 visual beats at 16:9/720p; a manga page is a storyboard reference, not the first frame or displayed comic. These instructions and product/limit claims are source-attributed and unverified; linked skill/template contents and example media are unavailable. ^[raw/articles/thread-itsphotogptai-2132147901971550262.md]
+
+Complete mechanical preservation is split by workflow domain: [[manga-to-video-planning-and-references]] (setup, duration, breakdown, color assets), [[manga-storyboard-generation]] (full Page 02 prompt and generation acceptance), [[manga-to-video-animation-prompts]] (complete 14-second timeline, dialogue and output setup), and [[manga-to-video-continuity-and-review]] (45-second segments, unit-local clocks, interface ceilings, joins, spatial correction and 100 ms review). This reuses the mature director concept rather than creating a per-source umbrella, and does not import earlier sources’ model stacks. ^[raw/articles/thread-itsphotogptai-2132147901971550262.md]
+
+## Single-reference cut-paper multi-shot prompt (TechHalla, 2026-12-14)
+
+[[techhalla]] claims a one-shot 45-second generation from one starting-frame image, while the prompt explicitly calls for 13 timed shots with hard cuts, 12 fps paper-stop-motion, locked cast/props and diegetic audio. [[cut-paper-multishot-video-prompt]] preserves the complete introduction and prompt; the model/interface, reference image and rendered result are unavailable, so this is a source-described direction contract, not verified one-take footage or a measured result. ^[raw/articles/xarticle-a-one-shot-45-second-clip-generated-from-a-single--2132440401092997335.md]
 
 ## Related
 

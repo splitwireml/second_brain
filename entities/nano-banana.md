@@ -1,10 +1,10 @@
 ---
 title: Nano Banana
 created: 2026-07-24
-updated: 2026-10-07
+updated: 2026-12-16
 type: entity
 tags: [model, image-generation, vision, ai-tools]
-sources: [raw/articles/xarticle-youre-using-claude-wrong-if-you-dont-have-these-6--2080083376976044193.md, raw/articles/xarticle-how-to-build-an-ai-ugc-factory-in-claude-code-2085362363214201033.md, raw/articles/xarticle-how-to-get-rich-in-the-attention-economy-ai-influe-2107476083851534377.md]
+sources: [raw/articles/xarticle-youre-using-claude-wrong-if-you-dont-have-these-6--2080083376976044193.md, raw/articles/xarticle-how-to-build-an-ai-ugc-factory-in-claude-code-2085362363214201033.md, raw/articles/xarticle-how-to-get-rich-in-the-attention-economy-ai-influe-2107476083851534377.md, raw/articles/thread-itsphotogptai-2132147901971550262.md]
 ---
 
 # Nano Banana
@@ -26,6 +26,13 @@ The same source uses Nano Banana for a one-time product still with quoted label 
 Machina's Higgsfield-sponsored article names **Nano Banana Pro** for an influencer character sheet, attributing to Google preservation of resemblance for **up to five characters** and fidelity for **up to fourteen objects** in one workflow. This is a claim about the Pro-named surface in this source, not independently tested capacity or a retroactive version assignment to prior Nano Banana sources. ^[raw/articles/xarticle-how-to-get-rich-in-the-attention-economy-ai-influe-2107476083851534377.md]
 
 Its sequence is: Pinterest niche references on one board → neutral-light headshot on a plain background with **no text** → **full-body shot generated from that headshot** → **closed wardrobe line** with a short allowed outfit list and nothing outside it → one recurring **identity anchor** → **phone-photo realism** (slight grain, imperfect framing, real rooms, no studio gloss). The five sheet stages begin with the headshot; Pinterest is the preceding research step. **Discard any frame missing the anchor**; judge every ad against the character contract. See [[character-consistent-ai-video-workflow]] and [[ai-influencer-path]]. ^[raw/articles/xarticle-how-to-get-rich-in-the-attention-economy-ai-influe-2107476083851534377.md]
+
+
+## Nano Banana 3 manga branch (PhotoGPT, 2026-12-13)
+
+The local [[photogpt]] tutorial explicitly names **Nano Banana 3**, not Nano Banana Pro: generate missing individual color character/reference images, select actual approved outputs, then generate exactly three-panel black-and-white manga with those images attached. Preserve Swordsman.png, Creature.png, Village.png and optional Sword.png; keep actual colors explicit even though the manga is monochrome. ^[raw/articles/thread-itsphotogptai-2132147901971550262.md]
+
+Approve the first page before batching, separate alternative versions, save Page_01.png/Page_02.png in order, and use the first page only for structure/dividers/ink while the previous page carries accepted spatial and prop state. The source reports up to 14 image references per comic generation but says to check the interface’s actual limit and revise the plan if essential references do not fit. Exact instructions and the full Page 02 prompt are in [[manga-to-video-planning-and-references]] and [[manga-storyboard-generation]]. Version identity, availability and capacity remain unverified; this does not update the Pro capacity claim above. ^[raw/articles/thread-itsphotogptai-2132147901971550262.md]
 
 ## Related
 

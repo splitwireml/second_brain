@@ -1,10 +1,10 @@
 ---
 title: 3D Scene Generation
 created: 2026-06-07
-updated: 2026-06-07
+updated: 2026-12-16
 type: concept
 tags: [3d, 3d-vision, 3dgs, gaussian-splatting, generation]
-sources: []
+sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md]
 related_entity: [[3d-vision]]
 ---
 
@@ -15,3 +15,11 @@ Procedural or AI-driven generation of 3D scenes, often from text or image prompt
 ## Related
 
 - [[3d-vision]]
+
+## Procedural code-authored cinematic worlds
+
+[[teddyaisi]] describes a text → procedural world → deterministic `t` → multi-timestamp render → pixel critique → correction/rollback → offline 4K frame export/audio mux loop. Three.js + WebGPU + TSL supplies browser shader/compute scenes; Blender Python is added only for the cathedral’s carved masonry and path-traced indirect-light bakes before a Three.js final camera pass. This is not image-to-mesh reconstruction, imported assets or generated stock footage. ^[raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md]
+
+[[procedural-3d-render-inspect-loop]] preserves complete source setup/render sections, all four scene introductions, the Apple Silicon timing anecdote and future-world speculation. [[procedural-3d-scene-direction-prompts]] retains every full physical brief, time-budget and mid-run prompt, all four camera examples, reported iteration counts and domain-specific quality checks. GPT-6.3 Astra, Gemini 4 Neon and Codex Persistent Mode identity/availability and outcomes remain attributed, unverified source claims. ^[raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md]
+
+[[blender]] records the Blender role separately from its browser-racing source; [[agent-assisted-3d-animation-and-game-toolkit]] remains a separate repository-selection palette. No palette, racing-game asset or procedural-human tool is inferred to belong to Teddy’s stack. No install commands, executable harness, source files, version pins, FPS, exact samples, codec or container settings are present in this article. ^[raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md]

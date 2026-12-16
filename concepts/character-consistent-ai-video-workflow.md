@@ -1,10 +1,10 @@
 ---
 title: Character-Consistent AI Video Workflow
 created: 2026-07-20
-updated: 2026-10-07
+updated: 2026-12-16
 type: concept
 tags: [ai-video, video-generation, image-generation, prompting, workflow]
-sources: [raw/articles/gpt-image-2-seedance-2-character-consistency-workflow-2075327959586537848.md, raw/articles/xarticle-ai-video-workflow-2026-cinematic-masterpiece-2078133327714738454.md, raw/articles/xarticle-how-to-master-seedance-25-full-course-2084666171446726767.md, raw/articles/xarticle-how-to-prompt-seedance-25-the-200iq-guide-2085364884154560549.md, raw/articles/xarticle-how-to-make-a-short-film-with-grok-imagine-start-t-2085365652509040768.md, raw/articles/xarticle-how-to-get-rich-in-the-attention-economy-ai-influe-2107476083851534377.md]
+sources: [raw/articles/gpt-image-2-seedance-2-character-consistency-workflow-2075327959586537848.md, raw/articles/xarticle-ai-video-workflow-2026-cinematic-masterpiece-2078133327714738454.md, raw/articles/xarticle-how-to-master-seedance-25-full-course-2084666171446726767.md, raw/articles/xarticle-how-to-prompt-seedance-25-the-200iq-guide-2085364884154560549.md, raw/articles/xarticle-how-to-make-a-short-film-with-grok-imagine-start-t-2085365652509040768.md, raw/articles/xarticle-how-to-get-rich-in-the-attention-economy-ai-influe-2107476083851534377.md, raw/articles/thread-itsphotogptai-2132147901971550262.md]
 related_entity: [[primee32]]
 author: [[primee32]]
 confidence: medium
@@ -81,6 +81,13 @@ Machina's Higgsfield-sponsored article adds an explicit identity acceptance cont
 The article claims outfit drift makes the audience read a new person. It also describes a **Higgsfield AI Influencer** menu builder with **19 settings**, outputs **up to 4K**, and both close-up portrait and full-body references in one generation. For persistent identity, it attributes to Higgsfield's guide **Soul ID training on 20 or more photos**, then reusing that identity in every job. Each additional influencer gets its own sheet and Soul ID; neither sheet reuse nor Soul ID is presented here as a demonstrated zero-drift guarantee. [[higgsfield]] and [[nano-banana]] retain these named product roles. ^[raw/articles/xarticle-how-to-get-rich-in-the-attention-economy-ai-influe-2107476083851534377.md]
 
 For original ads, the image-to-video handoff is a **turnaround character sheet on white → tag the images into a Seedance 2.5 video prompt**. The source's **up to 50 references** claim is not a claim of 50 images specifically. Its explicit acceptance check is **test the character across a batch of renders before promising a brand anything**: an unnamed independent review is said to caution that a showcase does not establish repeatable character/product consistency and limits change by provider and plan. This ingest produced no renders or batch measurements. ^[raw/articles/xarticle-how-to-get-rich-in-the-attention-economy-ai-influe-2107476083851534377.md]
+
+
+## Manga reference and accepted-state contract (PhotoGPT, 2026-12-13)
+
+[[photogpt]]’s tutorial uses separate color character references rather than a two-character image as the only identity reference for both. A natural standing full-body pose with readable face anchors appearance; only recurring identity-relevant locations/props or persistent changed states (such as a torn robe) need extra references. A first approved monochrome page owns panel structure/dividers/ink texture; a location owns spatial landmarks; the previous actual output owns position, facing, posture and prop/changed states. These roles must not silently exchange identity or story compositions. ^[raw/articles/thread-itsphotogptai-2132147901971550262.md]
+
+Inspect the previous generated ending, not just its prompt; continue unfinished action without replaying completed action. At video joins, record clothing/injuries, light and environment too. Correct an ending that contradicts an important story event rather than propagating the mistake; otherwise carry accepted state forward, optionally binding a supported prior-clip excerpt. This extends the existing continuity concept without equating HappyWan’s reference limits to Seedance/Grok. Full prompts, exact asset examples, reference-role table and correction/review contracts: [[manga-to-video-planning-and-references]], [[manga-storyboard-generation]], [[manga-to-video-continuity-and-review]]. ^[raw/articles/thread-itsphotogptai-2132147901971550262.md]
 
 ## Related
 

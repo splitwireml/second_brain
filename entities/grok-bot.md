@@ -1,10 +1,10 @@
 ---
 title: Grok Bot
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-16
 type: entity
 tags: [agent, ai-agent, platform, orchestration, workflow]
-sources: [raw/articles/xarticle-how-to-build-anything-with-grok-bot-full-course-2111125320590074017.md]
+sources: [raw/articles/xarticle-how-to-build-anything-with-grok-bot-full-course-2111125320590074017.md, raw/articles/xarticle-were-in-the-middle-of-the-ai-gold-rush-heres-how-t-2132534797230829933.md]
 ---
 
 # Grok Bot
@@ -155,3 +155,9 @@ create each bot in grok bot, publish the template, then paste the public link:
 - [[scheduled-agent-build-loops]] — routines, time-zone inconsistencies, prompt pack and weekend rollout.
 
 These are technical supplements to [[multi-agent-orchestration]], not a separate orchestration framework or an asserted ready-to-run integration.
+
+## Parker: business-planning prompt surface (2026-12-14)
+
+[[dotcomparker]] addresses eight copy-paste prompts to Grok Bot: receptionist call/SMS scripts, automation mapping/approval points, small-app screens/data/build instructions, monthly content, profession kits, team workshops, operations-job portfolio/resume/search terms and a master ranking/30-day outreach plan. Complete literal prompts and all prices/offer handoffs are preserved in [[ai-business-offer-delivery-workflows]]; the selection framing is in [[ai-side-hustle-models]]. ^[raw/articles/xarticle-were-in-the-middle-of-the-ai-gold-rush-heres-how-t-2132534797230829933.md]
+
+This is a requested planning/output surface only: it does not establish phone/calendar/CRM/payment/marketplace/job-board integrations, an underlying model/version, API or a working deployment. Keep it separate from Avid's cloud-computer/team/file/scheduling claims above; those earlier setup paths and commands are not imported into Parker's guide. ^[raw/articles/xarticle-were-in-the-middle-of-the-ai-gold-rush-heres-how-t-2132534797230829933.md]

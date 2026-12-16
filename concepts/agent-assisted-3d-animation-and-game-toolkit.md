@@ -1,10 +1,10 @@
 ---
 title: "Agent-Assisted 3D Animation and Game Toolkit"
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 type: concept
 tags: [3d, 3d-animation, tools, skills, coding, workflow, video, comparison]
-sources: [raw/articles/thread-anstapnever-2131756494874108124.md]
+sources: [raw/articles/thread-anstapnever-2131756494874108124.md, raw/articles/thread-azakhary-2132220626429424111.md]
 related_entity: [[anstapnever]]
 ---
 
@@ -35,6 +35,10 @@ No engineer name, affiliation proof, leak artifact, benchmark method, hands-on t
 nistal argues models can work natively or find tools; the creator's reply says repos avoid reinventing Blender. Big Kid Nation asks @grok whether it is true; Jack doubts it; Motion Clerk asks the engineer's name; REXOR asks which tools were actually used. haydar's industry-displacement concern and the praise from AbuAfnaanAI/Nabendu are reactions, not capability evidence. All replies below retain their own attribution rather than becoming creator-endorsed claims. ^[raw/articles/thread-anstapnever-2131756494874108124.md]
 
 The separate [[ai-motion-animation-app-demo-toolkit]], [[playable-web-game-brief]] and [[3d-vision]] pages provide adjacent task context, not recovered instructions. Do not import Carrera's tools, Remotion/HTML/Playwright/ffmpeg workflows or Meshy's Hermes integration into this source. ^[raw/articles/thread-anstapnever-2131756494874108124.md]
+
+## Browser-human construction versus tool selection
+
+[[azakhary]]'s separate [[procedural-browser-character-creation]] thread adds an editable-human method, not another repository tier: earlier image → tripo → astra cleanup was hard to maintain, motivating procedural human parts; a separately claimed full-body-selfie input requires literal `nano banan api key`. Its `GPT-6.3 Astra`, half-of-`500$`-plan and browser Three.js claims remain attributed. Complete creator/technical replies are split by modeling/reproduction, rigging/quality, engine handoffs and release/effort domains. The creator explicitly concedes it is not close to MetaHuman; repository, licence, export, performance and release remain unverified. No tool from the palette above is inferred to have been used. ^[raw/articles/thread-azakhary-2132220626429424111.md]
 
 ## Complete local post bodies (mechanically preserved)
 
