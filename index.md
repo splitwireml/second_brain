@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-16 | Total pages: 1326
+> Last updated: 2026-12-19 | Total pages: 1350
 ## Entities
 <!-- People, programs, organizations, products, models -->
 [[0x-fokki]] — X creator documenting AI-native animation factories and viral short-form video research loops.
@@ -14,6 +14,7 @@
 [[0xjeff]] — title: 0xJeff
 [[0xkenny1st]] — Kenny1st (@0xKenny1st), an X creator sharing source-described Claude skill-pack workflows for AI-generated 3D-scroll hero sections.
 [[0xmorlex]] — Morlex (@0xMorlex), source author of a short public skill-library promotion; Lauren/SpaceXAI affiliation and Grok Bot installation claims remain attributed, with the image unavailable.
+[[0xmovez]] — Movez (@0xMovez), source author of a complete archival 3D-studio course, with T3/Blender/C++/Unreal clarifications, workshop attribution and missing Highwater/cost evidence bounded.
 [[0xsero]] — X creator documenting VRAM-bucketed local-model recommendations and hardware-fit tradeoffs.
 [[0xwast3]] — X creator writing about graph-first design for high-scale AI-agent workflows.
 [[21xfortuna]] — X creator documenting an AI-assisted property-listing walkthrough service for Airbnb hosts.
@@ -67,6 +68,7 @@
 [[ashpreet-bedi]] — title: Ashpreet Bedi
 [[ashwin-gopinath]] — title: Ashwin Gopinath
 [[askokara]] — title: askOkara
+[[astra-3d-studio]] — Source-described 0xCodez-hosted code-only five-study 3D workshop: Node brief/doctor/three-pass capture, six-owner contracts and optional Blender/Unreal adapters; ownership/availability unverified.
 [[astra-bertelli]] — title: Astra Bertelli
 [[Atenov_D]] — title: AtenovD
 [[automation]] — title: Automation
@@ -92,7 +94,7 @@
 [[birefnet]] — title: BiRefNet
 [[biscuitweb3]] — Biscuit (@biscuitweb3): source-described project-first AI learning loop from paid-result selection through sample, offer, and feedback.
 [[bleap]] — title: Bleap
-[[blender]] — 3D creation suite with source-separated Python-generated browser-racing assets and cathedral geometry/light bakes feeding a Three.js final 4K pass.
+[[blender]] — Blender entity at its legacy concept-directory path, preserving source-separated racing/cathedral and Movez 5.2/MCP layer/GLB/Cycles/generated-asset roles and caution boundaries.
 [[bloggersarvesh]] — Sarvesh Shrivastava, Alventra founder and source author of Claude/Cowork and Grok Bot-branded browser-SEO prompt systems; product/ranking claims remain attributed.
 [[Bomx-qwoted-seo-backlinks-skill]] — title: qwoted-seo-backlinks-skill
 [[bonsai-27b]] — source-described ternary-compressed Qwen3.6-27B candidate for constrained VRAM; fit claims are contested.
@@ -113,6 +115,7 @@
 [[carl-weische]] — Carl Weische (@CarlWeische), X author documenting source-described listicle pre-sell pages, pain/belief funnels, and objection-led ecommerce copy testing.
 [[carreport]] — planned U.S. used-car background-information web app and digital product.
 [[caveman-claude-skill]] — title: Caveman Claude Skill
+[[cayden970207]] — Cayden 凯登 (@Cayden970207), source author of the open-source isometric pixel-scene Skill and Pixel Barista collection; artist-role, tuning and palette claims remain attributed.
 [[ceo-vlad]] — CEO Vlad (@CEO_Vlad), X creator documenting AI podcast-style ecommerce ads, Claude-assisted hooks, and high-volume creative testing.
 [[chatseo]] — ChatSEO MCP SEO-data product, with separately attributed Paul campaign and Nicholas memory/page-refresh interfaces and exact valid body destinations; no tested connection or inferred configuration.
 [[chatterbox]] — title: Chatterbox
@@ -134,7 +137,7 @@
 [[code_kartik]] — title: "Kartik"
 [[codex]] — OpenAI Codex coding-agent entity, now including source-described Multi-Agent V2 model routing and delegation controls.
 [[codex-gpt-5-5]] — title: Codex GPT-5.5
-[[codez]] — title: Codez
+[[codez]] — Codez creator entity with source-separated Claude workflow corpus and bounded 0xCodez-hosted Astra 3D Studio attribution; shared identity/ownership not established.
 [[codi-fyy]] — title: CODIFY
 [[coldiq]] — ColdIQ agency and source-disclosed unified GTM API reselling named providers, with MCP orchestration, tiered outreach and attributed commercial claims.
 [[conicai-llm]] — title: ConicAI LLM
@@ -232,6 +235,7 @@
 [[greg-isenberg]] — founder and X creator writing about AI-native products, agent businesses, and bootstrapped product portfolios.
 [[grok-bot]] — Source-described cloud bot runtime, distinguished from Parker's eight business-planning prompts, which do not establish integrations, model versions or executed delivery.
 [[grok-imagine]] — source-described xAI image/video generation surface with reference tags, Grok skills, API model, and Agent Mode.
+[[guido-rosso]] — Guido Rosso (@guidorosso), author of a Rive CLI 4v4 arcade-soccer prompt excerpt; installation and runtime evidence unavailable.
 [[gurnoor]] — Gurnoor Singh, an X creator discussing entertainment-led ecommerce advertising.
 [[h100envy]] — title: h100envy
 [[hallmark]] — Open-source nutlope design skill for Claude Code, Cursor, and Codex, intended to reduce generic AI-generated UI and landing-page output.
@@ -367,10 +371,11 @@
 [[n8n]] — title: n8n
 [[nainsi_dwivedi]] — title: Nainsi Dwivedi
 [[nanbeige]] — source-described 4–8 GB model candidate for lightweight tagging workloads.
-[[nano-banana]] — Source-separated Nano Banana, Pro and Nano Banana 3 image workflows, including character-sheet acceptance and three-panel manga production.
+[[nano-banana]] — Source-separated Nano Banana, Pro and Nano Banana 3 workflows, including character sheets, manga and Cayden’s constrained isometric-pixel generation with bounded tuning and palette claims.
 [[nate-herk]] — title: Nate Herk
 [[nathangotch]] — title: nathangotch
 [[nazik2053]] — Nazar (Nazik2053), author of a source-described queue-driven software-factory and production-line workflow.
+[[nb3-pixel-scene-craft]] — Source-described Cayden Agent Skill for greybox-to-isometric-pixel scenes, pure-2D recasting and immutable-background furniture patches; exact setup and unverified license/version claims preserved.
 [[neo-ai-forecast]] — title: NeoAIForecast
 [[nevodavid]] — title: Nevo David
 [[nftcps]] — title: NFTCPS
@@ -429,6 +434,7 @@
 [[pierreeliottlal]] — title: Pierre-Eliott Lallemant
 [[pinchtab]] — title: PinchTab
 [[pixclipper]] — Alex (@pixclipper), X creator proposing mascot-led growth for study/productivity apps and faceless AI UGC campaigns.
+[[pixel-barista]] — Source-described Cayden pixel-Skill collection separating scene production, 14-action character sprites and water/2.5D layers; module availability and roadmap remain unverified.
 [[playwright]] — source-described real-browser automation layer for Claude MCP workflows.
 [[pm-os]] — source-described Product Manager's AI Operating System with 200+ skills for grounded product workflows.
 [[postiz]] — title: Postiz
@@ -461,6 +467,7 @@
 [[ridark]] — X creator focused on Web3/Polymarket agents, Claude Code skills, and calibrated prediction-market probability bots.
 [[ridawi-press]] — title: Ridawi Press
 [[rileybrown]] — title: rileybrown
+[[rive]] — Rive, source-named CLI installation target in Guido Rosso’s arcade-soccer brief; actual capabilities and setup remain unverified.
 [[rmbg-1-4]] — title: RMBG-1.4
 [[rmbg-2-0]] — title: RMBG-2.0
 [[robin_faraj]] — title: "Robin Faraj"
@@ -581,6 +588,7 @@
 [[yegor]] — title: Yegor
 [[yigitakinkaya]] — X creator @yigitakinkaya who shared the local Hallmark design-skill bookmark.
 [[youssof-altoukhi]] — title: YOUSSOF ALTOUKHI
+
 [[youtube]] — title: YouTube
 [[z-lab]] — title: Z Lab
 [[zai-org]] — title: Z.ai (zai-org)
@@ -597,7 +605,18 @@
 [[1-bit-bonsai-bitnet-fine-tuning]] — title: 1-bit Bonsai & BitNet b1.58 Fine-Tuning on RTX 40 Series
 [[12-rule-claude-md-template]] — title: 12-Rule CLAUDE.md Template
 [[14-second-ai-vlog-method]] — source-described three-scene synthetic-UGC vlog workflow with fixed casting and manual QC.
-[[3d-scene-generation]] — 3D scene generation distinguishes procedural code-authored worlds from image reconstruction, with deterministic render/inspect and domain-briefing supplements.
+[[3d-scene-generation]] — 3D generation hub distinguishing procedural/reconstruction routes and source-separated studio engine/asset delivery, with complete render-inspect supplements and bounded numerical/interface evidence.
+[[3d-studio-blender-and-generated-asset-handoffs]] — Complete Blender/asset-supplier sections and literal prompts: layer scripts, 960px proofs, GLB/Cycles, Tripo rig/credits, fal/Higgsfield handoffs, VFX claims and loop-count/missing-prompt tensions.
+[[3d-studio-creator-clarifications-and-critical-replies]] — Complete creator replies and substantive technical/critical responses: unanswered loop cap, Blender/C++/Unreal/T3 usage, taste/stack, fal, token-cost and engine/browser objections.
+[[3d-studio-custom-cpp-film-renderers]] — Complete C++ style-library commands, ferry-film and C++17/BVH/TIMELINE prompts, independent audiovisual review and Metal triangle/SPP/36-tap/audio/timing claims.
+[[3d-studio-deterministic-capture-and-replay]] — Complete deterministic six-still/4K harness prompt, rollback, game-input replay, 120 Hz/41 timing claim and selective six-frame motion-design preview command.
+[[3d-studio-engine-selection-and-first-evening]] — Five source-described engine stacks, complete course introduction/map, first-evening curriculum and conclusion; runtime/cost claims and missing Highwater/cost evidence remain bounded.
+[[3d-studio-local-setup-and-skills]] — Exact archived macOS/Windows, Blender/fal/Higgsfield MCP and skills setup, studio clone/doctor/brief/render commands, deterministic query passes and optional engine boundaries.
+[[3d-studio-prompt-pack-1-4]] — Complete literal prompts 1–4 from Movez’s twelve-prompt 3D course, preserving exact parameters, targets and interface/evidence boundaries.
+[[3d-studio-prompt-pack-5-12]] — Complete literal prompts 5–12 from Movez’s twelve-prompt 3D course, preserving exact parameters, targets and interface/evidence boundaries.
+[[3d-studio-scene-briefs-and-agent-contracts]] — Full cathedral/Japanese-lane prompts and exact lead/model/finish/light/motion/review files, coordinate/material/pivot contracts, QA evidence and unresolved seven-versus-six owner count.
+[[3d-studio-timeboxes-director-notes-and-critic]] — Full three-hour deadline, three director-note examples and Gemini screen-recording critic prompt, checkpoints, iteration anecdotes and non-one-shot/restart caveats.
+[[3d-studio-unreal-mcp-and-commandlet-builds]] — Exact Unreal MCP setup and security/serialization constraints, local endpoint/config, brass-gallery commandlet bridge, six-hour kickoff and Experimental web-export boundary.
 [[3d-vision]] — title: 3D Vision
 [[3dgs]] — title: 3D Gaussian Splatting
 [[4-beat-short-form-ad-structure]] — 15-second direct-response structure plus a source-described 30-second Seedance 2.5 timestamped beat map.
@@ -785,6 +804,7 @@
 [[instagram-ugc-system]] — AI-generated UGC distribution on Instagram/TikTok, including Seedance multi-account and source-described R.A.C.E./email-capture variants.
 [[investment-survival-valuation-and-return-evidence]] — Source-attributed survival, return skew, valuation and behavior evidence: complete historical figures, Company X illustration, quotations and causal limits, not verified returns.
 [[ios-app-mrr-guide]] — iOS app MRR playbooks spanning TikTok Smart+ paid acquisition and the ASO-first portfolio-factory variant.
+[[isometric-pixel-scene-workflow]] — Structural-first isometric pixel workflow: greybox, C0 style gate, 5.25× tiled refinement, immutable background patches and playable 2.5D handoff, with complete source sections and critical evidence.
 [[knowledge-management]] — Knowledge-management hub spanning goal-directed learning, capture-to-creation and source-bounded load-timed map/rules/skills/correction-diary design.
 [[lead-gen]] — B2B lead sourcing and qualification with owned-data/public-intent/net-new triggers, spend gates, ownership routing, and fast form/visitor follow-up.
 [[link-post]] — export-failed bare-URL X bookmark pattern where the post body preserves only a shortened link, useful mostly as author-level and recurring-post provenance.
@@ -824,9 +844,13 @@
 [[persistent-agent-runtime-control]] — Full-duplex start/stop event handoff, channel reply norms, stateless cloud compute/database state, BYOM endpoint daemons and an independent progress-aware Watchdog.
 [[personal-brand-establishment]] — Personal brand as repeated worldview, proof and deliberate PTL associations, including transformation-centered niche strategy and foundation-first execution.
 [[persuasive-writing-hooks-and-structure]] — Five Cs, hook benefit×relevance×credibility/effort model, What-Why-How, But-Therefore and who-what-when-how CTA contracts with every literal example.
+[[pixel-scene-delivery-and-installation]] — Complete Pixel Valley example, exact install fence and paths, Modes A/B/C, zero-API relay, malformed Pixel Barista module catalog, present limitations and future roadmap.
+[[pixel-scene-domino-and-layering]] — Complete stages 2–4: 5.25× domino refinement, V5.1 DP/V5.2 seams, exact erosion parameters, SHA-256 Clean Plate patches, character/water/export and 104-asset claims.
+[[pixel-scene-greybox-and-style]] — Complete stages 0–1: V6.0 Three.js 7-pass/six-export-group discrepancy, Depth16/navigation/scale and storybook or woodland C0 pilot approval with exact parameters.
+[[pixel-scene-quality-and-feedback]] — Complete creator follow-ups and technical/critical replies: 1-2 tuning rounds, optional 128-color claim, model instability, pixel/vector questions, Witchbrook boundary and unanswered transparency-edge concern.
 [[playable-web-game-brief]] — Source-separated browser-game briefs plus Meta Alchemist’s named-system polish loop, complete use instructions and linked domain glossary with all definitions/prompt stacks and bounded demo/lab/result claims.
 [[prediction-market-calibration-bot]] — Prediction-market estimator pattern: Beta-Binomial shrinkage, priors, credible intervals, hierarchical buckets, and Brier/log-loss calibration before sizing trades.
-[[procedural-3d-render-inspect-loop]] — Procedural Three.js/WebGPU/TSL render-inspect loop, Blender geometry/light-bake handoff, deterministic offline 4K sampling and motion-derived stereo audio; complete local setup sections.
+[[procedural-3d-render-inspect-loop]] — Deterministic render/inspect hub with source-separated Teddy and Movez courses, complete workflow-domain sections/prompts/commands, studio product and explicit cost/version/frame/owner/evidence tensions.
 [[procedural-3d-scene-direction-prompts]] — Domain-grounded 3D scene briefs, full cathedral/template/brainstorm/refinement prompts, wall-clock pacing, mid-run review and four camera examples.
 [[procedural-browser-character-creation]] — Editable browser-human creation distinguishes image→tripo→astra cleanup, procedural parts and selfie/API-key identity input, with exact creator bodies and bounded fidelity/export evidence.
 [[procedural-character-release-effort-and-collaboration]] — Attributed quota/effort and reset rhetoric, evolving December 15–16 release promises, cleanup, future collaboration and tool-economics opinions; no verified repo, licence, spend or release.
@@ -842,6 +866,7 @@
 [[reddit-problem-to-digital-product-system]] — Reddit pain mining extended with direct Reddit acquisition, Apify MCP research, Claude/Cursor product construction, account-trust constraints, and Hermes-assisted drafting.
 [[reference-driven-ai-ugc-ad-remake]] — source-described reference-video workflow for remaking product ads with AI UGC models.
 [[research-agent-vault]] — durable research knowledge system that gives an AI-agent stack an accumulating, queryable evidence base.
+[[rive-cli-arcade-soccer-build-prompt]] — Complete literal Rive CLI 4v4 soccer prompt: sunlit 3D park, toon-shaded kids, sideline camera, passes, kicks, slow-mo, anime VFX and day/night lighting; installation/implementation evidence unavailable.
 [[scheduled-agent-build-loops]] — Exact weekly/daily/+48h routine prompts, handoff rules, authorization/CEO/build prompt pack, rollout stages and preserved EST/IST conflicts with optional-bot omissions.
 [[seo]] — Traditional and AI-search SEO hub with source-separated campaign library and load-timed memory, page-refresh and hook guardrail supplements.
 [[seo-memory-layout-and-playbooks]] — Four-layer Claude Code SEO knowledge placement with complete filesystem tree, map, path rules and Search Console page-refresh skill; source-specific runtime and inventory limits.
@@ -854,6 +879,7 @@
 [[software-factory-with-claude-code]] — Role-separated Claude Code software-factory pattern extended with queue-first execution, isolated worktrees, write-permission boundaries, fail-closed gates, and self-updating project memory.
 [[solo-ai-agency-operating-model]] — one-person AI agency model built around productized retainers, AI production, human QA, and reusable delivery systems.
 [[speech]] — Speech synthesis/recognition hub extended with source-bounded conversational responsiveness, tone, hesitation, interruption and turn-taking claims distinct from deployment evidence.
+
 [[storm-multi-perspective-research]] — Fixed-lens research workflow: five perspectives, contradiction mapping, and adversarial citation verification for decision-ready briefings.
 [[super-agent-scheduling-evidence-boundaries]] — Complete synthetic scheduling ablation table and literal prompts, real-Router/mock-Worker batching metrics, open scale/UI/memory/A2A/security problems and exact prototype caveats.
 [[system-one-models]] — Non-generative typed decision models used alongside LLMs for routing, triage, and tool-risk gates.

@@ -1,10 +1,10 @@
 ---
 title: Nano Banana
 created: 2026-07-24
-updated: 2026-12-16
+updated: 2026-12-19
 type: entity
 tags: [model, image-generation, vision, ai-tools]
-sources: [raw/articles/xarticle-youre-using-claude-wrong-if-you-dont-have-these-6--2080083376976044193.md, raw/articles/xarticle-how-to-build-an-ai-ugc-factory-in-claude-code-2085362363214201033.md, raw/articles/xarticle-how-to-get-rich-in-the-attention-economy-ai-influe-2107476083851534377.md, raw/articles/thread-itsphotogptai-2132147901971550262.md]
+sources: [raw/articles/xarticle-youre-using-claude-wrong-if-you-dont-have-these-6--2080083376976044193.md, raw/articles/xarticle-how-to-build-an-ai-ugc-factory-in-claude-code-2085362363214201033.md, raw/articles/xarticle-how-to-get-rich-in-the-attention-economy-ai-influe-2107476083851534377.md, raw/articles/thread-itsphotogptai-2132147901971550262.md, raw/articles/thread-Cayden970207-2133619534431232369.md]
 ---
 
 # Nano Banana
@@ -33,6 +33,12 @@ Its sequence is: Pinterest niche references on one board → neutral-light heads
 The local [[photogpt]] tutorial explicitly names **Nano Banana 3**, not Nano Banana Pro: generate missing individual color character/reference images, select actual approved outputs, then generate exactly three-panel black-and-white manga with those images attached. Preserve Swordsman.png, Creature.png, Village.png and optional Sword.png; keep actual colors explicit even though the manga is monochrome. ^[raw/articles/thread-itsphotogptai-2132147901971550262.md]
 
 Approve the first page before batching, separate alternative versions, save Page_01.png/Page_02.png in order, and use the first page only for structure/dividers/ink while the previous page carries accepted spatial and prop state. The source reports up to 14 image references per comic generation but says to check the interface’s actual limit and revise the plan if essential references do not fit. Exact instructions and the full Page 02 prompt are in [[manga-to-video-planning-and-references]] and [[manga-storyboard-generation]]. Version identity, availability and capacity remain unverified; this does not update the Pro capacity claim above. ^[raw/articles/thread-itsphotogptai-2132147901971550262.md]
+
+## Nano Banana 3 isometric-pixel branch (Cayden, 2026-12-17)
+
+[[cayden970207]] describes **Nano Banana 3** as the texture/craft stage of [[nb3-pixel-scene-craft]], after structural greybox constraints and C0 style approval. [[isometric-pixel-scene-workflow]] retains all stages 0–4, 5.25× tiles, V5.1/V5.2 seam repair, immutable layers and the zero-API Gemini / Google Flow relay. This is a distinct pixel-scene branch, not the manga or Pro workflow above. ^[raw/articles/thread-Cayden970207-2133619534431232369.md]
+
+The source title separately names **Gemini Neon 4 + Nano Banana 3**; its body’s **Gpt 6.3 Astra / Opus / @antigra** fragment and V6.0 **7-pass / six export groups** discrepancy remain literal and unverified. The creator says cross-scene tuning can take **1-2** rounds and optionally asks for **128色** output; [[pixel-scene-quality-and-feedback]] preserves full replies, model instability reports and unanswered semi-transparency/alternative-model questions. No model identity, API, release, license or result was independently verified. ^[raw/articles/thread-Cayden970207-2133619534431232369.md]
 
 ## Related
 

@@ -1,10 +1,11 @@
 ---
 title: "Procedural 3D Render\u2013Inspect Loop"
 created: '2026-12-16'
-updated: '2026-12-16'
+updated: 2026-12-19
 type: concept
 tags: [3d, 3d-scene-generation, rendering, workflow, coding, video]
-sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md]
+sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md, raw/articles/thread-0xMovez-2133949526553567667.md]
+contradictions: [browser-racing-game-build-prompts]
 ---
 
 # Procedural 3D Render–Inspect Loop
@@ -72,3 +73,30 @@ What still gets me looking back at these four projects is what one person can sh
 And we are still in week one of GPT-6.3 Astra. Everything above came from three-to-five-hour runs aimed at short camera walks, yet the Three.js scenes are already live 3D worlds running in a browser tab. Push that same Persistent Mode loop to eight or twelve hours, or pair Blender Python geometry with WebGPU shaders, and you can ship full interactive worlds of this quality as a static webpage anyone can open and walk through for free.
 
 If you only try one thing from this guide tonight, skip the one-line prompt. Pick a real place with dense physical texture, write one ambitious paragraph in the language of someone who actually knows that world, put three hours on the Persistent Mode clock, and check in once an hour like a director. The jump from a normal chat turn to a paced multi-hour run is something you feel immediately the first time you watch the render come back.
+
+## Movez’s expanded studio course — December 18, 2026
+
+[[0xmovez]] expands the same text-world/eyes-loop principle into engine selection, local wiring, deterministic proof, asset suppliers, file-scoped teamwork and delivery prompts. [[astra-3d-studio]] is the central workshop product described in that source, not a verified integration of earlier unrelated palettes. The course’s GPT-6.3 Astra, Gemini 4 Neon, Blender 5.2 LTS, Unreal Engine 5.9 and launch dates are archival attribution only. Nothing was downloaded, installed, rendered, played or benchmarked. ^[raw/articles/thread-0xMovez-2133949526553567667.md]
+
+### Complete workflow-domain source coverage
+
+- [[3d-studio-engine-selection-and-first-evening]] — complete introduction, studio map, five engine stacks, first-evening timings and conclusion; all advertised Highwater/cost claims retained.
+- [[3d-studio-local-setup-and-skills]] — exact macOS/Windows kit, Persistent UI/CLI, Blender/fal/Higgsfield MCP, workshop and skills commands; 24-hour claim, optional engines and safe-mode caution.
+- [[3d-studio-deterministic-capture-and-replay]] — complete six-still harness at t = 0, 5, 12, 20, 30, 40s; /proof/<pass-number>/, rollback, offline 4K/motion blur/audio and replay comparisons.
+- [[3d-studio-scene-briefs-and-agent-contracts]] — full cathedral/lane briefs, six file owners, units/axes/material/pivot/pose contracts, first-ten-minute delegation, thirty-minute merges and QA-only owner.
+- [[3d-studio-timeboxes-director-notes-and-critic]] — full deadline and steers, 15–20-minute/final-export checks, independent ten-issue critic and non-one-shot evidence.
+- [[3d-studio-blender-and-generated-asset-handoffs]] — complete Blender and supplier sections, three 960px Eevee views, clay/wire/final, GLB/Cycles, Tripo rigs, paid-step approval, Higgsfield retry/credit cap and LTX sprite/light VFX.
+- [[3d-studio-unreal-mcp-and-commandlet-builds]] — full local MCP and bridge setup, Experimental/no-auth/loopback/one-game-thread-call constraints, Nanite/MetaHuman/GASP/PCG/Sequencer handoff and web-export limits.
+- [[3d-studio-custom-cpp-film-renderers]] — complete 630-style catalogue commands, 12-second ferry film, C++17/BVH/TIMELINE prompt, Metal harbor/town figures and independent audiovisual review.
+- [[3d-studio-prompt-pack-1-4]] and [[3d-studio-prompt-pack-5-12]] — all twelve full prompts; literals, requested targets, codecs, frame counts, engine variants, camera and delivery constraints preserved.
+- [[3d-studio-creator-clarifications-and-critical-replies]] — complete creator replies and substantive criticism; no invented loop cap or claims of abandoned Claude. ^[raw/articles/thread-0xMovez-2133949526553567667.md]
+
+### Contradictions, numerical claims and omissions
+
+Movez’s intro reports 9.99 MB/two prompts/1 hour 2 minutes/3.6% of a $100 plan, while the earlier [[browser-racing-game-build-prompts]] source explicitly says $200 Pro. These are unresolved source claims, not interchangeable cost measurements. The overview specifies Three.js r187/WebGPU/TSL, while prompt 3 specifies r185/WebGL 2 with optional WebGPU HDR; do not silently upgrade it. Section 04’s heading says 7 subagents but the workshop names six owners; the Afterlight seven-agent anecdote is a separate claim. Blender loop prose says render 73/export 72 frames; the adjacent brief asks for six seconds at 24 fps. No frame-count/duration repair is supplied. ^[raw/articles/thread-0xMovez-2133949526553567667.md]
+
+The 30+-build/five-day sampling claim, 13M-view clip, 70,000 players/68 prompts/23 hours, Talos 2–3× speed/half-to-third tokens, Windows 54 fps/1080p, 124 KB pool, 19-minute hoverboard, 1h11m/<15 MB/10K likes and 50s/14 cuts/102-person Kowloon film are heterogeneous self/reported anecdotes. The Unreal stories span 12 hours, 18 hours and four days/4090/almost all a $200 weekly quota; fal spend is a bit over $150, Tripo rig 20 credits, VFX about $1/two takes, and the Elden Ring run 30 hours—longer than the setup’s single-request up-to-24-hour claim. No common benchmark, ledger or reconciliation is supplied. ^[raw/articles/thread-0xMovez-2133949526553567667.md]
+
+The C++ examples report 20.6 million triangles, 4K/48 samples per pixel per frame, a depth/normal-guided 36-tap spatial filter, 14 Python sound layers and a 20-metre lift; the later hillside town is 36.6 million triangles/~8 hours. Those are distinct from prompt 3’s 768 samples per texel/5 diffuse bounces lightmap pipeline and from requested 60 FPS. The first-evening heading says two hours, yet includes setup/check-in time and a separate two-hour agent run; treat it as the author’s curriculum label rather than a verified elapsed budget. ^[raw/articles/thread-0xMovez-2133949526553567667.md]
+
+The introduction advertises a full Highwater log (36 tasks, one night, public site) and a cost guide ranging from 0.25% weekly use to almost all of it. Neither appears as a supplied log/cost section; section 09 is C++, despite earlier pointers to a game log there. The VFX paragraph ends “His video prompt:” with no following prompt. No linked artifacts/media, complete cost accounting, licence proof, actual harness code or execution traces are included. “No imported assets” is not equivalent to no dependencies; code-only workshop studies and image-generated texture/hero-asset routes are separate. ^[raw/articles/thread-0xMovez-2133949526553567667.md]
