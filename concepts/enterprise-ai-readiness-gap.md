@@ -1,10 +1,10 @@
 ---
 title: Enterprise AI Readiness Gap
 created: 2026-05-04
-updated: 2026-12-05
+updated: 2026-12-20
 type: concept
 tags: [ai, business, enterprise, enterprise-ai]
-sources: [raw/articles/thread-daniel-miessler-2050666594188304484.md, raw/articles/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md]
+sources: ["raw/articles/thread-daniel-miessler-2050666594188304484.md", "raw/articles/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md", "raw/articles/thread-eladgil-2133665154470683001.md"]
 related_entity: [[daniel-miessler]]
 author: [[daniel-miessler]]
 ---
@@ -62,3 +62,7 @@ Miessler's thesis is philosophical/prerequisite-level; [[enterprise-ai-failure-m
 Discovery starts in one department but traces upstream/downstream handoffs across other teams; choose on volume, CFO-understood cost and reach, then agree time/cost, revenue after token spend and risk metrics before building. New adopters bring security, legal and finance into week 1, rather than launch company-wide. Existing copilot users keep seats and identify the top 10% of users as prospective builders; pilots without quantifiable value are killed and the rest remapped into the selected department. ^[raw/articles/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md]
 
 Vas attributes to McKinsey's 2026 State of AI survey that 80% report productivity benefits versus 37% reporting earnings impact, and to SailPoint as of October 2026 that 79% have production agents but only 2% use purpose-built identity-security tools. These reports were not fetched or independently verified. His anonymous customer story and commercial position do not establish general deployment rates, security sufficiency, financial returns or an enterprise-wide guarantee. [[company-brain]] is the proposed cross-department knowledge handoff, not an implementation proved by this source. ^[raw/articles/xarticle-where-to-begin-with-ai-transformation-2112287872615387215.md]
+
+## Capability, understanding and deployment are different gaps
+
+[[eladgil]] proposes exponential capability growth with slower communication and still slower organizational deployment, rhetorically partitioning 99%, 1% and 0.0001% access/adoption cohorts. These are not measured shares or adoption rates. The complete source in [[ai-capability-diffusion-and-adoption]] preserves the six-month/six-month/year-plus lag assertions, 2–5-year cohort convergence, 3–5-year revenue horizon and open-weight/country forecasts. Replies challenge linear word-of-mouth assumptions, distinguish digital feedback from physical/regulated deployment and question whether AI tiers differ from older inequalities. [[agentic-organization-design]] adds smaller-team/virtual-department proposals and the counterargument that legacy incumbents can adopt slowly and still win. This complements organizational self-knowledge, but does not demonstrate that capability alone guarantees enterprise transformation. ^[raw/articles/thread-eladgil-2133665154470683001.md]

@@ -1,10 +1,10 @@
 ---
 title: Procedural 3D Scene Direction Prompts
 created: '2026-12-16'
-updated: '2026-12-16'
+updated: 2026-12-20
 type: concept
 tags: [3d, 3d-scene-generation, prompting, workflow, codex]
-sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md]
+sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md, raw/articles/thread-semichenkko-2134072345975513316.md]
 ---
 
 # Procedural 3D Scene Direction Prompts
@@ -97,3 +97,38 @@ Across all four projects, the biggest visual gains during review came from camer
 
 Whenever an early test frame feels slightly artificial, pulling the camera back half a step and tracing where light lands on a second surface almost always fixes more than another hour of polishing a single prop up close.
 
+## Semichenko: asset-backed first-person walking brief
+
+[[semichenkko]]’s December 18, 2026 surviving post requests a photorealistic first-person walking simulator in a narrow Japanese street at night, inspired by Tokyo’s Koenji district after rain. This is a separate Blender Python (`bpy`) / Cycles brief using detailed models and high-resolution PBR materials from Poly Haven; it does **not** inherit Teddy’s no-imported-models constraint, Codex/Persistent Mode, Three.js/WebGPU/TSL renderer, time budgets or render-inspect harness. [[blender]] records this separate requested tool role. ^[raw/articles/thread-semichenkko-2134072345975513316.md]
+
+The execution contract combines scene dressing (traditional storefronts, illuminated signs, overhead cables, AC units, bicycles, vending machines and a passing train), wet-asphalt microdetail and cold-fluorescent/warm-lantern lighting with natural first-person movement, cat head-tracking and a select → button press → collect → rotate/inspect → open can interaction. Aluminum, condensation, carbonation particles, physics, spatial audio and the explicit no-hands/no-HUD constraints are part of the brief, not demonstrated implementation. The full literal prompt below retains every requirement. ^[raw/articles/thread-semichenkko-2134072345975513316.md]
+
+### Complete surviving prompt (mechanically preserved)
+
+```text
+PROMPT
+
+Create a photorealistic first-person 3D walking simulator in a narrow Japanese street at night, inspired by Tokyo's Koenji district after rain.
+
+Use Blender Python (bpy), Cycles rendering, detailed 3D models and high-resolution PBR materials from Poly Haven.
+
+Build traditional Japanese storefronts, illuminated signs, overhead cables, air conditioners, parked bicycles, vending machines and a passing train.
+
+Add wet asphalt with realistic reflections, irregular puddles, cracks, scattered leaves and falling raindrops. Contrast cold fluorescent lighting with warm Japanese lanterns, subtle light flickering, soft shadows and cinematic color grading.
+
+Walk naturally through the street, look around and approach a realistic black cat sitting beside a bicycle. The cat turns its head toward the camera.
+
+Approach a vending machine, select a drink, press a button, collect a can, rotate it, inspect its aluminum surface and condensation, then open it with realistic carbonation particles.
+
+Add natural camera movement, physics-based interactions, spatial audio, footsteps, distant trains and vending machine humming.
+
+No visible hands, no HUD. Prioritize photorealism, realistic materials, environmental details and immersive AAA-quality graphics.
+```
+
+### Export and implementation boundary
+
+The local export preserves this complete surviving prompt, not a recovered full thread or runnable tutorial. Expansion timed out after 120 seconds. The exact exporter note below is provenance only; its command was not run. No continuation, code, scene/project files, models/material downloads, asset IDs, Blender/Python versions, Cycles device/samples, physics engine, input mappings, runtime/browser/engine delivery, export format, FPS, resolution, latency or achieved AAA-quality output is available locally. Naming Blender/Cycles alongside requested interactivity does not establish a working real-time walking simulator or a particular handoff. No model/agent is named in this prompt, and no adjacent source’s toolchain is supplied by inference. ^[raw/articles/thread-semichenkko-2134072345975513316.md]
+
+```text
+> Export note: expand failure: Command '['npx', '--no-install', '@steipete/bird', 'thread', 'https://x.com/semichenkko/status/2134072345975513316', '--all', '--json']' timed out after 120 seconds
+```

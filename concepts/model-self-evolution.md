@@ -1,10 +1,10 @@
 ---
 title: Model Self-Evolution
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-12-20
 type: concept
 tags: [agent, llm, model, training]
-sources: [raw/articles/minimax-m27-huggingface-2026-04-15.md]
+sources: ["raw/articles/minimax-m27-huggingface-2026-04-15.md", "raw/articles/thread-eladgil-2133665154470683001.md"]
 related_entity: [[minimax]]
 ---
 
@@ -69,3 +69,7 @@ Self-evolution goes further by making the model not just a judge or reasoner but
 - [[agent-teams]] — multi-agent collaboration (M2.7 uses Agent Teams internally)
 - [[minimax-m27]] — the flagship model implementing self-evolution
 - [[minimax]] — the company pioneering this approach
+
+## Weak versus strong recursive self-improvement
+
+[[eladgil]] describes successor-model development participation as weak RSI and attributes four strong/runaway criteria to Ali Ghodsi: lower training compute, shorter build time, better accuracy/capability, and repeated recursion. [[ai-recursive-improvement-science-and-hardware]] preserves the entire four-bullet section and separate hardware/physics forecasts. This is an attributed conceptual distinction, not evidence that any named system satisfies all four indefinitely. It should not be conflated with a measured harness gain or inferred from the MiniMax workflow percentage alone. ^[raw/articles/thread-eladgil-2133665154470683001.md]

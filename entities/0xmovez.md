@@ -1,10 +1,10 @@
 ---
 title: Movez (@0xMovez)
 created: '2026-12-19'
-updated: '2026-12-19'
+updated: 2026-12-20
 type: entity
 tags: [person, x-creator, 3d, workflow]
-sources: [raw/articles/thread-0xMovez-2133949526553567667.md]
+sources: [raw/articles/thread-0xMovez-2133949526553567667.md, raw/articles/thread-Jackmudr-2134188507887173799.md]
 ---
 
 # Movez (@0xMovez)
@@ -22,3 +22,8 @@ The course’s recurring method is physical-domain brief → disjoint-file team 
 ## Claims and missing evidence
 
 The introduction advertises a Highwater game build log (36 agent tasks, one night, public site) and a cost guide from 0.25% weekly usage to almost all of it. The actual supplied section 09 is C++ rendering, not that build log; no 36-task trace, game project, public Highwater destination, comprehensive cost table or VFX video prompt follows. No linked media, repository, model, command or generated artifact was checked. [[3d-studio-engine-selection-and-first-evening]] preserves the complete promises and curriculum; numeric and interface tensions are recorded on the hub rather than silently reconciled.
+
+
+## Secondary Chinese summary — December 19, 2026
+
+[[jackmudr]] summarizes this already-ingested course, not a new Movez tutorial or independent test. The Chinese root is literal in [[3d-studio-timeboxes-director-notes-and-critic]]; [[3d-studio-engine-selection-and-first-evening]] distinguishes aggregate 30+-build/five-hour anecdote attribution, the $100-versus-earlier-$200 racing quota, separate four-day Unreal usage and seven-versus-six owner claims. Jack’s answers about tool selection and Blender materials are Jack’s clarifications, not Movez replies or proof of prompt/repository ownership. ^[raw/articles/thread-Jackmudr-2134188507887173799.md]

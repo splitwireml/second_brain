@@ -1,10 +1,10 @@
 ---
 title: Eval Engineering
 created: 2026-08-03
-updated: 2026-08-03
+updated: 2026-12-20
 type: concept
 tags: [ai-agent, evaluation, benchmark, testing, reliability, workflow]
-sources: [raw/articles/xarticle-eval-engineering-build-the-gate-that-lets-your-age-2083540339147567268.md, raw/articles/xarticle-build-a-jev-judge-2102087107410002345.md]
+sources: ["raw/articles/xarticle-eval-engineering-build-the-gate-that-lets-your-age-2083540339147567268.md", "raw/articles/xarticle-build-a-jev-judge-2102087107410002345.md", "raw/articles/thread-eladgil-2133665154470683001.md"]
 related_entity: [[hanako]]
 ---
 
@@ -88,3 +88,7 @@ The metric must fail closed: the client validates the response, authentication f
 - [[jev]]
 - [[opik]]
 - [[system-one-models]]
+
+## Evals versus roadmaps is a question, not an evaluator design
+
+[[eladgil]]'s organizational forecast asks 'Move to evals vs roadmaps?' Paul Gravette calls it the line operators will overlook; rob emphasizes verification for security, product requirements and code as agents work in parallel. [[agentic-organization-design]] preserves the complete root sections and replies. The source supplies no dataset, rubric, evaluator, score threshold, test harness, gating consequence or measured validation. It motivates evaluation-first organizational design without replacing this page's concrete trace, judge-calibration and control rules from other sources. ^[raw/articles/thread-eladgil-2133665154470683001.md]

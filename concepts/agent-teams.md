@@ -1,10 +1,10 @@
 ---
 title: Agent Teams
 created: 2026-04-15
-updated: 2026-12-05
+updated: 2026-12-20
 type: concept
 tags: [agent, ai-agent, multi-agent, orchestration, claude-code]
-sources: [raw/articles/minimax-m27-huggingface-2026-04-15.md, raw/articles/xarticle-how-to-build-a-claude-agent-team-in-7-steps-from-s-2058475548242784649.md, raw/articles/xarticle-how-to-build-a-team-of-ai-agents-that-actually-wor-2058817146411692358.md, raw/articles/xarticle-how-to-build-a-multi-agent-system-that-actually-fi-2068135133618540931.md, raw/articles/xarticle-practical-multi-agent-orchestration-in-codex-2080707291603407077.md, raw/articles/xarticle-how-i-built-the-most-ai-pilled-company-in-the-worl-2115623382721126826.md]
+sources: ["raw/articles/minimax-m27-huggingface-2026-04-15.md", "raw/articles/xarticle-how-to-build-a-claude-agent-team-in-7-steps-from-s-2058475548242784649.md", "raw/articles/xarticle-how-to-build-a-team-of-ai-agents-that-actually-wor-2058817146411692358.md", "raw/articles/xarticle-how-to-build-a-multi-agent-system-that-actually-fi-2068135133618540931.md", "raw/articles/xarticle-practical-multi-agent-orchestration-in-codex-2080707291603407077.md", "raw/articles/xarticle-how-i-built-the-most-ai-pilled-company-in-the-worl-2115623382721126826.md", "raw/articles/thread-eladgil-2133665154470683001.md"]
 related_entity: [[minimax-m27]]
 ---
 
@@ -121,3 +121,7 @@ Unlike the explicit peer-messaging pattern above, this account favors stigmergy 
 - [[model-self-evolution]]
 - [[multi-agent-orchestration]]
 - [[pvncher]]
+
+## 2027 virtual-department prediction and terminology
+
+[[eladgil]]'s December 17, 2026 essay predicts a shift from individual agents toward default collaborating teams and virtual departments that can be spun up/down. It asks how smaller teams and more shards preserve information flow, rather than supplying a new implementation. The source's roughly 10,000-agent Navier–Stokes example and OpenAI/Hugging Face coordination incident are linked assertions, not verified benchmarks. His PR argument favors teams/departments/collaborators over threatening 'swarms'; replies distinguish managing a team from a swarm happening to you. [[agentic-organization-design]] preserves the complete organization/swarm sections and private-skill, verification and incumbent counterpoints; [[agent-governance-taste-and-public-trust]] preserves the naming/governance/taste evidence. This forecast does not supersede the specific source-separated runtimes above. ^[raw/articles/thread-eladgil-2133665154470683001.md]

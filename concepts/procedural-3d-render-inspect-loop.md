@@ -1,10 +1,10 @@
 ---
 title: "Procedural 3D Render\u2013Inspect Loop"
 created: '2026-12-16'
-updated: 2026-12-19
+updated: 2026-12-20
 type: concept
 tags: [3d, 3d-scene-generation, rendering, workflow, coding, video]
-sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md, raw/articles/thread-0xMovez-2133949526553567667.md]
+sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md, raw/articles/thread-0xMovez-2133949526553567667.md, raw/articles/thread-thtbee_-2134001205936590962.md]
 contradictions: [browser-racing-game-build-prompts]
 ---
 
@@ -100,3 +100,9 @@ The 30+-build/five-day sampling claim, 13M-view clip, 70,000 players/68 prompts/
 The C++ examples report 20.6 million triangles, 4K/48 samples per pixel per frame, a depth/normal-guided 36-tap spatial filter, 14 Python sound layers and a 20-metre lift; the later hillside town is 36.6 million triangles/~8 hours. Those are distinct from prompt 3’s 768 samples per texel/5 diffuse bounces lightmap pipeline and from requested 60 FPS. The first-evening heading says two hours, yet includes setup/check-in time and a separate two-hour agent run; treat it as the author’s curriculum label rather than a verified elapsed budget. ^[raw/articles/thread-0xMovez-2133949526553567667.md]
 
 The introduction advertises a full Highwater log (36 tasks, one night, public site) and a cost guide ranging from 0.25% weekly use to almost all of it. Neither appears as a supplied log/cost section; section 09 is C++, despite earlier pointers to a game log there. The VFX paragraph ends “His video prompt:” with no following prompt. No linked artifacts/media, complete cost accounting, licence proof, actual harness code or execution traces are included. “No imported assets” is not equivalent to no dependencies; code-only workshop studies and image-generated texture/hero-asset routes are separate. ^[raw/articles/thread-0xMovez-2133949526553567667.md]
+
+## Bee’s image-guided iteration evidence — December 18–19, 2026
+
+[[thtbee]] describes a transforming snake in Three.js using Gemini Helium, Antigravity `/swarm` and many iterations with Nano banana 3, not a one-shot. The creator reports around **2h 50 mins**, **30% of my 5H**, and separately answers **Ultra 5x**. These are unverified elapsed/usage/plan labels; `5H` accounting and the exact image-to-3D handoff are not supplied. Do not project this hub’s deterministic-time, Node.js/Playwright/WebGPU/TSL/Blender/export harness onto that demo. ^[raw/articles/thread-thtbee_-2134001205936590962.md]
+
+[[image-guided-3d-iteration]] preserves the literal root, creator replies and substantive technical/critical bodies. It separates the unanswered Nano workflow/prompt/repository questions from third-party Neon-led versus direct Helium preference, keyboard/mouse-driver timing, Opus 5.5 intelligence-index claim, tentative blind preference, lobster-roadmap anecdote and uninspected one-shot link. A suggested gauntlet loop is not evidence Bee used one; model identity, visual result and comparisons remain archival attribution, not independently verified capability. ^[raw/articles/thread-thtbee_-2134001205936590962.md]

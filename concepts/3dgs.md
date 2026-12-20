@@ -1,10 +1,10 @@
 ---
 title: 3D Gaussian Splatting
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-12-20
 type: concept
 tags: [3d-vision, 3dgs, computer-vision]
-sources: [raw/articles/tencent-hy-world-2-0-model-card-2026-04-23.md]
+sources: [raw/articles/tencent-hy-world-2-0-model-card-2026-04-23.md, raw/articles/thread-simonxxoo-2134247581077426198.md]
 related_entity: [[hy-world-2-0]]
 ---
 
@@ -49,3 +49,7 @@ The output `gaussians.ply` file encodes all Gaussians in a standard PLY format r
 
 - [[hy-world-2-0]] — uses 3DGS as its primary 3D output format
 - [[3dgs]] (related entity/concept for splatting techniques)
+
+## Painterly scene-transition use, separate from model output
+
+[[simonxxoo]] describes repainting existing 3D scenes into point clouds with 3D Gaussian splatting, stretching some transition particles into paint strokes, applying different textures instead of only solid colors, and restoring his previous cloud generator, particle systems and models to reduce the particle look. [[painterly-point-cloud-transitions]] preserves the full literal root and relevant reply evidence. This is a source-described mixed-media transition pattern, not a HY-World/WorldMirror integration or `gaussians.ply` export claim. Ring Hyacinth's `threeJS` comment is not creator confirmation of Three.js; the pure-Blender contrast is not implementation evidence. Open-source availability is asked about but unanswered; code, parameters, pipeline and repository remain absent. ^[raw/articles/thread-simonxxoo-2134247581077426198.md]

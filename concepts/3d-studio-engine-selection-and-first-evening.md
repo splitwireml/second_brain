@@ -1,10 +1,11 @@
 ---
 title: 3D Studio Engine Selection and First Evening
 created: '2026-12-19'
-updated: '2026-12-19'
+updated: 2026-12-20
 type: concept
 tags: [3d, workflow, rendering, coding]
-sources: [raw/articles/thread-0xMovez-2133949526553567667.md]
+sources: [raw/articles/thread-0xMovez-2133949526553567667.md, raw/articles/thread-Jackmudr-2134188507887173799.md]
+contradictions: [browser-racing-game-build-prompts, 3d-studio-scene-briefs-and-agent-contracts]
 ---
 
 # 3D Studio Engine Selection and First Evening
@@ -164,4 +165,16 @@ The people winning on the timeline didn't write better shader code. They wrote b
 
 Astra builds the world. Blender and Unreal carry the weight. You decide what's real.
 
+## Secondary Chinese routing guide and unresolved claims
 
+[[jackmudr]]’s December 19 summary is a derivative account of [[0xmovez]]’s December 18 course; the complete Chinese root is retained in [[3d-studio-timeboxes-director-notes-and-critic]], with literal technical/critical replies in [[3d-studio-creator-clarifications-and-critical-replies]]. Its requested deliverables span 3D games, digital humans and cinematic animation; its proposed accessibility step is to ask AI for a Chinese breakdown adapted to the reader’s hardware/project, then delegate environment setup, installs and initialization to Codex. None was performed here. ^[raw/articles/thread-Jackmudr-2134188507887173799.md]
+
+| Secondary-source claim | Provenance and boundary |
+|---|---|
+| Three.js + WebGPU for web games/interaction; Blender 5.2 + MCP for complex models/rigs/realistic light; Unreal Engine 5.9 + MCP for open worlds/high-quality games; C++ / Metal for custom cinematic renderers | Source-described routing, not a validated release, capability or tool-quality ranking. |
+| Movez tested 30+ projects; five hours/nearly 20 self-review rounds | The primary course aggregates 30+ builds and attributes the Bangkok five-hour anecdote via Teddy; not independent measurements by Jack, or evidence all builds belonged to Movez. |
+| Two prompt rounds, 62 minutes, 9.99MB racing city, 3.6% of a $100 subscription | Repeats Movez’s $100 claim, but [[browser-racing-game-build-prompts]] preserves Token Gremlin’s earlier December 13 first-person $200 Pro claim for that case; price/quota denominator remains unresolved. Two user prompts do not establish two internal model calls. |
+| Four days on an Unreal project, almost all the $200 plan’s weekly quota | A different anecdote, attributed in the primary course to @echtzeittokyo; do not merge its weekly denominator with the racing-city quota or infer a dollar-per-render bill. |
+| Nine practical steps, twelve prompts, seven subagents, two-hour starter workflow | These are course-summary claims, not twelve prompts newly supplied by Jack. The course heading’s seven subagents and the workshop’s six file owners remain distinct; the two-hour plan is a timebox, not measured completion. |
+
+The “你那12套提示词” reader question and Jack’s lighting reply do not establish authorship or ownership of Movez’s prompt pack, nor repository ownership under 0xCodez. See [[3d-studio-scene-briefs-and-agent-contracts]] for the six named owners and [[astra-3d-studio]] for the repository attribution boundary. All summary claims above remain unverified secondary evidence. ^[raw/articles/thread-Jackmudr-2134188507887173799.md] ^[raw/articles/thread-0xMovez-2133949526553567667.md] ^[raw/articles/thread-TokenGremlin-2132062028676112460.md]

@@ -1,10 +1,10 @@
 ---
 title: 3D Scene Generation
 created: 2026-06-07
-updated: 2026-12-19
+updated: 2026-12-20
 type: concept
 tags: [3d, 3d-vision, 3dgs, gaussian-splatting, generation]
-sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md, raw/articles/thread-0xMovez-2133949526553567667.md]
+sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md, raw/articles/thread-0xMovez-2133949526553567667.md, raw/articles/thread-Jackmudr-2134188507887173799.md, raw/articles/thread-simonxxoo-2134247581077426198.md]
 related_entity: [[3d-vision]]
 ---
 
@@ -29,3 +29,14 @@ Procedural or AI-driven generation of 3D scenes, often from text or image prompt
 [[0xmovez]]’s December 18, 2026 course extends procedural scene generation from the existing [[teddyaisi]] loop to five delivery routes: pure Three.js, Three.js plus custom C++/GLSL, Blender film, Unreal playable worlds and an agent-native Rust-engine claim. [[astra-3d-studio]] is the course’s central code-only workshop; generated reference/mesh/audio suppliers are optional separate pipelines, not retroactively part of Teddy’s scenes. [[procedural-3d-render-inspect-loop]] links the complete extracted workflow domains, all twelve prompts and the reply evidence. [[3d-studio-engine-selection-and-first-evening]] preserves full engine comparison and curriculum; [[3d-studio-unreal-mcp-and-commandlet-builds]] retains local-only/no-auth/serialized-tool security constraints. ^[raw/articles/thread-0xMovez-2133949526553567667.md]
 
 Evidence remains source-bounded: launch/model/version/benchmark/price claims are not current verified documentation; prompt targets are not achieved measurements. The hub explicitly retains $100-versus-earlier-$200 quota, r187-versus-r185/WebGL 2, seven-versus-six owners, loop-frame/duration tensions, the missing advertised Highwater/cost sections and missing VFX prompt. No source command, URL, repo or media was executed or retrieved. ^[raw/articles/thread-0xMovez-2133949526553567667.md]
+
+
+## Chinese secondary account, not another course
+
+[[jackmudr]]’s December 19, 2026 thread summarizes [[0xmovez]]’s existing course. [[3d-studio-timeboxes-director-notes-and-critic]] retains its complete Chinese root and explicit Blender 5.2/MCP, Unreal Engine 5.9/MCP, C++/Metal, Codex Persistent Mode/Playwright/FFmpeg/Gemini and fal/Higgsfield/Tripo roles; [[3d-studio-creator-clarifications-and-critical-replies]] keeps the literal PBR/lighting/materials exchange, hands-on-control caveat, before/after request and unsupported fakery allegation. These are not recovered prompt text or independent reproduction evidence. ^[raw/articles/thread-Jackmudr-2134188507887173799.md]
+
+[[3d-studio-engine-selection-and-first-evening]] distinguishes the summary’s two prompts/62 minutes/9.99MB/3.6%/$100 from the earlier $200 Pro claim, the separate four-day/$200 weekly Unreal anecdote, five-hour/nearly-20-loop attribution, 30+-project aggregation and nine-step/twelve-prompt/seven-subagent/two-hour claims. Seven subagents versus six workshop owners and prompt/repository authorship remain unresolved rather than silently reconciled. ^[raw/articles/thread-Jackmudr-2134188507887173799.md]
+
+## Painterly repainting and transitions of existing scenes
+
+[[simonxxoo]] describes taking an existing batch of 3D scenes, repainting them as point clouds with 3D Gaussian splatting, stretching some particles into paint strokes during switches, adding varied particle textures and restoring his earlier cloud generator, particle systems and models to reduce the particle look. [[painterly-point-cloud-transitions]] preserves the complete literal root and relevant replies; [[3dgs]] and [[gaussian-splatting]] provide representation context, not an inferred conversion pipeline. This is an existing-scene transition/compositing route, distinct from the prompt-driven generation and agent-studio sources above. Third-party `threeJS` interpretation and the creator's pure-Blender comparison do not confirm either implementation. The open-source question is unanswered and no repository, code, format, parameters or reproduced media are available locally. ^[raw/articles/thread-simonxxoo-2134247581077426198.md]

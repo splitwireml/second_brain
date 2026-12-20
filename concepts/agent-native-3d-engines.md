@@ -1,0 +1,84 @@
+---
+title: "Agent-Native 3D Engines"
+created: "2026-12-20"
+updated: "2026-12-20"
+type: "concept"
+tags: ["3d", "rendering", "agent", "ai-agent", "agent-tool", "architecture", "comparison", "benchmark"]
+sources: ["raw/articles/thread-bndrw88-2134160684900602063.md"]
+---
+
+# Agent-Native 3D Engines
+
+## Reusable design distinction
+
+An agent-native 3D engine is a source-framed engine intended for scripted agent operation rather than primarily human GUI use. The transferable evaluation is **construction throughput + memory/file footprint + scene completeness**, not “small file” alone. This is a bounded synthesis of [[bndrw88]]'s December 19, 2026 [[bob-3d-engine]] announcement, not a verified interface specification or established ranking. [[agent-native-apps]] supplies the broader category; [[blender]] is the thread's full-suite comparison target.
+
+The thread frames a fast-versus-complete tradeoff: Sculta (formerly Forma) is described as small and fast but unable to light or render a scene; Blender is described as doing everything but being large/slower; Bob is claimed to combine scripted modeling, lights and path-traced rendering in one compact file. These are creator claims about specific unspecified implementations, not universal current capability facts.
+
+## Bounded comparison contract
+
+| Dimension | Complete source claim | Limit on the conclusion |
+|---|---|---|
+| Packaging | Bob is `1.35mb` in post 1; post 3 says one `1.35 MB` file; Blender is `149 MB` | Preserve both spellings. Bytes/bits, compression, dependencies and what the Blender size includes are unspecified. A single file is not proof of a self-contained runtime. |
+| Blender construction | Builds “the same 3D parts” **189x faster**, with **98x less memory**, from a file **110x smaller**; post 3 calls Blender **189x slower** | Applies to claimed scripted modeling/part building, not an observed general workload or path-tracing benchmark. No absolute time/memory or raw measurements are given. |
+| Sculta construction and footprint | Sculta **(formerly Forma)** is beaten by **1.8x on speed**, **2.6x on memory**, **3x on size**; post 3 repeats **1.8x faster than Sculta** | Renaming and ratios are attributed; no Sculta version, absolute size/memory or task implementation is supplied. |
+| Lighting/rendering | Bob adds **lights and path-traced rendering** that Sculta allegedly lacks; “building and rendering lit scenes from one 1.35 MB file” | Capability claim, not supplied scene/render evidence, demonstrated quality, complete feature parity or measured render latency. |
+| Implementation | “Written in Anthropic’s Rattle.” | Preserve the source name and attribution without inventing a language, framework, model/runtime, implementation or Anthropic relationship. |
+| Distribution | “Try it here! Contributions are welcome.” plus `#ibmbob` and a shortened link | No destination was resolved; contribution invitation/hashtag prove neither repository identity, company affiliation nor an open-source licence. |
+
+**Interpretive evaluation contract, not a recovered tutorial:** separate geometry/part-building time from rendering time; compare like-for-like scene content and quality; define the file-size/dependency scope and memory measurement; record exact engine versions, scripts, hardware/OS, timing boundaries, repeated runs and resulting artifacts before treating a ratio as reproducible. All those benchmark details are unavailable in this local thread. No test was run and none of its comparisons was independently verified.
+
+No prompts, commands, configuration, installation steps, source code, output file formats, model/version, API/CLI/MCP tool surface or agent handoff are specified. The “same 3D parts” are not enumerated. The third post's combined building/rendering phrasing does not establish that the **1.8x** or **189x** ratios measure end-to-end lit-scene rendering. The numerical claims are retained, not reconciled by arithmetic or promoted to present-day recommendations.
+
+Keep Bob's source separate from adjacent Blender/Python, Three.js/WebGPU/TSL, Rust/Talos, browser-game and studio stacks. The opening “We just killed Blender” is promotional rhetoric; it does not establish replacement of Blender's complete workflow.
+
+## Complete local creator bodies
+
+These four blocks are mechanically extracted from the frozen export, including internal newlines, spelling, hashtags, shortlinks and trailing spaces; only trailing newline separators are removed. Shortlinks are preserved source text, not resolved or independently inspected evidence.
+
+### 1. Andrew (@bndrw88)
+
+```text
+We just killed Blender.
+
+Meet Bob. A 1.35mb 3D engine for Agents that's faster than Blender and Sculta at scripted modeling.
+
+Written in Anthropic’s Rattle.
+
+🧵(1/4) https://t.co/9UPO2XQVFx
+```
+
+### 2. Andrew (@bndrw88)
+
+```text
+Our implementation of the engine builds the same 3D parts as Blender 189x faster with 98x less memory, from a file 110x smaller. 
+
+It beats Sculta (formerly Forma) by 1.8x on speed, 2.6x on memory and 3x on size, and it adds lights and path-traced rendering that Sculta doesn't have.
+
+🧵 (2/4)
+```
+
+### 3. Andrew (@bndrw88)
+
+```text
+Most 3D tooling makes agents choose between fast and complete. 
+
+Sculta is small and fast but can't light or render a scene. 
+
+Blender does everything but is 149 MB and 189x slower. 
+
+Our implementation does both, building and rendering lit scenes from one 1.35 MB file, 1.8x faster than Sculta.
+
+🧵 (3/4)
+```
+
+### 4. Andrew (@bndrw88)
+
+```text
+Try it here! Contributions are welcome.
+
+https://t.co/pYPwiM77PR
+#ibmbob 
+
+🧵 (4/4)
+```

@@ -1,10 +1,10 @@
 ---
 title: Organizational moat in AI
 created: 2026-05-10
-updated: 2026-05-10
+updated: 2026-12-20
 type: concept
 tags: [ai, company-building, organizational-design, talent]
-sources: []
+sources: ["raw/articles/thread-eladgil-2133665154470683001.md"]
 related_entity: [[JayaGup10]]
 author: [[JayaGup10]]
 ---
@@ -51,3 +51,7 @@ Core thesis: As AI products, categories, and technical advantages converge and b
 - [[company-brain]] — organizational knowledge compounding
 - [[content-os]] — organizational content systems
 - [[huashu-design]] — design as organizational shape
+
+## Agentic reorganization and private-skill accumulation
+
+[[eladgil]] asks how workflows, processes and teams should be reworked around AI: smaller teams, more shards, continued information flow and virtual departments. He asks 'Move to evals vs roadmaps?' rather than specifying an operating model. Reply 88 by Yotam Flohr predicts teams will differentiate through thousands of private custom skills plus ambition and obsession. [[agentic-organization-design]] preserves those complete bodies and incumbent/painful-diffusion counterpoints. These are prospective organizational hypotheses, compatible with the earlier institution/authority thesis but not evidence of a measured durable moat or a deployed skill-maintenance architecture. ^[raw/articles/thread-eladgil-2133665154470683001.md]

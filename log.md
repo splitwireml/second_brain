@@ -2,6 +2,105 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-20] ingest | thread-dangreenheck-2134029765288054925
+- Tweet ID: `2134029765288054925`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-19/2026-12-18/thread-dangreenheck-2134029765288054925.md`.
+- Classification: substantive_local_five_post_creator_product_announcement_with_rendering_design_claims_not_implementation_tutorial.
+- Raw: `raw/articles/thread-dangreenheck-2134029765288054925.md`; complete local source bytes preserved; SHA-256(source bytes): `08cbf3faf2acbdcc3e637d5df22f71b61afa2e1fa13d06bef1f22aa751431444`.
+- Typed pages created: `/Users/mali/wiki/entities/dan-greenheck.md`, `/Users/mali/wiki/entities/water-pro.md`, `/Users/mali/wiki/concepts/ocean-rendering.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/dan-greenheck.md`, `/Users/mali/wiki/entities/water-pro.md`, `/Users/mali/wiki/concepts/ocean-rendering.md`.
+- Summary: Preserved the complete five-post Dan Greenheck thread and added the central creator, Water Pro product and reusable ocean-rendering concept. Retained Three.js/WebGPU v4 attribution, months-versus-5-minute effort framing, Android-to-Macbook profiling, wave sunlight/rock foam/wet sand/environment targets, tropical-island starter packs and future iteration plans. Promotional ranking, performance, compatibility, visual output and availability remain source-attributed and unverified; no implementation or adjacent AI/Blender/TSL stack is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 13 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1374 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-20] ingest | thread-semichenkko-2134072345975513316
+- Tweet ID: `2134072345975513316`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-19/2026-12-18/thread-semichenkko-2134072345975513316.md`.
+- Classification: substantive_complete_surviving_walking_simulator_prompt_with_thread_export_timeout.
+- Raw: `raw/articles/thread-semichenkko-2134072345975513316.md`; complete local source bytes preserved; SHA-256(source bytes): `780a86c7a2010318023281942e950156656b1d502bf8a7b6e5de394ed53dacc6`.
+- Typed pages created: `/Users/mali/wiki/entities/semichenkko.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/semichenkko.md`, `/Users/mali/wiki/concepts/procedural-3d-scene-direction-prompts.md`, `/Users/mali/wiki/concepts/blender.md`.
+- Summary: Preserved Semichenko’s complete surviving first-person Koenji walking-simulator prompt and exact thread-timeout provenance. Added the central author and extended the mature scene-direction concept plus existing Blender entity with the separate bpy/Cycles/Poly Haven asset-backed contract, environmental and lighting requirements, cat/vending-machine interactions, physics/audio and no-hands/no-HUD constraints. Thread continuation, implementation, runtime handoff and achieved quality remain unavailable or unverified; no adjacent procedural-only/model/engine stack is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 13 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1374 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-20] ingest | thread-eladgil-2133665154470683001
+- Tweet ID: `2133665154470683001`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-19/2026-12-17/thread-eladgil-2133665154470683001.md`.
+- Classification: substantive_local_332_post_prediction_thread_with_complete_24_section_root_and_attributed_technical_critical_creator_and_numeric_reply_evidence.
+- Raw: `raw/articles/thread-eladgil-2133665154470683001.md`; complete local source bytes preserved; SHA-256(source bytes): `9a7e78284cecf2055051040ddf9725330e9ea0168dca467031e94a9165044cfa`.
+- Typed pages created: `/Users/mali/wiki/concepts/ai-capability-diffusion-and-adoption.md`, `/Users/mali/wiki/concepts/agentic-organization-design.md`, `/Users/mali/wiki/concepts/agent-governance-taste-and-public-trust.md`, `/Users/mali/wiki/concepts/ai-market-convergence-and-capital.md`, `/Users/mali/wiki/concepts/ai-recursive-improvement-science-and-hardware.md`, `/Users/mali/wiki/concepts/ai-biopharma-and-biohacking-predictions.md`, `/Users/mali/wiki/concepts/ai-security-debt-and-transparency.md`, `/Users/mali/wiki/concepts/ai-adoption-sector-lags-and-counterarguments.md`, `/Users/mali/wiki/entities/eladgil.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/ai-capability-diffusion-and-adoption.md`, `/Users/mali/wiki/concepts/agentic-organization-design.md`, `/Users/mali/wiki/concepts/agent-governance-taste-and-public-trust.md`, `/Users/mali/wiki/concepts/ai-market-convergence-and-capital.md`, `/Users/mali/wiki/concepts/ai-recursive-improvement-science-and-hardware.md`, `/Users/mali/wiki/concepts/ai-biopharma-and-biohacking-predictions.md`, `/Users/mali/wiki/concepts/ai-security-debt-and-transparency.md`, `/Users/mali/wiki/concepts/ai-adoption-sector-lags-and-counterarguments.md`, `/Users/mali/wiki/entities/eladgil.md`, `/Users/mali/wiki/concepts/agent-teams.md`, `/Users/mali/wiki/concepts/enterprise-ai-readiness-gap.md`, `/Users/mali/wiki/concepts/organizational-moat-ai.md`, `/Users/mali/wiki/concepts/eval-engineering.md`, `/Users/mali/wiki/concepts/model-self-evolution.md`.
+- Summary: Preserved Gil’s full acceleration essay by domain and substantive replies, added the central author, and extended mature agent-team, organizational-readiness, institutional-moat, evaluation and model-self-evolution concepts. Forecasts and release, incident, revenue, medical, financial and security claims remain attributed and unverified; counterarguments and unavailable linked-evidence boundaries stay explicit.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 142 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1374 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-20] ingest | thread-bndrw88-2134160684900602063
+- Tweet ID: `2134160684900602063`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-19/2026-12-19/thread-bndrw88-2134160684900602063.md`.
+- Classification: substantive_local_four_post_product_announcement_with_unverified_comparison_claims_not_implementation_tutorial.
+- Raw: `raw/articles/thread-bndrw88-2134160684900602063.md`; complete local source bytes preserved; SHA-256(source bytes): `2db0aae39b97101a2e8d5cc9395db4ec621e62d3d57d4d4650101f66c8291e88`.
+- Typed pages created: `/Users/mali/wiki/entities/bndrw88.md`, `/Users/mali/wiki/entities/bob-3d-engine.md`, `/Users/mali/wiki/concepts/agent-native-3d-engines.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/bndrw88.md`, `/Users/mali/wiki/entities/bob-3d-engine.md`, `/Users/mali/wiki/concepts/agent-native-3d-engines.md`, `/Users/mali/wiki/concepts/blender.md`.
+- Summary: Preserved Andrew’s complete four-post Bob announcement and added the central author, source-described product and reusable agent-native 3D engine concept. Extended the existing Blender entity with separately attributed comparisons. Retained every size/ratio, Sculta/formerly Forma, lights/path tracing, literal Rattle attribution, contribution invitation and hashtag. Product/repository identity, implementation, benchmark method, rendering quality and availability remain unverified; no adjacent stack or shortened-link destination is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 22 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1374 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-20] ingest | thread-thtbee_-2134001205936590962
+- Tweet ID: `2134001205936590962`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-19/2026-12-18/thread-thtbee_-2134001205936590962.md`.
+- Classification: substantive_local_28_post_iterative_reference_guided_3d_demo_with_literal_creator_technical_critical_and_usage_evidence_unverified_archival_claims.
+- Raw: `raw/articles/thread-thtbee_-2134001205936590962.md`; complete local source bytes preserved; SHA-256(source bytes): `42a50535c419cd94fd4890ec02b9c80a68958a23e85d50d67ca485a7dcde7a66`.
+- Typed pages created: `/Users/mali/wiki/entities/thtbee.md`, `/Users/mali/wiki/concepts/image-guided-3d-iteration.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/thtbee.md`, `/Users/mali/wiki/concepts/image-guided-3d-iteration.md`, `/Users/mali/wiki/concepts/procedural-3d-render-inspect-loop.md`.
+- Summary: Preserved Bee’s complete local snake-morphing thread; added the central creator and bounded image-guided 3D iteration concept, with a source-separated render/inspect-hub update. Literal creator and substantive replies retain Gemini Helium, Antigravity /swarm, Three.js, Nano banana 3, iterative-not-one-shot framing, Ultra 5x, 2h 50 mins and 30% of 5H. Third-party Neon/direct Helium, keyboard/mouse-driver, intelligence-index, tentative blind preference, lobster-roadmap and one-shot anecdotes remain separate from unanswered image-model workflow, prompt and repository questions. Model, output and usage claims are archival attribution only.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 29 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1374 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-20] ingest | thread-Jackmudr-2134188507887173799
+- Tweet ID: `2134188507887173799`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-19/2026-12-19/thread-Jackmudr-2134188507887173799.md`.
+- Classification: substantive_local_19_post_chinese_secondary_summary_of_already_ingested_movez_course_not_recovered_course.
+- Raw: `raw/articles/thread-Jackmudr-2134188507887173799.md`; complete local source bytes preserved; SHA-256(source bytes): `bd4d206a793b3c1912b058fe5f9a2772efff214109120bcf052dbd0d4ddb11ea`.
+- Typed pages created: `/Users/mali/wiki/entities/jackmudr.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/3d-studio-timeboxes-director-notes-and-critic.md`, `/Users/mali/wiki/concepts/3d-studio-creator-clarifications-and-critical-replies.md`, `/Users/mali/wiki/concepts/3d-studio-engine-selection-and-first-evening.md`, `/Users/mali/wiki/concepts/3d-scene-generation.md`, `/Users/mali/wiki/entities/0xmovez.md`, `/Users/mali/wiki/entities/jackmudr.md`.
+- Summary: Preserved Jack’s complete Chinese secondary summary of Movez’s existing 3D course and literal creator/technical/critical replies. Retained engine/MCP versions, persistent visual-review loop, asset suppliers, workload/quota/count claims and Chinese setup-delegation guidance. Flagged $100 versus earlier $200 Pro, seven-subagent versus six-owner and aggregate/anecdote/prompt/repository attribution tensions; no new course, reproduction or current product capability is asserted.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 52 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1374 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-20] ingest | thread-sunset_evm-2134264950830911867
+- Tweet ID: `2134264950830911867`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-19/2026-12-19/thread-sunset_evm-2134264950830911867.md`.
+- Classification: substantive_local_living_photo_skill_promotional_excerpt_with_120_second_thread_export_timeout_not_recovered_tutorial.
+- Raw: `raw/articles/thread-sunset_evm-2134264950830911867.md`; complete local source bytes preserved; SHA-256(source bytes): `a5096706ed4cbcc99189584e40766dbba3cf3c492660a37596b6ceff70e5325c`.
+- Typed pages created: `/Users/mali/wiki/entities/sunset-evm.md`, `/Users/mali/wiki/concepts/living-photo-animation.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/sunset-evm.md`, `/Users/mali/wiki/concepts/living-photo-animation.md`, `/Users/mali/wiki/entities/nano-banana.md`.
+- Summary: Preserved artem’s complete surviving living-photo skill promotional post and 120-second thread-export timeout. Added the central handle-specific creator and bounded living-photo animation concept; extended Nano Banana with the separate Antigravity + Neon + Helium + Nano Banana 3 mention, flat JPEG, claimed 60 fps in Three.js, four-slide explanation and reply skill offer. Media, slide contents, replies, actual skill and implementation are absent; runtime/model claims remain attributed and unverified, not a recovered tutorial.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 8 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1374 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-20] ingest | xarticle-gpt-63-astra-with-these-20-github-repos-is-a-whole-2134216810031366356
+- Tweet ID: `2134216810031366356`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-19/2026-12-19/xarticle-gpt-63-astra-with-these-20-github-repos-is-a-whole-2134216810031366356.md`.
+- Classification: substantive_local_x_article_twenty_repo_six_group_game_studio_palette_unverified_capability_and_guide_claims.
+- Raw: `raw/articles/xarticle-gpt-63-astra-with-these-20-github-repos-is-a-whole-2134216810031366356.md`; complete local source bytes preserved; SHA-256(source bytes): `297daa1fcdd8dbbd40d04e3e018cb8adc6487ac8785a2293d05d39139d1fd801`.
+- Typed pages created: `/Users/mali/wiki/entities/cryptowluha.md`.
+- Typed pages touched: `/Users/mali/wiki/concepts/agent-assisted-3d-animation-and-game-toolkit.md`, `/Users/mali/wiki/entities/cryptowluha.md`.
+- Summary: Preserved the complete local wluha article and reused the mature game-toolkit concept with separate source attribution. Added the central author; retained all twenty names, versions, descriptions, star counts, six source groups and literal unresolved links. The rounded source figures sum to 312.7K, consistent with the 312K+ headline. Model, tool, timing, quality and platform claims remain unverified; the promised studio guide is absent, and no integrated stack is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 129 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1374 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-20] ingest | thread-simonxxoo-2134247581077426198
+- Tweet ID: `2134247581077426198`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-19/2026-12-19/thread-simonxxoo-2134247581077426198.md`.
+- Classification: substantive_local_21_post_painterly_point_cloud_transition_thread_with_complete_creator_root_and_attributed_framework_aesthetic_and_unanswered_open_source_replies.
+- Raw: `raw/articles/thread-simonxxoo-2134247581077426198.md`; complete local source bytes preserved; SHA-256(source bytes): `416fa7dcadb0e88dd7928629a4b6224b9ac6209fbff58ca292f4f2e33bb2f475`.
+- Typed pages created: `/Users/mali/wiki/entities/simonxxoo.md`, `/Users/mali/wiki/concepts/painterly-point-cloud-transitions.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/simonxxoo.md`, `/Users/mali/wiki/concepts/painterly-point-cloud-transitions.md`, `/Users/mali/wiki/concepts/3dgs.md`, `/Users/mali/wiki/concepts/gaussian-splatting.md`, `/Users/mali/wiki/concepts/3d-scene-generation.md`.
+- Summary: Preserved Simon Lee’s full local painterly point-cloud transition root and relevant literal replies; added the central author and bounded reusable transition concept, and extended the 3DGS, Gaussian-splatting and scene-generation hubs. Retained stretched paint-stroke particles, varied textures, prior cloud-generator/particle-system/model layers and the mixed-stack rationale. Third-party threeJS interpretation, pure-Blender contrast, aesthetic reactions and the unanswered open-source question remain attributed; no framework, repository, conversion algorithm or release is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 17 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1374 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
 ## [2026-12-19] ingest | thread-Cayden970207-2133619534431232369
 - Tweet ID: `2133619534431232369`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-18/2026-12-17/thread-Cayden970207-2133619534431232369.md`.
 - Classification: substantive_local_51_post_thread_with_complete_isometric_pixel_skill_tutorial_creator_followups_and_technical_critical_replies.

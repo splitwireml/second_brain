@@ -1,10 +1,10 @@
 ---
 title: 3D Studio Creator Clarifications and Critical Replies
 created: '2026-12-19'
-updated: '2026-12-19'
+updated: 2026-12-20
 type: concept
 tags: [3d, workflow, evaluation]
-sources: [raw/articles/thread-0xMovez-2133949526553567667.md]
+sources: [raw/articles/thread-0xMovez-2133949526553567667.md, raw/articles/thread-Jackmudr-2134188507887173799.md]
 ---
 
 # 3D Studio Creator Clarifications and Critical Replies
@@ -127,3 +127,66 @@ i just made the switch myself
 
 @0xMovez You don’t need website JavaScript three.js if you ante using unity or unreal
 
+## Jack’s secondary-thread replies — December 19, 2026
+
+These are [[jackmudr]]’s replies and independent readers, not new Movez creator posts. Post 8 asks whether the twelve prompts cover PBR textures/lighting or scene structure; Jack’s post 11 favors the lighting suite and Blender for materials, but supplies no prompt. Posts 13/15 request hands-on playtesting and a same-scene lighting before/after; screenshot quality alone does not establish control feel. Post 18 alleges fakery without evidence; neither acceptance nor debunking follows. Posts 2/9/14 reinforce tool division, 16 names art direction, 17 repeats Codex setup delegation and 19 emphasizes the render/screenshot/code loop. Complete root: [[3d-studio-timeboxes-director-notes-and-critic]]. ^[raw/articles/thread-Jackmudr-2134188507887173799.md]
+
+### Jack-thread 2. 叙白 (@Hygvfgnvvv)
+
+@Jackmudr 别什么都让AI用Three.js写，分工具这一步最关键。
+
+### Jack-thread 5. Jack (@Jackmudr)
+
+@PaoPaolord 对，配错工具直接白干
+
+### Jack-thread 6. Jack (@Jackmudr)
+
+@Hygvfgnvvv 选对工具省太多事了
+
+### Jack-thread 7. Jack (@Jackmudr)
+
+@BaiZhongzh20198 换了工作流才发现差距在这
+
+### Jack-thread 8. 浪格里个浪 (@hppzyy)
+
+@Jackmudr Three.js确实适合快速原型，但3A感的关键可能在材质和光照调优。想问一下，你那12套提示词里有没有专门针对PBR材质贴图或者灯光方案做细化的？还是主要侧重场景结构生成？
+
+### Jack-thread 9. myles bsi (@mylesBaiM)
+
+@Jackmudr 原来不是啥都交给Three.js写
+
+### Jack-thread 10. Jack (@Jackmudr)
+
+@mylesBaiM 分工明确确实省心多了
+
+### Jack-thread 11. Jack (@Jackmudr)
+
+@hppzyy 偏重灯光方案那套，材质交给Blender管用些
+
+### Jack-thread 13. KAI XU (@MasoNKai720)
+
+@Jackmudr 自检循环能跑20轮挺省心，但截图看着好不代表手感对，最后一轮还是得自己上手玩
+
+### Jack-thread 14. 来自北方 (@dehai168)
+
+@Jackmudr 这个点很关键，Blender、Unreal、Three.js本来各管一段，硬让AI全用Three.js写，出来当然是网页味。12套提示词能直接抄，省去自己摸索的时间了。
+
+### Jack-thread 15. blueice (@blueice49810906)
+
+@Jackmudr 最想看同一场景换光前后💡
+
+### Jack-thread 16. Wen | 阿栗AI (@xiaoshan0413)
+
+@Jackmudr 差的是美术总监
+
+### Jack-thread 17. Blue Sky (@BlueSk9213)
+
+@Jackmudr 环境搭建都交给Codex，我少啃一半英文教程
+
+### Jack-thread 18. yoon.eth (@yoon_eth)
+
+@Jackmudr Because it’s all fake
+
+### Jack-thread 19. 蓝鲸脉搏 (@ChenSecrecy)
+
+@Jackmudr 关键变量其实是渲染截图再改代码这个闭环，模型本身反而没那么决定性
