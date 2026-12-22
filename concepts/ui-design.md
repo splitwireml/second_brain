@@ -1,10 +1,10 @@
 ---
 title: UI Design
 created: 2026-05-31
-updated: 2026-07-30
+updated: 2026-12-22
 type: concept
 tags: [design, design-tool, product-design, ui-design, user-experience, ai-design]
-sources: [raw/articles/thread-yigitakinkaya-2075510941131678039.md, raw/articles/thread-Sari__vz-2075663676992831839.md, raw/articles/triverra-ai-travel-companion-hero-prompt.md, raw/articles/thread-tranmautritam-2080583043929223469.md, raw/articles/thread-zeuuss_01-2081837342726214087.md]
+sources: [raw/articles/thread-yigitakinkaya-2075510941131678039.md, raw/articles/thread-Sari__vz-2075663676992831839.md, raw/articles/triverra-ai-travel-companion-hero-prompt.md, raw/articles/thread-tranmautritam-2080583043929223469.md, raw/articles/thread-zeuuss_01-2081837342726214087.md, raw/articles/thread-0xrishi-opengame-game-ui-2135016470954271008.md, raw/articles/opengame-game-ui-readme-2026-12-22.md]
 ---
 
 # UI Design
@@ -36,6 +36,12 @@ The July 27, 2026 [[zeuuss-01]] source treats a playable browser game as a concr
 The interaction model keeps desktop and mobile controls explicit: Left / Right (A-D or arrow keys, or tilt/drag on touch) steer the carpet; Up / Down (W-S or swipe) climb / dive; Space / tap triggers BOOST, a short speed burst limited by an energy meter. The game loop is auto-forward flight, with a 3-hit-or-crash run boundary, and the requested delivery bar is “smooth, juicy, and instantly playable in the browser.” ^[raw/articles/thread-zeuuss_01-2081837342726214087.md]
 
 The visual brief constrains the interface context as well as the mechanics: vibrant stylized-cartoon art, a saturated gold-teal-magenta palette, warm sunset light, glowing bloom, particle sparkles, a collapsing golden treasure cavern, and a lush oasis valley with turquoise river, waterfalls, and a domed palace-city at sunset. Original assets and characters only are permitted; the source bans logos, brand marks, real game titles, and Disney designs. These are requested design behaviors and constraints, not independently tested usability or performance results. ^[raw/articles/thread-zeuuss_01-2081837342726214087.md]
+
+## Game-interface reference grounding
+
+[[0xrishi]]'s OpenGame announcement and embedded earlier post distinguish game UI from generic web/SaaS defaults: loading/onboarding/menu/HUD interactions, hover/click SFX, tactile buttons with depth, and cinematic in-game menu/loading backgrounds instead of flat CTAs or static gradients. These are source-proposed polish criteria, not measured quality results. ^[raw/articles/thread-0xrishi-opengame-game-ui-2135016470954271008.md]
+
+[[game-ui-reference-grounding]] preserves the exact MCP starter prompt and reference-to-agent handoff. [[opengame-game-ui-database]] supplies generated same-style screen sets, image inspection and motion references via MCP/CLI/API; it is not a working game UI implementation or actual released-game footage. Its README documents Nano Banana 2/Veo 3.1 Fast provenance, a public read API, token-scoped personal libraries, and a 300-request/minute/address limit despite the post's “no limits” wording. ^[raw/articles/thread-0xrishi-opengame-game-ui-2135016470954271008.md] ^[raw/articles/opengame-game-ui-readme-2026-12-22.md]
 
 ## Related Concepts
 

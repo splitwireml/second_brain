@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-20 | Total pages: 1374
+> Last updated: 2026-12-22 | Total pages: 1377
 ## Entities
 <!-- People, programs, organizations, products, models -->
 [[0x-fokki]] — X creator documenting AI-native animation factories and viral short-form video research loops.
@@ -15,6 +15,7 @@
 [[0xkenny1st]] — Kenny1st (@0xKenny1st), an X creator sharing source-described Claude skill-pack workflows for AI-generated 3D-scroll hero sections.
 [[0xmorlex]] — Morlex (@0xMorlex), source author of a short public skill-library promotion; Lauren/SpaceXAI affiliation and Grok Bot installation claims remain attributed, with the image unavailable.
 [[0xmovez]] — Movez course author and separate workshop/repository provenance, now linked to Jack’s secondary account with quota and anecdote attribution boundaries.
+[[0xrishi]] — Rishi, source author of OpenGame GUI reference retrieval and game-vs-web interface polish; founder identity not inferred.
 [[0xsero]] — X creator documenting VRAM-bucketed local-model recommendations and hardware-fit tradeoffs.
 [[0xwast3]] — X creator writing about graph-first design for high-scale AI-agent workflows.
 [[21xfortuna]] — X creator documenting an AI-assisted property-listing walkthrough service for Airbnb hosts.
@@ -417,6 +418,7 @@
 [[openai]] — title: OpenAI
 [[openai-codex-plugin-cc]] — title: openai/codex-plugin-cc
 [[openclaw]] — title: OpenClaw
+[[opengame-game-ui-database]] — Generated game-inspired screen/clip references with documented MCP/CLI/API; live public counts, personal-library auth and 300/minute limit bounded.
 [[openrouter]] — title: OpenRouter
 [[openui]] — Source-described controlled-component UI framework and Open Intelligent UI example, with direct OpenRouter versus hosted answer-repair boundaries and attributed adoption claims.
 [[opik]] — Open-source experiment/observability layer in a Jev evaluator, with a separate source-attributed production trace-to-fix-to-regression-test reference whose walkthrough is unavailable.
@@ -809,6 +811,7 @@
 [[game-glossary-runtime-and-performance]] — Complete timing, collision and runtime-allocation definitions and prompts, retaining frame-pacing thresholds, pooling/spatial partitioning, CCD and the Smooth 60 FPS stack.
 [[game-glossary-world-ai-and-progression]] — World-building, enemy decision/pathing and progression definitions with complete prompts for grayboxing, terrain, navigation, procedural seeds, config tables, ECS/events, patrols, loot and XP.
 [[game-theory-life-strategy]] — practical game-theory framework extended with iterated-game cooperation, protected boundaries, Tit for Tat, and long-term aggregate dominance.
+[[game-ui-reference-grounding]] — Ground game UI briefs in game/type/style references, tactile/audio/motion criteria, and generated-versus-real-footage provenance.
 [[gaussian-splatting]] — Gaussian-splatting topic linking bounded mixed-media painterly transitions, with creator evidence separated from third-party threeJS speculation.
 [[generation-evaluation-gap]] — held-out evaluation and external judges as safeguards against confusing memorization with generalization.
 [[generative-ai-search-optimization]] — Google AI-search SEO foundations plus conversion-gated agent experiments and a source-described single-overview seven-day citation-research workflow.
