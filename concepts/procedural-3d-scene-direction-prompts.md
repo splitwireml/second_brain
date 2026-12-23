@@ -1,10 +1,10 @@
 ---
 title: Procedural 3D Scene Direction Prompts
 created: '2026-12-16'
-updated: 2026-12-20
+updated: 2026-12-23
 type: concept
 tags: [3d, 3d-scene-generation, prompting, workflow, codex]
-sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md, raw/articles/thread-semichenkko-2134072345975513316.md]
+sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md, raw/articles/thread-semichenkko-2134072345975513316.md, raw/articles/thread-u9nisp-2134974024380002536.md]
 ---
 
 # Procedural 3D Scene Direction Prompts
@@ -132,3 +132,52 @@ The local export preserves this complete surviving prompt, not a recovered full 
 ```text
 > Export note: expand failure: Command '['npx', '--no-install', '@steipete/bird', 'thread', 'https://x.com/semichenkko/status/2134072345975513316', '--all', '--json']' timed out after 120 seconds
 ```
+
+## Emre Tilki: four Turkish mountain-giant prompts — December 21, 2026
+
+[[u9nisp]] provides a separate four-prompt scene-direction progression: a generic cool 3D canoe/giant action; low-poly story beats and root beard; weathered granite, moss/ferns/pines, amber eyes, waterfalls, canoe waves and water-level camera; then an uninterrupted 10-second live-action-style 1:1 shot with explicit physical causality and second-by-second staging. This is a prompting example, not evidence of procedural implementation. ^[raw/articles/thread-u9nisp-2134974024380002536.md]
+
+The final brief locates a handheld camera in a second canoe and times finger contact at second 1, eyelids at 3, a lean and waterline-to-upward reveal at 6, smile and reciprocal bow touch at 8, then backward canoe motion and a lens-covering wave at 9/final frame. The complete Turkish text retains all materials, hundreds of mature pines, displaced-water buoyancy, mass/inertia, anatomy, atmospheric haze, diffuse daylight, realistic rock/tree/water sounds and no cuts/text/dialogue/music. ^[raw/articles/thread-u9nisp-2134974024380002536.md]
+
+The creator names **GPT-6.3 Astra**, says the same giant was tried four times and compares prompt 1 to a children’s mobile game and prompt 4 to a **200.000 dolarlık** film shoot. Those are source-attributed model/output claims and a $200,000 quality analogy, not a verified model, controlled benchmark, actual production budget, measured savings or achieved simulation. The local text contains all four prompts but no inspectable output, code, renderer, interface, settings, FPS, resolution or project/export artifact; the shortened media link was not followed. No Blender, Three.js/WebGPU/TSL, Codex/Persistent Mode, imported-asset or render-loop stack is inherited from the adjacent sources. ^[raw/articles/thread-u9nisp-2134974024380002536.md]
+
+### Post 1: root comparison claim ^[raw/articles/thread-u9nisp-2134974024380002536.md]
+
+```text
+GPT-6.3 Astra'yı yanlış kullanıyorsun. Kanıtı burada: aynı dağ devi, 4 deneme. Sadece kamera, su fiziği ve zamanlamalı sahneleri ekledim. 1. prompt çocuk mobil oyunu gibi, 4. prompt 200.000 dolarlık bir film çekimi gibi görünüyor. 4 promptun tamamı aşağıda: https://t.co/CR9TeokK8r
+```
+
+### Post 2: complete prompt 1 ^[raw/articles/thread-u9nisp-2134974024380002536.md]
+
+```text
+1. prompt
+Sarı yağmurluklu bir adam küçük bir kanoda oturup küreğiyle kayalar ve ağaçlardan oluşan bir devi uyandırıyor; bunu anlatan havalı bir 3D video oluştur.
+```
+
+### Post 3: complete prompt 2 ^[raw/articles/thread-u9nisp-2134974024380002536.md]
+
+```text
+2. prompt
+Sarı yağmurluklu bir adam dağ gölünde kürek çekerek uyuyan bir taş devine doğru ilerliyor. Devin başında bir orman, köklerden oluşan uzun bir sakalı var. Adam küreğiyle devin parmağına dokunuyor. Dev gözlerini açıyor ve yavaşça sudan yükseliyor. Low-poly 3D animasyon.
+```
+
+### Post 4: complete prompt 3 ^[raw/articles/thread-u9nisp-2134974024380002536.md]
+
+```text
+3. prompt
+Sarı yağmurluklu yalnız bir gezgin, devasa uyuyan bir dağ devinin önünde ahşap bir kanoda oturuyor. Devin yüzü yıpranmış granitten oyulmuş, yosunlar, eğrelti otları ve kadim çam ağaçlarıyla kaplı. Gezgin tahta kürekle devin dışarı çıkmış parmağına nazikçe dokunuyor. Dev amber rengi gözlerini açıp başını kaldırıyor. Devin sakalından şelaleler boşalırken dalgalar küçük kanoyu sallıyor. Gerçekçi su fiziği, detaylı bitki örtüsü ve yumuşak bulutlu gün ışığı. Kamerayı su seviyesinin hemen üzerinde tut.
+```
+
+### Post 5: complete prompt 4 ^[raw/articles/thread-u9nisp-2134974024380002536.md]
+
+```text
+4. prompt
+Tek parça, kesintisiz 10 saniyelik canlı aksiyon fantastik film çekimi oluştur. Soğuk bir dağ gölünde, hardal sarısı yağmurluk giymiş yalnız bir gezgin küçük bir ahşap kanoda oturuyor. Tam önünde, tüm bedeni çevredeki dağ manzarasının bir parçası olan devasa, kadim bir dev uyuyor. Derisi kırık granitten, ıslak yosundan, dışarı uzanan köklerden ve minik eğrelti otlarından oluşuyor. Başıyla omuzları boyunca yüzlerce olgun çam ağacı büyüyor. Dev parmakları göl yüzeyinin altında kısmen suya gömülmüş durumda. Karşılaşmanın tamamı ikinci bir kanodan çekiliyor; kamerada suya doğal tepki veren hafif el kamerası hareketleri var.
+
+1. saniyede gezgin tahta küreğiyle devin parmak ucuna nazikçe dokunuyor. Devasa parmak aniden yukarı kıvrılıyor; su yüzeyini yararak suların göle boşalmasına yol açıyor. 3. saniyede iki dev taş göz kapağı açılıyor ve koyu amber renkli gözler ortaya çıkıyor. Gözbebekleri yavaşça minik gezgine odaklanıyor. Devin başındaki ormandan bir kuş sürüsü havalanıyor. Dev başını kaldırmaya başlıyor, kadim çamlar kendi ağırlığı altında sallanıyor. Sakalının köklerinden şelaleler akıyor; yer değiştiren su kanoyu yükseltirken gezgin dengesini korumaya çalışıyor.
+
+6. saniyede dev daha yakına eğiliyor. Kamera su hattına doğru inip ardından yukarı kalkarak devin yüzünün ezici büyüklüğünü gösteriyor. 8. saniyede hafif bir gülümseme beliriyor. Dev devasa parmağını uzatıp kanonun pruvasına karşılık vererek nazikçe dokunuyor. 9. saniyede kano geriye doğru kayarken bir dalga kameraya doğru hızla ilerliyor ve son karede merceği tamamen suyla kaplıyor.
+
+Fotogerçekçi jeolojik dokular, fiziksel olarak doğru su simülasyonu, gerçekçi kütle ve atalet, doğal atmosferik pus, hafif el kamerası hareketi, tutarlı anatomi ve yumuşak difüz gün ışığı. Kayaların yer değiştirdiği, ağaçların gıcırdadığı ve suyun hışırdadığı gerçekçi sesler. Kare 1:1 format. Kesme yok, metin yok, diyalog yok, müzik yok.
+```
+

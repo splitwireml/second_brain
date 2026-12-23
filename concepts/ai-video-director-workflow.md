@@ -1,10 +1,10 @@
 ---
 title: AI Video Director Workflow
 created: 2026-08-04
-updated: 2026-12-16
+updated: 2026-12-23
 type: concept
 tags: [ai-video, video-generation, image-generation, prompting, workflow, audio, optimization]
-sources: [raw/articles/xarticle-ai-video-workflow-2026-cinematic-masterpiece-2078133327714738454.md, raw/articles/xarticle-how-to-master-seedance-25-full-course-2084666171446726767.md, raw/articles/xarticle-how-to-prompt-seedance-25-the-200iq-guide-2085364884154560549.md, raw/articles/xarticle-how-to-make-a-short-film-with-grok-imagine-start-t-2085365652509040768.md, raw/articles/thread-itsphotogptai-2132147901971550262.md, raw/articles/xarticle-a-one-shot-45-second-clip-generated-from-a-single--2132440401092997335.md]
+sources: [raw/articles/xarticle-ai-video-workflow-2026-cinematic-masterpiece-2078133327714738454.md, raw/articles/xarticle-how-to-master-seedance-25-full-course-2084666171446726767.md, raw/articles/xarticle-how-to-prompt-seedance-25-the-200iq-guide-2085364884154560549.md, raw/articles/xarticle-how-to-make-a-short-film-with-grok-imagine-start-t-2085365652509040768.md, raw/articles/thread-itsphotogptai-2132147901971550262.md, raw/articles/xarticle-a-one-shot-45-second-clip-generated-from-a-single--2132440401092997335.md, raw/articles/thread-dannyofcrypto-2135265696041120142.md]
 related_entity: [[voyzlab]]
 author: [[voyzlab]]
 ---
@@ -173,7 +173,6 @@ Tetsuo's local X Article applies the director pattern to Grok Imagine: write a `
 
 This is a product-specific branch rather than a new umbrella concept: [[grok-imagine]] records the product/interface claims and [[tetsuoai]] records the source attribution. Availability, `grok-imagine-video-1.5`, `reference_image_urls`, rollout, native 1080p, skill behavior, and quality claims remain source-described and unverified. ^[raw/articles/xarticle-how-to-make-a-short-film-with-grok-imagine-start-t-2085365652509040768.md]
 
-
 ## Manga-to-Video production branch (PhotoGPT, 2026-12-13)
 
 [[photogpt]]’s locally available tutorial uses story-led timing → approved breakdown → individual color references in Nano Banana 3 → approved three-panel monochrome pages → five-part timed full-color 2D animation prompt → HappyWan multimodal reference generation → accepted-state joins → panel-by-panel review. The quiet example is 14 seconds, five pages and 15 visual beats at 16:9/720p; a manga page is a storyboard reference, not the first frame or displayed comic. These instructions and product/limit claims are source-attributed and unverified; linked skill/template contents and example media are unavailable. ^[raw/articles/thread-itsphotogptai-2132147901971550262.md]
@@ -183,6 +182,8 @@ Complete mechanical preservation is split by workflow domain: [[manga-to-video-p
 ## Single-reference cut-paper multi-shot prompt (TechHalla, 2026-12-14)
 
 [[techhalla]] claims a one-shot 45-second generation from one starting-frame image, while the prompt explicitly calls for 13 timed shots with hard cuts, 12 fps paper-stop-motion, locked cast/props and diegetic audio. [[cut-paper-multishot-video-prompt]] preserves the complete introduction and prompt; the model/interface, reference image and rendered result are unavailable, so this is a source-described direction contract, not verified one-take footage or a measured result. ^[raw/articles/xarticle-a-one-shot-45-second-clip-generated-from-a-single--2132440401092997335.md]
+
+[[dannyofcrypto]]’s December 22 promotion advertises a $0 bundle of 51 AI video tools, 145 cinematic prompts, lessons, downloadable skill files and 10 production workflows. [[ai-filmmaking-toolkit-resources]] retains the full root and attributed credit-cost, gating, subscription, installation and access replies; the linked artifact is absent, so no library, toolchain or executable workflow is recovered. ^[raw/articles/thread-dannyofcrypto-2135265696041120142.md]
 
 ## Related
 

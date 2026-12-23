@@ -1,10 +1,10 @@
 ---
 title: Event-Driven Agent Routing and Context
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-23
 type: concept
 tags: [agent, orchestration, workflow, context-engineering, memory]
-sources: [raw/articles/xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236.md]
+sources: [raw/articles/xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236.md, raw/articles/skyfall-readme-2026-12-23.md]
 ---
 
 # Event-Driven Agent Routing and Context
@@ -92,3 +92,7 @@ We also borrow speculative execution from computer systems. Based on environment
 In personal agent scenarios, when a meeting invitation email or a to-do message arrives, the agent can check for calendar conflicts, gather background information, and draft a reply in the background. The user then only needs to look over the draft and send it. The same approach works for R&D collaboration. In our internal DeepSeek Harness user group, for example, we configured a "silently reproduce and fix" policy. When someone reports an issue or discusses a proposed change, the agent first tries to reproduce the issue and find a fix in the background. It delivers a result only after it has confirmed the issue and found a simple fix. Otherwise, it stays quiet the whole time.
 
 ^[raw/articles/xarticle-exploring-super-agent-design-towards-a-more-autono-2116857257245987236.md]
+
+## Concrete desktop counterpart — December 2026
+
+[[local-first-computer-use-cascade]] documents [[skyfall]]'s narrower implemented fast/slow path: deterministic desktop commands before a local semantic router; AX notifications invalidate observation caches; speech-start observation and pause-text planning get a head start, but proposed results are shown only if final text matches. Irreversible requests wait for final text. This is provisional computation, not permission to execute an anticipated command. It is not DeepSeek Harness implementation or shared worker orchestration. ^[raw/articles/skyfall-readme-2026-12-23.md]

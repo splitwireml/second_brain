@@ -1,10 +1,10 @@
 ---
 title: Gemma 4
 created: 2026-05-06
-updated: 2026-06-11
+updated: 2026-12-23
 type: entity
 tags: [llm, model, inference, google, moe, oss-ai]
-sources: [raw/articles/google-multi-token-prediction-gemma-4.md, raw/articles/thread-Prince_Canuma-2062224761841672509.md]
+sources: [raw/articles/google-multi-token-prediction-gemma-4.md, raw/articles/thread-Prince_Canuma-2062224761841672509.md, raw/articles/skyfall-model-card-2026-12-23.md, raw/articles/google-litert-desktop-accelerators-2026-12-23.md]
 ---
 
 # Gemma 4
@@ -62,3 +62,9 @@ Apache 2.0 license. Available on:
 - [[block-diffusion-speculative-decoding]] — alternative speculative decoding via block diffusion (DFlash)
 - [[pflash-speculative-prefill]] — speculative prefill for TTFT reduction
 - [[mixture-of-experts]] — MoE architecture context for 26B variant
+
+## December 2026 — Core AI and desktop action specialization
+
+Google's December 17 developer article documents Gemma 4 E2B on Apple's Neural Engine through LiteRT/Core AI. Its reported 1.5× speed/13.2× lower energy compare 16,000-token summarization into ~128 tokens with the Metal GPU backend on M4 Pro/48 GB/macOS 27.2.1, SoC energy above idle, without MTP. These are Google workload-specific measurements, not universal inference or agent speed. ^[raw/articles/google-litert-desktop-accelerators-2026-12-23.md]
+
+[[skyfall]] by [[kamilpyc]] uses a community E2B fine-tune, not an official Google variant. Its 4096-token LiteRT-LM bundle runs decoder on NPU, vision on GPU, audio on CPU. Quantization-aware LoRA rank 16/alpha 32 targets the exact route/element/verification interface; reported held-out decision-step router accuracy is 53.1%→98.1%, distinct from full desktop-task success. [[local-first-computer-use-cascade]] records deterministic rules, model thresholds, observation caching and provisional voice planning separately from model throughput. These mechanisms are not MTP/speculative token decoding. The fine-tune's evaluation and training claims were not reproduced during ingest. ^[raw/articles/skyfall-model-card-2026-12-23.md]

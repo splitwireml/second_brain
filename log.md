@@ -2,6 +2,127 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-23] ingest | xarticle-during-the-linked-interview-with-piers-morgan-some-2135124716369346783
+- Tweet ID: `2135124716369346783`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-21/xarticle-during-the-linked-interview-with-piers-morgan-some-2135124716369346783.md`.
+- Classification: raw-only-outside-domain.
+- Raw: `raw/articles/xarticle-during-the-linked-interview-with-piers-morgan-some-2135124716369346783.md`; complete local source bytes preserved; SHA-256(source bytes): `db113c6cdad3a9045059f4d1f94118a63255140d6407f77ad80e1ca207f00095`.
+- Typed pages created: none.
+- Typed pages touched: none.
+- Summary: Preserved the complete local Graham Hancock interview-correction export as immutable raw evidence. Entity and concept coverage were both evaluated; no matching existing Hancock/Piers Morgan or Gobekli Tepe/Pillar 43/Younger Dryas cluster was found, and the historical/astronomical subject is outside the live AI/ML/productivity domain. Historical, astronomical and personal-health claims remain source-attributed and unverified; no linked interview, shortened-link destination, medical guidance or external continuation was retrieved or inferred. No typed wiki pages or taxonomy were changed.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 0 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1395 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-23] ingest | thread-Goguma_93-2134756083113844916
+- Tweet ID: `2134756083113844916`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-20/thread-Goguma_93-2134756083113844916.md`.
+- Classification: substantive_local_japanese_seven_stage_motion_pipeline_excerpt_with_120_second_thread_export_timeout.
+- Raw: `raw/articles/thread-Goguma_93-2134756083113844916.md`; complete local source bytes preserved; SHA-256(source bytes): `16b71abb406b3235e53c98fac57e3bfdf7670014b7606ef5035c595d60adc75e`.
+- Typed pages created: `/Users/mali/wiki/entities/goguma-93.md`, `/Users/mali/wiki/concepts/pose-corrected-motion-generation.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/goguma-93.md`, `/Users/mali/wiki/concepts/pose-corrected-motion-generation.md`, `/Users/mali/wiki/concepts/image-guided-3d-iteration.md`.
+- Summary: Preserved GoGuMa’s complete surviving Japanese post and all seven movement-part/previz/corrected-pose-image/motion-regeneration/timeline-review stages. Added the central author and a detailed reusable pose-corrected motion concept, with a source-separated backlink from the mature image-guided iteration page. Exact Japanese correction wording, Astra/アストラ/Astra 6.3 names, credit-cost claim and simple-versus-complex-motion limitations remain attributed. Thread expansion timed out after 120 seconds; referenced videos, continuation, implementation, engine/model identity and measured costs or quality remain unavailable or unverified.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 17 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1395 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-23] ingest | thread-ty_kra_lab-2134730857613074644
+- Tweet ID: `2134730857613074644`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-20/thread-ty_kra_lab-2134730857613074644.md`.
+- Classification: substantive_local_78_post_mixed_threejs_and_full_sdf_photorealism_demo_with_literal_creator_technical_critical_numeric_and_reproduction_evidence_unverified_claims.
+- Raw: `raw/articles/thread-ty_kra_lab-2134730857613074644.md`; complete local source bytes preserved; SHA-256(source bytes): `316fc4d2570760643d1caa63c3bdaf44856e105ef4bdc136382a23c804c4a617`.
+- Typed pages created: `/Users/mali/wiki/entities/ty-kra-lab.md`, `/Users/mali/wiki/concepts/web-photorealism-camera-and-lighting.md`, `/Users/mali/wiki/concepts/sdf-web-rendering-evidence-and-performance.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/ty-kra-lab.md`, `/Users/mali/wiki/concepts/web-photorealism-camera-and-lighting.md`, `/Users/mali/wiki/concepts/sdf-web-rendering-evidence-and-performance.md`, `/Users/mali/wiki/concepts/gaussian-splatting.md`.
+- Summary: Preserved Tykra’s complete local mixed Three.js/full-SDF demo thread and added the central creator plus domain-level camera/lighting and SDF reproduction/performance concepts. Reused the mature Gaussian-splatting topic for attributed Claude/video and mote/density-field comparisons. Complete creator, technical, critical and numeric bodies retain camera/fisheye, baked/real-time lighting, auto-exposure, procedural no-assets clarification, visual critiques, mobile/CPU/GPU/20FPS debate, $100 XR forecast, cpp/webgpu suggestion and hypothetical seedance 2.6 question. Renderer, versions, metrics, media, licensing, release and comparison claims remain source-attributed and unverified; no unnamed product or adjacent AI/Blender stack is invented.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 64 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1395 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-23] ingest | thread-dycwjb5992363-2134961447348408569
+- Tweet ID: `2134961447348408569`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-21/thread-dycwjb5992363-2134961447348408569.md`.
+- Classification: substantive_short_procedural_animation_announcement_unverified_quality_latency_small_model_and_future_open_source_claims_not_implementation_proof.
+- Raw: `raw/articles/thread-dycwjb5992363-2134961447348408569.md`; complete local source bytes preserved; SHA-256(source bytes): `f07607bfc9e77641e4ea5f71c5a91d7e26dc325f24dd7494500c93e47a438d59`.
+- Typed pages created: `/Users/mali/wiki/entities/dycwjb5992363.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/dycwjb5992363.md`, `/Users/mali/wiki/concepts/pose-corrected-motion-generation.md`.
+- Summary: Preserved TY’s complete short procedural-animation announcement and created the central handle-specific author entity. Reused the existing pose-corrected motion concept for separately attributed 0.56s, mocap-quality, small-AI direction and future open-source claims, mechanically retaining the entire body. No GoGuMa/Astra pipeline identity, named product/model, benchmark, media inspection, repository, license or implementation is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 7 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1395 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-23] ingest | thread-u9nisp-2134974024380002536
+- Tweet ID: `2134974024380002536`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-21/thread-u9nisp-2134974024380002536.md`.
+- Classification: substantive_complete_turkish_four_prompt_scene_progression_with_unverified_model_output_and_film_cost_analogy.
+- Raw: `raw/articles/thread-u9nisp-2134974024380002536.md`; complete local source bytes preserved; SHA-256(source bytes): `cf4e06a7b24430276f21e681ac94055991fe8e39e02ac3f5aadcc81bab92dd5d`.
+- Typed pages created: `/Users/mali/wiki/entities/u9nisp.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/u9nisp.md`, `/Users/mali/wiki/concepts/procedural-3d-scene-direction-prompts.md`.
+- Summary: Preserved all five Emre Tilki creator bodies and all four complete original Turkish mountain-giant prompts in the mature scene-direction concept, and added the central creator entity. Retained the generic/low-poly/material-physics/time-coded progression, full 10-second uninterrupted second-canoe camera shot, every material, water/mass/inertia, sound, temporal and 1:1/no-cut constraint. GPT-6.3 Astra, output-quality and $200,000 film-shoot analogy remain attributed and unverified; no borrowed renderer, agent stack, actual budget or unavailable media is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 26 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1395 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-23] ingest | thread-dannyofcrypto-2135265696041120142
+- Tweet ID: `2135265696041120142`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-22/thread-dannyofcrypto-2135265696041120142.md`.
+- Classification: substantive_local_78_post_toolkit_promotion_and_mixed_replies_linked_51_tool_145_prompt_library_absent_not_recovered.
+- Raw: `raw/articles/thread-dannyofcrypto-2135265696041120142.md`; complete local source bytes preserved; SHA-256(source bytes): `62107c5b60778d7e5d5b57bd506a142be811d27ac75b71072a901d7d03c4050e`.
+- Typed pages created: `/Users/mali/wiki/entities/dannyofcrypto.md`, `/Users/mali/wiki/concepts/ai-filmmaking-toolkit-resources.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/dannyofcrypto.md`, `/Users/mali/wiki/concepts/ai-filmmaking-toolkit-resources.md`, `/Users/mali/wiki/concepts/ai-video-director-workflow.md`.
+- Summary: Preserved Danny’s complete local toolkit-promotion thread and added the central author plus a bounded reusable filmmaking-resource concept, linked from the mature director hub. Retained the literal root, substantive creator claim bodies, technical and critical bodies, $0/51/145/10 counts, downloadable-skill claim and credit/subscription/access/install/use questions. The linked artifact is absent: no tool list, prompt library, lessons, skill files or production workflows were recovered; conflicting reader reports and the creator rebuttal remain attributed, not independently verified. No adjacent production stack or named toolkit product is invented.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 24 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1395 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-23] ingest | thread-victormustar-2134961438733005021
+- Tweet ID: `2134961438733005021`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-21/thread-victormustar-2134961438733005021.md`.
+- Classification: substantive_short_local_product_announcement_unverified_release_and_video_driven_mesh_animation_claims.
+- Raw: `raw/articles/thread-victormustar-2134961438733005021.md`; complete local source bytes preserved; SHA-256(source bytes): `d6070af075ed4f6d6bbe7c2a8fa03feed76197da2434a89ee8e6c043c3d18b98`.
+- Typed pages created: `/Users/mali/wiki/entities/victormustar.md`, `/Users/mali/wiki/entities/actionmeshv2.md`, `/Users/mali/wiki/concepts/video-driven-mesh-animation.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/victormustar.md`, `/Users/mali/wiki/entities/actionmeshv2.md`, `/Users/mali/wiki/concepts/video-driven-mesh-animation.md`, `/Users/mali/wiki/concepts/3d-vision.md`.
+- Summary: Preserved Victor M’s complete local ActionMeshV2 announcement and added the central author, named product and bounded video-driven mesh-animation concept, linked from the existing 3D Vision hub. The complete post is mechanically retained, distinguishing video-to-animated-mesh-to-Blender from the bring-your-own-model/reference-video route and its original topology, UVs and textures claim. Meta/Hugging Face release, product behavior, preservation and compatibility remain attributed and unverified; no release lookup, shortened-link resolution, invented interface, architecture, licence or adjacent toolchain was added.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 28 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1395 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-23] ingest | thread-guilippert_v4-2135185341304762722
+- Tweet ID: `2135185341304762722`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-22/thread-guilippert_v4-2135185341304762722.md`.
+- Classification: substantive_local_17_post_portuguese_claude_artifact_game_reaction_with_attributed_runtime_hosting_critical_and_future_engine_claims_unknown_game_implementation.
+- Raw: `raw/articles/thread-guilippert_v4-2135185341304762722.md`; complete local source bytes preserved; SHA-256(source bytes): `d84d55855bad1c44dec3ca91a651f0fcb0921c700144f599d45a9e25f7f2b27b`.
+- Typed pages created: `/Users/mali/wiki/entities/guilippert-v4.md`, `/Users/mali/wiki/concepts/artifact-game-runtime-and-hosting.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/guilippert-v4.md`, `/Users/mali/wiki/concepts/artifact-game-runtime-and-hosting.md`, `/Users/mali/wiki/concepts/playable-web-game-brief.md`.
+- Summary: Preserved Guilherme Lippert’s complete Portuguese Claude-artifact reaction thread, added the central author and a bounded artifact-runtime/hosting concept, and extended the mature playable-game hub. Mechanically retained the full root and relevant technical, critical and numeric replies, including Rafael’s separately attributed astra 6.3/opus 5.6 own-engine demo plans, browser/HTML/CDN analogies, mechanics/performance opinion, hosting concern and unspecified error. Media, quoted context, artifact implementation and game identity remain unavailable; no named product, framework, multiplayer or server capability is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 18 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1395 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-23] ingest | thread-yukangchen_-2135055694537884013
+- Tweet ID: `2135055694537884013`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-21/thread-yukangchen_-2135055694537884013.md`.
+- Classification: substantive_local_58_post_code_to_video_demo_with_literal_creator_technical_critical_numeric_bodies_unverified_harness_render_cost_and_release_claims.
+- Raw: `raw/articles/thread-yukangchen_-2135055694537884013.md`; complete local source bytes preserved; SHA-256(source bytes): `ab92c188b5389aab0f048517af08dcf04fe72ae555d5e2e0160da45132549aa7`.
+- Typed pages created: `/Users/mali/wiki/entities/yukang-chen.md`, `/Users/mali/wiki/entities/nanolize.md`, `/Users/mali/wiki/entities/nano-skill.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/yukang-chen.md`, `/Users/mali/wiki/entities/nanolize.md`, `/Users/mali/wiki/entities/nano-skill.md`, `/Users/mali/wiki/concepts/ai-animation-factory.md`, `/Users/mali/wiki/concepts/blender.md`, `/Users/mali/wiki/concepts/multi-agent-orchestration.md`.
+- Summary: Preserved Yukang Chen’s complete local code-to-video thread; added the central author and named nanolize/nano-skill tools, reusing mature animation, orchestration and Blender pages rather than inventing a harness name or duplicate workflow. Complete root and creator/technical/critical/numeric bodies retain all film-crew stages, model-testing boundaries, render specifications, cost admissions and distinct film-code versus Christmas harness-release claims. Media, repository contents, runtime, actual costs, model capabilities and release remain unverified; the separate later Python/Blender source is not imported.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 46 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1395 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-23] ingest | thread-yukangchen_-2135230289526083628
+- Tweet ID: `2135230289526083628`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-22/thread-yukangchen_-2135230289526083628.md`.
+- Classification: substantive_local_film_code_announcement_excerpt_with_120_second_thread_export_timeout_unverified_python_cycles_rebuild_and_future_harness_claims.
+- Raw: `raw/articles/thread-yukangchen_-2135230289526083628.md`; complete local source bytes preserved; SHA-256(source bytes): `82cd57398600804dba5aa47d5ad5f5b002dc3ab5268512177f7693ba94d393ef`.
+- Typed pages created: none.
+- Typed pages touched: `/Users/mali/wiki/entities/yukang-chen.md`, `/Users/mali/wiki/entities/nanolize.md`, `/Users/mali/wiki/concepts/ai-animation-factory.md`, `/Users/mali/wiki/concepts/blender.md`.
+- Summary: Preserved Yukang Chen’s complete surviving film-code announcement and updated the existing author, nanolize, animation-factory concept and legacy-path Blender entity. Mechanically retained the whole substantive post, Python-generated sight/audio, Blender Cycles, no outside textures/models/audio and whole-film rebuilding claims. Kept already-posted film code distinct from the full harness promised for the main branch at Christmas, and kept earlier repository/model/version/render-cost statements tied to their own source. Thread expansion timed out after 120 seconds; continuation, linked repository, code contents, licensing, implementation, media and successful reproduction remain unavailable or unverified. No new per-post concept or inferred integrated stack was created.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 8 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1395 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
+## [2026-12-23] ingest | thread-pradeepXkapoor-2135257487913910450
+- Tweet ID: `2135257487913910450`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-22/thread-pradeepXkapoor-2135257487913910450.md`.
+- Classification: substantive_local_threejs_demo_thread_with_attributed_model_and_visual_comparison_evidence_promised_prompt_absent_unresolved_followup.
+- Raw: `raw/articles/thread-pradeepXkapoor-2135257487913910450.md`; complete local source bytes preserved; SHA-256(source bytes): `d60eaf0fe2b10340514c22dad0520c4bee544c7c0e0f3b75796b743ec89cbdfd`.
+- Typed pages created: `/Users/mali/wiki/entities/pradeep-kapoor.md`.
+- Typed pages touched: `/Users/mali/wiki/entities/pradeep-kapoor.md`, `/Users/mali/wiki/concepts/web-photorealism-camera-and-lighting.md`.
+- Summary: Preserved the complete local Pradeep Kapoor thread and added the central author, extending the mature web-realism concept with source-separated literal creator, appearance, ambiguous evaluative and opus 5.5 comparison bodies. The creator names Three.js and GPT Astra 6.3, but the promised full prompt is absent: its follow-up is only an unresolved shortlink. Model/runtime, visual quality and the separate author comparison remain attributed and unverified; no SDF, image-guided or adjacent rendering/agent stack is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256(source bytes), frontmatter sources/tags/links and typed inbound links; 26 exact technical terms plus independently reconstructed source sections/fences and reply review; unique catalog/log entries; current live typed-page count 1395 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global issues, same issue set as parent baseline.
+
 ## [2026-12-20] ingest | thread-dangreenheck-2134029765288054925
 - Tweet ID: `2134029765288054925`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-19/2026-12-18/thread-dangreenheck-2134029765288054925.md`.
 - Classification: substantive_local_five_post_creator_product_announcement_with_rendering_design_claims_not_implementation_tutorial.
@@ -4933,3 +5054,14 @@ ed pre-existing issues.
 - Media: sampled announcement-video frames at approximately 6.073 s, 24.291 s and 42.510 s visually inspected and saved as raw/assets/opengame-game-ui-2135016470954271008-demo.jpg; interface/reference selection is not live gameplay or an integration benchmark; no audio transcript claimed.
 - Navigation: three new index entries added exactly once; live typed-page total 1377 (entities 634, concepts 710, comparisons 15, queries 18). All touched typed pages have updated: 2026-12-22, resolving cross-links and existing raw-source references.
 - Lint: required linter AST parse passed; touched pages clean; 11 unrelated pre-existing global issues remain, with 0 tag issues. Final mutation audit and post-log lint passed: author/quote/prompt fidelity, raw hashes, updated dates, resolving links, exact index/log entries and live typed-page count verified; touched files clean.
+
+## [2026-12-23] ingest | Skyfall local-first Mac computer use — 2135131770118909999
+- Requested URL preserved: `https://x.com/kamilpyc/status/2135131770118909999?a=vgry2i699ftdxf1feDA&s=46`; @KamilPyc (Kamil Pyć), launch December 21, 2026.
+- Capture: 34 returned conversation posts, 15 source-author posts retained (5-post launch chain and 10 separate author replies); 19 community posts excluded. Separate author quote 2135314252483424595 retained outside launch-chain count. Bird returned no continuation envelope; no exhaustive conversation claim.
+- Raw: 9 Markdown article sources (author thread, README, model card, benchmark results, code LICENSE, runtime/model locks, complete Google developer article, corroboration/media notes), 1 machine-transcript Markdown, 4 verified images under raw/assets. Source text comes directly from Bird/HTTP payloads; raw body SHA-256s and every retained author/quote text verified.
+- Primary corroboration: five repository files byte-match commit e7bb06331eeb4c2ac1158ca0cc105c87f736d66e. Code LICENSE MIT, model card Apache-2.0; Google confirms the Core AI/Neural Engine substrate, with specific summarization benchmark conditions. No app/model install, build or runtime benchmark performed.
+- Created entities [[kamilpyc]], [[skyfall]] and concept [[local-first-computer-use-cascade]]. Updated [[gemma-4]] and [[event-driven-agent-routing-context]] with source links, date and bounded cross-references; no duplicate LiteRT entity or generic computer-use stub.
+- Operational coverage: exact model/runtime/version pins, NPU/GPU/CPU split, rule/router/decide/vision/verify/live-loop handoffs, 0.8/0.9 thresholds, 51-element batches, cache invalidation, 16 kHz/20 ms/500 ms/300 ms/700 ms voice timings, fine-tune rank/alpha/data/evaluation, build/CLI/MCP interfaces, permissions/never-ask exception, external-agent locality exception, benchmark clock/simulation differences and source-claimed latency/accuracy limits.
+- Media: launch benchmark photo 365 vs 1,194 ms; later repository results differ and are retained separately. Two author videos sampled; final multistep frame shows one YETI in Amazon cart, not a purchase or independent live validation. Spoken Reminders command is retained but not visually confirmed. Installed cached Whisper base generated timestamped uncorrected transcripts locally.
+- Navigation: added all three new index entries exactly once; live typed-page count 1398 (entities=648, concepts=717, comparisons=15, queries=18). All five touched typed pages updated: 2026-12-23.
+- Lint: final linter AST parse passed; touched pages clean; 11 unchanged pre-existing global issues (7 orphans, 2 alias-link reports, log frontmatter and 1 unrelated author-field inconsistency), 0 tag issues and 0 new issues. Raw SHA-256s, all 15 retained author texts plus quote, 4 decoded images, 29 critical technical details, source references, resolving links, updated dates, exact index/log entries and typed-page total verified.

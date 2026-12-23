@@ -1,10 +1,10 @@
 ---
 title: "Image-Guided 3D Iteration"
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-23
 type: concept
 tags: [3d, workflow, coding, image-generation, evaluation]
-sources: [raw/articles/thread-thtbee_-2134001205936590962.md]
+sources: [raw/articles/thread-thtbee_-2134001205936590962.md, raw/articles/thread-Goguma_93-2134756083113844916.md]
 ---
 
 # Image-Guided 3D Iteration
@@ -157,3 +157,8 @@ I have always been able to find new things that it improved on everytime
 
 - [[thtbee]] — central creator.
 - [[procedural-3d-render-inspect-loop]] — source-separated production/review context.
+
+
+## Pose-corrected motion variant — December 20, 2026
+
+[[goguma-93]] describes a different, explicit seven-stage handoff: pre-divided movement parts → rough previz → generated corrected-pose images → reference-guided motion regeneration → timeline-specific natural-language fixes → intended use. [[pose-corrected-motion-generation]] mechanically preserves the complete Japanese surviving post, exact correction wording, Astra / Astra 6.3 cost-credit claim and simple-versus-complex-motion limits. This is not evidence for Bee’s image-to-geometry interface or an integrated Three.js/Antigravity/Nano banana stack; the new source names no renderer or motion engine. Thread expansion timed out after 120 seconds and its referenced videos are unavailable locally. ^[raw/articles/thread-Goguma_93-2134756083113844916.md]

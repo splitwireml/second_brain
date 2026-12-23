@@ -1,10 +1,10 @@
 ---
 title: Playable Web-Game Brief
 created: 2026-07-30
-updated: 2026-12-16
+updated: 2026-12-23
 type: concept
 tags: [workflow, web-development, ui-design, creative]
-sources: ["raw/articles/thread-zeuuss_01-2081837342726214087.md", "raw/articles/thread-TokenGremlin-2132062028676112460.md", "raw/articles/xarticle-95-essential-game-dev-words-every-vibe-coder-shoul-2132415643630579765.md"]
+sources: ["raw/articles/thread-zeuuss_01-2081837342726214087.md", "raw/articles/thread-TokenGremlin-2132062028676112460.md", "raw/articles/xarticle-95-essential-game-dev-words-every-vibe-coder-shoul-2132415643630579765.md", "raw/articles/thread-guilippert_v4-2135185341304762722.md"]
 related_entity: [[zeuuss-01]]
 ---
 
@@ -167,3 +167,8 @@ Don't forget to bookmark this guide before your next builds.
 Hope you build really dope games, good luck!
 
 The live-game body destination is retained literally as source text; it was not opened. Embedded tweets, game/lab media, linked dictionary behavior, backend/security/latency claims and business metrics were not verified. No renderer, model version, engine, Blender/Python, Three.js/WebGPU or adjacent creator toolchain is inferred from this vocabulary guide. ^[raw/articles/xarticle-95-essential-game-dev-words-every-vibe-coder-shoul-2132415643630579765.md]
+
+
+## Artifact-hosted game reactions: December 22, 2026
+
+[[guilippert-v4]] reacts to an unnamed object running in a Claude artifact. [[artifact-game-runtime-and-hosting]] preserves the complete root, browser/HTML/CDN interpretations, no-stack mechanics/performance opinion, unspecified error, rough-demo criticism and Rafael’s separate future astra 6.3/opus 5.6 own-engine plan. Media, quoted context, game identity, framework and implementation remain unavailable; hosting is raised without an answer, and multiplayer/game-server behavior is unknown rather than established. This is not identified with any named game above. ^[raw/articles/thread-guilippert_v4-2135185341304762722.md]

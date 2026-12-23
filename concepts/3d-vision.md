@@ -1,10 +1,10 @@
 ---
 title: 3D Vision
 created: 2026-04-16
-updated: 2026-06-04
+updated: 2026-12-23
 type: concept
 tags: [3d-vision]
-sources: [raw/articles/tencentarc-pixal3d-huggingface-2026-06-04.md]
+sources: ["raw/articles/tencentarc-pixal3d-huggingface-2026-06-04.md", "raw/articles/thread-victormustar-2134961438733005021.md"]
 ---
 
 ## Overview
@@ -34,3 +34,7 @@ sources: [raw/articles/tencentarc-pixal3d-huggingface-2026-06-04.md]
 - [[segmentation]] — 3D semantic segmentation extends segmentation to point clouds
 - [[training-free]] — methods like DUSt3R operate zero-shot without task-specific training
 - [[pixal3d]] — recent single-image 3D asset generation system from [[tencentarc]]
+
+## Video-driven animated meshes (source claim)
+
+[[victormustar]]'s December 21, 2026 [[actionmeshv2]] announcement attributes a Meta release on Hugging Face and claims video → animated 3D mesh → Blender. Its separate bring-your-own-model route uses a reference video while retaining original topology, UVs and textures. [[video-driven-mesh-animation]] preserves the complete post and separates those two contracts from static asset generation; release, geometry/animation behavior, asset preservation and compatibility remain attributed and unverified, with no format, interface or implementation supplied. ^[raw/articles/thread-victormustar-2134961438733005021.md]
