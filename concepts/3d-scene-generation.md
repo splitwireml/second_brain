@@ -1,10 +1,10 @@
 ---
 title: 3D Scene Generation
 created: 2026-06-07
-updated: 2026-12-20
+updated: 2026-12-24
 type: concept
 tags: [3d, 3d-vision, 3dgs, gaussian-splatting, generation]
-sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md, raw/articles/thread-0xMovez-2133949526553567667.md, raw/articles/thread-Jackmudr-2134188507887173799.md, raw/articles/thread-simonxxoo-2134247581077426198.md]
+sources: ["raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md", "raw/articles/thread-0xMovez-2133949526553567667.md", "raw/articles/thread-Jackmudr-2134188507887173799.md", "raw/articles/thread-simonxxoo-2134247581077426198.md", "raw/articles/thread-KevinVaghasiya5-2135227113561284694.md"]
 related_entity: [[3d-vision]]
 ---
 
@@ -40,3 +40,30 @@ Evidence remains source-bounded: launch/model/version/benchmark/price claims are
 ## Painterly repainting and transitions of existing scenes
 
 [[simonxxoo]] describes taking an existing batch of 3D scenes, repainting them as point clouds with 3D Gaussian splatting, stretching some particles into paint strokes during switches, adding varied particle textures and restoring his earlier cloud generator, particle systems and models to reduce the particle look. [[painterly-point-cloud-transitions]] preserves the complete literal root and relevant replies; [[3dgs]] and [[gaussian-splatting]] provide representation context, not an inferred conversion pipeline. This is an existing-scene transition/compositing route, distinct from the prompt-driven generation and agent-studio sources above. Third-party `threeJS` interpretation and the creator's pure-Blender comparison do not confirm either implementation. The open-source question is unanswered and no repository, code, format, parameters or reproduced media are available locally. ^[raw/articles/thread-simonxxoo-2134247581077426198.md]
+
+## Kevin's separate architectural-design guide promotion
+
+[[kevin-vaghasiya5]]'s December 22, 2026 excerpt advertises a free 18-page guide, assigning [[pascal-architectural-design]] to architectural design, [[blender]] to photorealistic rendering and Codex to automation. It offers 12 ready-to-use prompts for ChatGPT & Claude plus starter files. This is substantive promotional evidence about named tool roles and an offered resource, not a recovered 18-page tutorial. ^[raw/articles/thread-KevinVaghasiya5-2135227113561284694.md]
+
+The local thread export timed out after 120 seconds. The linked guide, actual prompt texts, starter files, implementation, media and continuation are unavailable. No tool version, command, configuration, project path, file/export format, rendering engine/settings or automation interface is supplied, and the excerpt does not specify an ordered handoff. Do not import the adjacent Three.js/WebGPU/TSL, bpy/Cycles/MCP/GLB, procedural-only, agent-crew or render/inspect workflows into this offer. The offer's free/page/prompt counts are attributed and unverified. ^[raw/articles/thread-KevinVaghasiya5-2135227113561284694.md]
+
+### Complete surviving post (mechanically preserved)
+
+```text
+A lot of you asked how I made this, so I put together a free 18-page guide.
+
+• Pascal for architectural design
+• Blender for photorealistic rendering
+• Codex for automation
+
+Includes 12 ready-to-use prompts for ChatGPT & Claude, plus starter files.
+
+Grab it here 👇
+https://t.co/NMYg1Gy8ar
+```
+
+### Exact local export boundary
+
+> Export note: expand failure: Command '['npx', '--no-install', '@steipete/bird', 'thread', 'https://x.com/KevinVaghasiya5/status/2135227113561284694', '--all', '--json']' timed out after 120 seconds
+
+^[raw/articles/thread-KevinVaghasiya5-2135227113561284694.md]

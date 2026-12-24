@@ -1,10 +1,10 @@
 ---
 title: "Web Photorealism: Camera and Lighting"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 type: concept
 tags: [3d, rendering, composition, design, evaluation]
-sources: [raw/articles/thread-ty_kra_lab-2134730857613074644.md, raw/articles/thread-pradeepXkapoor-2135257487913910450.md]
+sources: [raw/articles/thread-ty_kra_lab-2134730857613074644.md, raw/articles/thread-pradeepXkapoor-2135257487913910450.md, raw/articles/thread-ThreeRT3D-2134642529807303011.md]
 ---
 
 # Web Photorealism: Camera and Lighting
@@ -154,3 +154,10 @@ This was with opus 5.5 by the way. https://t.co/Fuzr0aByed
 ### Kapoor thread post 19 — Pradeep Kapoor (@pradeepXkapoor)
 
 @techie_rk @threejs This is sooo nice
+
+
+## Separate renderer-level lighting route — ThreeRT
+
+[[threert]] introduces [[threert-hybridrenderer]] as an add-on for Three.js r187’s WebGPURenderer using standard materials, with hardware ray tracing for dynamic global illumination, reflections and shadows. [[hybrid-native-and-browser-rendering]] preserves the complete creator technical bodies, custom-shader criticism and reply, and proposed bindless discussion. The key boundary is explicit: browser preview uses standard three.js rasterization; hybrid ray tracing requires the standalone ThreeRT client, “Open in ThreeRT” and a supported device. These are December 20–22, 2026 source claims, not tested runtime or compatibility facts. ^[raw/articles/thread-ThreeRT3D-2134642529807303011.md]
+
+EdinburghRT is described as a walkable Edinburgh’s Royal Mile / Old Town recreation with changing weather and afternoon-to-night lighting. UE5 Lumen/GTA6 is a broad creator analogy, “6.3 Astra” is the creator’s model label, native WebGPU hardware ray queries are claimed, and WebGPU bindless is only proposed; neither current browser hardware-ray-query support nor implemented bindless is established. MIT licensing for the client/renderer is claimed but unverified. No Tykra SDF, Kapoor prompt, Blender or adjacent studio toolchain is inferred for ThreeRT. ^[raw/articles/thread-ThreeRT3D-2134642529807303011.md]

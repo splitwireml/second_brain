@@ -1,10 +1,10 @@
 ---
 title: "Agent-Assisted 3D Animation and Game Toolkit"
 created: 2026-12-15
-updated: 2026-12-20
+updated: 2026-12-24
 type: concept
 tags: [3d, 3d-animation, tools, skills, coding, workflow, video, comparison]
-sources: [raw/articles/thread-anstapnever-2131756494874108124.md, raw/articles/thread-azakhary-2132220626429424111.md, raw/articles/xarticle-gpt-63-astra-with-these-20-github-repos-is-a-whole-2134216810031366356.md]
+sources: [raw/articles/thread-anstapnever-2131756494874108124.md, raw/articles/thread-azakhary-2132220626429424111.md, raw/articles/xarticle-gpt-63-astra-with-these-20-github-repos-is-a-whole-2134216810031366356.md, raw/articles/thread-de1lymoon-2135112808962404354.md]
 related_entity: [[anstapnever]]
 ---
 
@@ -195,3 +195,6 @@ Source groups contain 3/3/3/4/4/3 entries. Decimal addition of these twenty roun
 Synthesis: character rigging/text-motion/webcam capture; cities/procedural towns/AI inhabitants; driving/physics/browser runtime; Codex↔Unity/Godot MCP and code-authored engines; sentence/photo/code-to-world generation; and gameplay recording/camera movement/scanned-place presentation are distinct roles, not an ordered handoff. No rig, asset or export formats, parameter values, installation commands, configuration, exact build prompt or compatibility contract is supplied. The body preserves `HY-Motion 1.0` and `HunyuanWorld 1.0` literally; `Unity MCP` and `Godot MCP` are named interfaces, not tested connections. ^[raw/articles/xarticle-gpt-63-astra-with-these-20-github-repos-is-a-whole-2134216810031366356.md]
 
 All twenty shortened URLs remain unresolved. Repo identity/ownership, licence, revisions, installation, model identity/availability, tool behavior, visual quality, timing and platform support are unverified. The promised guide after `paste this into Codex, your studio is open` is absent locally; no missing procedure or neighboring author's stack is imported. The trailer group is not a code-first video-production tutorial, so [[code-first-launch-video-production]] remains separate. ^[raw/articles/xarticle-gpt-63-astra-with-these-20-github-repos-is-a-whole-2134216810031366356.md]
+
+## Engine, MCP and asset handoffs (Alex, 2026-12-21)
+[[de1lymoon]] adds a distinct ten-repository Gemini 4 Neon + GPT-6.3 Astra / Antigravity palette, preserved with its complete root and substantive replies in [[agent-game-engine-and-mcp-handoffs]]. The rounded star snapshots sum to 455.6K versus the source’s 455K headline; six demos are claimed but absent. Beginner scope, .tscn/diff and pure-Rust claims, unassigned model roles, prospective opus 5.6 re-run and Tripo/Meshy omissions remain attributed; no integrated build or canonical shortlink destination is inferred. ^[raw/articles/thread-de1lymoon-2135112808962404354.md]

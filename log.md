@@ -2,6 +2,50 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-24] ingest | thread-ThreeRT3D-2134642529807303011
+- Tweet ID: `2134642529807303011`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-23/2026-12-20/thread-ThreeRT3D-2134642529807303011.md`.
+- Classification: substantive_local_renderer_product_launch_with_native_browser_boundary_and_literal_creator_technical_critical_evidence_unverified_claims.
+- Raw: `raw/articles/thread-ThreeRT3D-2134642529807303011.md`; complete local bytes preserved; SHA-256(source bytes): `e0d4be1ad80a5801171393482e8a670f76f4518c0295b4fb7b06d5c0f6f54248`.
+- Typed pages created: `entities/threert.md`, `entities/threert-hybridrenderer.md`, `concepts/hybrid-native-and-browser-rendering.md`.
+- Typed pages touched: `entities/threert.md`, `entities/threert-hybridrenderer.md`, `concepts/hybrid-native-and-browser-rendering.md`, `concepts/web-photorealism-camera-and-lighting.md`.
+- Summary: Preserved the complete local ThreeRT launch thread and added the central account/client and HybridRenderer product entities plus a reusable native-versus-browser rendering concept, linked from the mature camera/lighting page. Complete creator, custom-shader critic and bindless technical bodies retain standard-material authoring, r187 WebGPURenderer drawing, hardware-traced lighting, EdinburghRT interactions, client/template shipping and MIT claims. Browser preview rasterization remains explicitly distinct from supported-device standalone hybrid ray tracing; UE5 Lumen/GTA6, 6.3 Astra and native ray-query claims remain attributed and unverified, and bindless is a proposed prototype, not implemented browser support. No linked artifact, runtime, media, benchmark, licence or adjacent toolchain was verified or inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256, frontmatter sources/tags, link targets/inbound links, 31 literal technical terms and independently parsed creator/numeric/source bodies; one catalog entry per touched slug and one ingest heading; current live typed-page count 1410 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-24] ingest | thread-de1lymoon-2135112808962404354
+- Tweet ID: `2135112808962404354`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-23/2026-12-21/thread-de1lymoon-2135112808962404354.md`.
+- Classification: substantive_local_ten_repository_game_toolkit_thread_with_literal_creator_technical_critical_bodies_and_unverified_model_star_open_source_and_demo_claims.
+- Raw: `raw/articles/thread-de1lymoon-2135112808962404354.md`; complete local bytes preserved; SHA-256(source bytes): `de4d61bdbfe231ec40744d180cf2f8f5beda0a74700fd5d7f38a4144c0a9769b`.
+- Typed pages created: `concepts/agent-game-engine-and-mcp-handoffs.md`, `entities/de1lymoon.md`.
+- Typed pages touched: `concepts/agent-assisted-3d-animation-and-game-toolkit.md`, `concepts/agent-game-engine-and-mcp-handoffs.md`, `entities/de1lymoon.md`.
+- Summary: Preserved the complete eighteen-post local Alex thread, created the central author entity and extended the mature game-toolkit hub with a workflow-domain engine/MCP/asset supplement. Mechanically retained all ten repo labels, roles, rounded stars and unresolved shortlinks, every creator body, and substantive technical/critical replies. Kept the root three-tool start distinct from the later Godot/Godot-MCP tiny-level advice; retained the unanswered dual-model role question, prospective opus 5.6 re-run, full Turkish .tscn/diff and pure-Rust/editor-click claims, Tripo/Meshy omission question and reader criticism. The 455K headline remains beside the 455.6K source-snapshot sum; six demos are claimed but absent. Model, repository, open-source, capability and star claims remain archival attribution, not verified facts or an inferred integrated stack.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256, frontmatter sources/tags, link targets/inbound links, 25 literal technical terms and independently parsed creator/numeric/source bodies; one catalog entry per touched slug and one ingest heading; current live typed-page count 1410 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-24] ingest | thread-KevinVaghasiya5-2135227113561284694
+- Tweet ID: `2135227113561284694`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-23/2026-12-22/thread-KevinVaghasiya5-2135227113561284694.md`.
+- Classification: substantive_short_local_architectural_design_guide_promotion_excerpt_with_120_second_export_timeout_not_recovered_guide.
+- Raw: `raw/articles/thread-KevinVaghasiya5-2135227113561284694.md`; complete local bytes preserved; SHA-256(source bytes): `2a79d193a1117d895b19be9f75ded64fb972098849ee46c5bb858bab35807835`.
+- Typed pages created: `entities/kevin-vaghasiya5.md`, `entities/pascal-architectural-design.md`.
+- Typed pages touched: `entities/kevin-vaghasiya5.md`, `entities/pascal-architectural-design.md`, `concepts/3d-scene-generation.md`, `concepts/blender.md`.
+- Summary: Preserved Kevin's complete surviving promotional excerpt and exact 120-second thread-export timeout. Created the central author and named Pascal architectural-design product entities; reused the mature 3D scene-generation concept and legacy-path Blender entity. Mechanically retained the full post, Pascal architectural-design / Blender photorealistic-rendering / Codex automation roles and the advertised free 18-page guide, 12 ready-to-use ChatGPT & Claude prompts and starter files. The linked guide, prompts, files, implementation, media and continuation remain unavailable; offer and tool claims are attributed and unverified, with no adjacent pipeline inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256, frontmatter sources/tags, link targets/inbound links, 14 literal technical terms and independently parsed creator/numeric/source bodies; one catalog entry per touched slug and one ingest heading; current live typed-page count 1410 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-24] ingest | thread-mansfieldrv6-2135269901132509199
+- Tweet ID: `2135269901132509199`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-23/2026-12-22/thread-mansfieldrv6-2135269901132509199.md`.
+- Classification: substantive_local_49_post_ashen_opus_mixed_thread_with_unverified_game_physics_core_and_feature_release_effort_hardware_and_support_claims.
+- Raw: `raw/articles/thread-mansfieldrv6-2135269901132509199.md`; complete local bytes preserved; SHA-256(source bytes): `fdb7e91b73e947a466bb7bc773c237f3ed7682132e1e69c147c9faea9403466e`.
+- Typed pages created: `concepts/agent-game-physics-and-asset-evidence.md`, `concepts/agent-engine-release-and-accessibility.md`, `entities/nick-smith.md`, `entities/ilya-pion.md`, `entities/ashen-engine.md`.
+- Typed pages touched: `concepts/agent-game-physics-and-asset-evidence.md`, `concepts/agent-engine-release-and-accessibility.md`, `entities/nick-smith.md`, `entities/ilya-pion.md`, `entities/ashen-engine.md`, `concepts/agent-native-3d-engines.md`.
+- Summary: Preserved the complete local Ashen/Opus thread, added central Nick Smith, Ilya and Ashen entities, and extended the mature agent-native 3D engine concept with linked physics/asset and release/accessibility domain supplements. Complete creator/Ilya, technical, critical and numeric bodies retain differential lock, suspension, weight, no-3js/code-only claims, guided Astra versus unanswered Opus modeling/texturing, core versus later glass/metal release, one-night versus 45-minute tension, no-GPU/laptop/$100k rhetoric, missing five-minute tutorial and exact unusual YouTube/forks support wording. Model/engine, quality, timing, hardware, release and compatibility claims remain attributed and unverified; no external destination or adjacent toolchain is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: exact raw wrapper/payload and SHA-256, frontmatter sources/tags, link targets/inbound links, 35 literal technical terms and independently parsed creator/numeric/source bodies; one catalog entry per touched slug and one ingest heading; current live typed-page count 1410 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
 ## [2026-12-23] ingest | xarticle-during-the-linked-interview-with-piers-morgan-some-2135124716369346783
 - Tweet ID: `2135124716369346783`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-22/2026-12-21/xarticle-during-the-linked-interview-with-piers-morgan-some-2135124716369346783.md`.
 - Classification: raw-only-outside-domain.

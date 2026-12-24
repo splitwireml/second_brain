@@ -1,10 +1,10 @@
 ---
 title: "Agent-Native 3D Engines"
 created: "2026-12-20"
-updated: "2026-12-20"
+updated: "2026-12-24"
 type: "concept"
 tags: ["3d", "rendering", "agent", "ai-agent", "agent-tool", "architecture", "comparison", "benchmark"]
-sources: ["raw/articles/thread-bndrw88-2134160684900602063.md"]
+sources: ["raw/articles/thread-bndrw88-2134160684900602063.md", "raw/articles/thread-mansfieldrv6-2135269901132509199.md"]
 ---
 
 # Agent-Native 3D Engines
@@ -82,3 +82,14 @@ https://t.co/pYPwiM77PR
 
 🧵 (4/4)
 ```
+
+
+## Agent-authored game physics, release and accessibility evidence
+
+The December 22, 2026 [[nick-smith]] / [[ilya-pion]] [[ashen-engine]] thread adds **physical behavior + asset-generation responsibility + release granularity + authoring effort/support evidence** to this evaluation frame. Its Ashen Engine, Ashen Core, Opus 5.6, Claude and Astra names and capabilities remain source-attributed archival claims. Bob's construction/footprint claims above and this game demo are different source workloads, not comparable benchmarks. ^[raw/articles/thread-mansfieldrv6-2135269901132509199.md]
+
+[[agent-game-physics-and-asset-evidence]] preserves full substantive creator/Ilya and reader bodies: differential lock, suspension, weight consistency, planted-versus-floating feel, breaking glass/bending metal, all-code / No 3js / No ThreeJS, guided-versus-unanswered model/texture generation, box-car criticism and the absent driver question. Physical plausibility, visual geometry and automatic asset generation are separate acceptance criteria; the local export supplies no implementation or inspected game. ^[raw/articles/thread-mansfieldrv6-2135269901132509199.md]
+
+[[agent-engine-release-and-accessibility]] preserves release, effort and onboarding bodies. **Ashen Core/repo: December 22, 2026, 4.00pm GMT** is distinct from a later reply saying glass/metal features are **a few days out**. **One night** versus **45 minutes** is unresolved; **without a GPU / regular Laptop / $100k of GPUs** is not a hardware benchmark. Guided Astra is not an answered Opus modeling/texturing contract. The absent **5 minute** YouTube texture tutorial, exact **“YouTube fastest hat and leather case”** wording and **Mac/Claude support on the 'forks' page** remain bounded offers/support claims. ^[raw/articles/thread-mansfieldrv6-2135269901132509199.md]
+
+Do not infer current product releases, model identities, commands, renderer architecture, local model compute or an integrated adjacent Blender/Three.js/studio stack. The two domain supplements preserve complete technical/critical/numeric bodies without creating a duplicate per-post engine concept. ^[raw/articles/thread-mansfieldrv6-2135269901132509199.md]
