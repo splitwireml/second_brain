@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-24 | Total pages: 1410
+> Last updated: 2026-12-26 | Total pages: 1412
 ## Entities
 <!-- People, programs, organizations, products, models -->
 
@@ -305,6 +305,7 @@
 [[jenni-ai]] — Brand/client in Matt's UGC guide, with source-described $1M MRR, distinct attributed video-revenue anecdotes, and a 40-follower promotional-post gate.
 [[jev]] — TypeSafe AI System One model for typed, calibrated agent decisions rather than text generation.
 [[jeyxbt]] — Jey — X creator focused on file-based Claude memory, identity files, and Obsidian second-brain workflows.
+[[john-holliman]] — John Holliman (@j_h_h_3), source author of a bounded TRELLIS.2 Turbo browser/MCP announcement; affiliation and ownership unestablished.
 [[john-virality]] — X creator mapping AI-generated UGC virality mechanics and repeatable short-form AI video formats.
 [[jordy]] — title: jordy
 [[jsnnsa]] — jacob (@jsnnsa), source author and self-described Spawn founder, describing permanent production fleets, human taste and ambition with unverified outcome/model claims.
@@ -577,6 +578,7 @@
 [[tony-simons]] — title: Tony Simons
 [[trailblazer-marketing]] — title: Trailblazer Marketing
 [[tran-mau-tri-tam]] — Tran Mau Tri Tam (@tranmautritam), X creator curating bookmarkable design-inspiration directories and resource libraries.
+[[trellis-2-turbo]] — TRELLIS.2 Turbo, source-advertised browser and MCP routes with Hugging Face/Github labels; unresolved links and unavailable implementation explicitly bounded.
 [[trevin-chow]] — title: Trevin Chow
 [[triverra]] — source-provided AI travel companion brand represented by a constraint-dense full-viewport hero brief.
 [[trope]] — YC-launched startup/product used as the case study for a code-first launch-video workflow.
@@ -879,6 +881,7 @@
 [[mixture-of-experts]] — Sparse expert routing with source-bounded inference-time calibration, original-coefficient correction and unresolved quality/runtime/throughput replication disagreement.
 [[mobile-app-organic-virality]] — Organic mobile-app acquisition from visual ideas and repeatable short-form formats, including AI-assisted account portfolios, website format research, hook tests, human review, VA reporting and conflicting warmup prescriptions.
 [[model-agnostic-agent-harness]] — Model-swappable harness scaffolding with task-specific refinement and a distinct continuous event-driven Router/Worker, asynchronous runtime, BYOM/state and Watchdog architecture proposal.
+[[model-context-protocol]] — MCP protocol and tool-interface topic, extended with the complete TRELLIS.2 Turbo browser-versus-MCP excerpt, five unresolved links and exact thread-export timeout.
 [[model-driven-interactive-explanations]] — Model-driven HTML explanation machines: ten exact prompts, causal model and step interactions, still/frame checks, seeked recording/audio, isolated parallel builds, publishing and parameter exploration.
 [[model-self-evolution]] — Weak versus strong recursive self-improvement; source-attributed December 2026 extension with full linked domain evidence.
 [[moe-topk-calibration-reproduction-evidence]] — MoE calibration reproduction evidence: Basalt/Spark anecdotes versus corrected CUDA/RTX 5090 LiveBench results, full high/xhigh timings and necessarily-long-output boundary.

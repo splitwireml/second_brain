@@ -1,10 +1,10 @@
 ---
 title: Model Context Protocol (MCP)
 created: 2026-05-09
-updated: 2026-07-24
+updated: 2026-12-26
 type: concept
 tags: [tools, model, ai, architecture]
-sources: [raw/articles/mcp-vs-cli-2053166970166772052.md, raw/articles/xarticle-youre-using-claude-wrong-if-you-dont-have-these-6--2080083376976044193.md]
+sources: ["raw/articles/mcp-vs-cli-2053166970166772052.md", "raw/articles/xarticle-youre-using-claude-wrong-if-you-dont-have-these-6--2080083376976044193.md", "raw/articles/thread-j_h_h_3-2136244897992835095.md"]
 related_entity: [[akshay-pachaar]]
 author: [[akshay-pachaar]]
 ---
@@ -59,3 +59,30 @@ AI with Remy's article explains MCP in practical terms as the translation layer 
 
 ## Related
 - [[akshay-pachaar]] — related entity from frontmatter; explicit cross-link
+
+## Browser versus MCP access: TRELLIS.2 Turbo excerpt (2026-12-24)
+
+[[john-holliman]] advertises a browser trial and use of [[trellis-2-turbo]] through “our MCP”, plus Hugging Face and Github-labelled links. This is a substantive short access-surface announcement, not a recovered implementation tutorial. The named surfaces are separate offers, not a demonstrated ordered workflow. The fifth link is unlabelled; no extra destination mapping is invented. ^[raw/articles/thread-j_h_h_3-2136244897992835095.md]
+
+No MCP server identity, transport, endpoint, authentication, tool schema, commands, configuration, installation, input/output contract or format is supplied. Neither the earlier Claude six-tool stack nor nearby 3D engines, renderers or asset pipelines are part of this excerpt. Repository/model identity, architecture, performance, licensing and live availability remain unverified; “Turbo” alone establishes no speedup. ^[raw/articles/thread-j_h_h_3-2136244897992835095.md]
+
+### Complete surviving post (mechanically preserved)
+
+```text
+Try it in your browser: https://t.co/7KBWIDX5ul
+
+Use TRELLIS.2 Turbo through our MCP: https://t.co/nCLjYwxgBo
+
+Hugging Face: https://t.co/KW4cIsk9SG
+
+Github: https://t.co/CIaRcgV5UL
+https://t.co/IXKw0R45Uq
+```
+
+The five exact source links remain unresolved. “Hugging Face” and “Github” are source labels only, not inspected hosting destinations. ^[raw/articles/thread-j_h_h_3-2136244897992835095.md]
+
+### Exact local export boundary
+
+> Export note: expand failure: Command '['npx', '--no-install', '@steipete/bird', 'thread', 'https://x.com/j_h_h_3/status/2136244897992835095', '--all', '--json']' timed out after 120 seconds
+
+The timeout reports failed local thread expansion, not a TRELLIS.2 Turbo product failure. Continuation, linked artifacts and implementation details are absent locally. The saved publication timestamp is `Thu Dec 24 23:37:27 +0000 2026`; bookmark date is `2026-12-24`. ^[raw/articles/thread-j_h_h_3-2136244897992835095.md]

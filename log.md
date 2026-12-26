@@ -2,6 +2,17 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-26] ingest | thread-j_h_h_3-2136244897992835095
+- Tweet ID: `2136244897992835095`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-25/2026-12-24/thread-j_h_h_3-2136244897992835095.md`.
+- Classification: substantive_short_local_trellis_2_turbo_browser_mcp_announcement_excerpt_with_120_second_thread_export_timeout_not_recovered_implementation_tutorial.
+- Raw: `raw/articles/thread-j_h_h_3-2136244897992835095.md`; complete local bytes preserved; SHA-256(source bytes): `74f705ecdf831e2a6fe7fe1c97402aafba5434732328312a85e1857721037937`.
+- Typed pages created: `entities/john-holliman.md`, `entities/trellis-2-turbo.md`.
+- Typed pages touched: `entities/john-holliman.md`, `entities/trellis-2-turbo.md`, `concepts/model-context-protocol.md`.
+- Summary: Preserved the complete local TRELLIS.2 Turbo announcement excerpt and exact 120-second thread-expansion failure. Added the central John Holliman author and named product entities; reused the mature MCP concept for browser-versus-MCP access-surface coverage, mechanically retaining the full post and all five unresolved links. Hugging Face/Github labels and the unlabelled fifth link remain source evidence only; continuation, repository identity, model architecture, performance, licensing, endpoints, commands and implementation are not recovered or inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256, frontmatter sources/tags, link targets and typed inbound links; 16 literal technical terms plus independent complete-source-body and five-link checks; one catalog entry per touched slug and one ingest heading; current live typed-page count 1412 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
 ## [2026-12-24] ingest | thread-ThreeRT3D-2134642529807303011
 - Tweet ID: `2134642529807303011`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-23/2026-12-20/thread-ThreeRT3D-2134642529807303011.md`.
 - Classification: substantive_local_renderer_product_launch_with_native_browser_boundary_and_literal_creator_technical_critical_evidence_unverified_claims.
