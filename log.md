@@ -2,6 +2,28 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-27] ingest | thread-TusharXo-2136463814333981103
+- Tweet ID: `2136463814333981103`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-26/2026-12-25/thread-TusharXo-2136463814333981103.md`.
+- Classification: substantive local X thread: creator demo announcement and technical/critical community replies.
+- Raw: `raw/articles/thread-TusharXo-2136463814333981103.md`; complete local bytes preserved; SHA-256(source bytes): `440b5bd6da7480b0e9b84d17396e0d2d18775f7b1af726b2cdc74a41034efe57`.
+- Typed pages created: `entities/tusharxo.md`, `concepts/customizable-character-animation-evidence.md`.
+- Typed pages touched: `entities/tusharxo.md`, `concepts/procedural-character-rigging-and-quality.md`, `concepts/customizable-character-animation-evidence.md`.
+- Summary: Tushar claims fully customizable rigged characters and 2,000+ animations using literal opus 5.6, describes work in progress and two days of effort, promises future open source and cloth sim / bench tweak material, and affirms basketball motions through an unresolved link. Rig imperfection and praise, a reader UE5 MetaHuman medium analogy, Mixamo speculation, chat/avatar/NPC proposals and unresolved clothes/model/animation provenance remain attributed and separate; no product identity or inspected media is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256, live frontmatter sources/tags, resolving wikilinks and typed inbound links; 22 exact technical literals plus independent complete-body/numeric/omission review; one catalog entry per touched slug and one ingest heading; current live typed-page count 1418 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-27] ingest | thread-andrew_dizenzo-2136654728155296006
+- Tweet ID: `2136654728155296006`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-26/2026-12-26/thread-andrew_dizenzo-2136654728155296006.md`.
+- Classification: substantive_local_x_thread.
+- Raw: `raw/articles/thread-andrew_dizenzo-2136654728155296006.md`; complete local bytes preserved; SHA-256(source bytes): `ab0294b8bc24dd5fd5232bcb8fbebec493ddd305cdeac500b708c721dd51e5a5`.
+- Typed pages created: `entities/andrew-dizenzo.md`, `concepts/character-code-provenance-and-reproduction.md`, `concepts/character-code-geometry-and-runtime.md`, `concepts/character-code-animation-and-reference.md`.
+- Typed pages touched: `entities/andrew-dizenzo.md`, `concepts/character-code-provenance-and-reproduction.md`, `concepts/character-code-geometry-and-runtime.md`, `concepts/character-code-animation-and-reference.md`, `concepts/character-modeling-and-reproduction-evidence.md`.
+- Summary: andy claims Opus 5.6 code-authored AAA character models and rejects Meshy/Tripo/Blender attribution; complete creator offers and attributed reader evidence distinguish provenance, reproduction cost, representation/runtime, rigging, animation, character references and unresolved alternatives without inferring an implementation or product identity.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256, live frontmatter sources/tags, resolving wikilinks and typed inbound links; 104 exact technical literals plus independent complete-body/numeric/omission review; one catalog entry per touched slug and one ingest heading; current live typed-page count 1418 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
 ## [2026-12-26] ingest | thread-j_h_h_3-2136244897992835095
 - Tweet ID: `2136244897992835095`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-25/2026-12-24/thread-j_h_h_3-2136244897992835095.md`.
 - Classification: substantive_short_local_trellis_2_turbo_browser_mcp_announcement_excerpt_with_120_second_thread_export_timeout_not_recovered_implementation_tutorial.

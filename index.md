@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-26 | Total pages: 1412
+> Last updated: 2026-12-27 | Total pages: 1418
 ## Entities
 <!-- People, programs, organizations, products, models -->
 
@@ -60,6 +60,7 @@
 [[anatoli-kopadze]] — title: Anatoli Kopadze
 [[anatomy]] — Anatomy by wheresryan22, source-described Claude Code skill for standalone interactive explanation machines, with exact archived setup and prerequisite/licence boundaries.
 [[andrej-karpathy]] — title: Andrej Karpathy
+[[andrew-dizenzo]] — andy (@andrew_dizenzo), source author claiming Opus 5.6 code-authored AAA character models, with complete creator bodies and unresolved code/prompt/product/Discord offers.
 [[andrus-better-stack]] — title: Andrus (Better Stack)
 [[anson-lin]] — Founder-content operator documenting repeatable X post formats: numbers, scars, build logs, proof receipts, contrast hooks, and outlier reuse.
 [[anstapnever]] — anstap (@anstapnever), source author of a twenty-entry GPT-6.3 Astra/Codex 3D/game toolkit tier list and reusable-repo clarification; engineer identity and capability claims unverified.
@@ -583,6 +584,7 @@
 [[triverra]] — source-provided AI travel companion brand represented by a constraint-dense full-viewport hero brief.
 [[trope]] — YC-launched startup/product used as the case study for a code-first launch-video workflow.
 [[trq212]] — X creator documenting Claude Code effort routing: interview/spec, low/medium implementation, and high-effort verification.
+[[tusharxo]] — Tushar (@TusharXo), source author of an unnamed customizable-character/rig and 2,000+ animation demo; opus 5.6, two-day effort, cloth-tweak and basketball claims remain attributed, with future release and unresolved asset provenance.
 [[twoclipping]] — zero (@twoclipping), source-described author of an Opus 5.5 HTML-motion launch-video workflow.
 [[ty-kra-lab]] — Tykra (@ty_kra_lab), source author of mixed Three.js/full-SDF web-realism footage; complete creator bodies, camera/lighting and reproduction boundaries linked.
 [[type-kshitij]] — Kshitij (Tjay) Dhyani, author of a source-described AI UGC persona-portfolio and TikTok distribution system.
@@ -780,8 +782,11 @@
 [[browser-game-interface-and-handoff-questions]] — Unanswered browser-game interface/skills/effort, source-release, engine and multiplayer handoff questions; literal extension/port requests remain proposals.
 [[browser-racing-game-build-prompts]] — Two-stage Blender/Python–Three.js/WebGPU racing brief, complete creator prompts/clarifications, numeric artifact claims and unprovided-build boundaries.
 [[browser-racing-game-runtime-and-gameplay]] — Browser-racer device anecdotes, handling/audio/AI critiques, input/objective gaps and prototype-versus-production evidence with complete relevant replies.
+[[character-code-animation-and-reference]] — Animation-readiness and reference gates: joints/topology, blendshapes/walking, Misaki and Saori claims, independent timed cat/Claude demos and an unidentified free rigged-avatar alternative.
+[[character-code-geometry-and-runtime]] — Attributed character-code representation and runtime evidence: TypeScript/custom-engine claims, update/preview interface, cross-section/SDF/CAD proposals, triangle/LOD challenge and mobile/PC demands.
+[[character-code-provenance-and-reproduction]] — Character-code evidence gates: video versus live/code proof, parameter-edit proposals, token/cost and failed-reproduction criticism, plus unverified img2threejs/GLB handoff questions.
 [[character-consistent-ai-video-workflow]] — Reference-first video identity locking with source-separated sheet/anchor contracts and manga continuity across accepted character, location, prop and pose states.
-[[character-modeling-and-reproduction-evidence]] — Complete attributed modeling/reproduction replies retain Neon, Astra/fable, 6 sol/AION2 physics failure, Qwen4 35b, Unreal/WebGPU and named alternatives without an invented integrated stack.
+[[character-modeling-and-reproduction-evidence]] — Source-separated character-modeling hub integrating prior reproduction anecdotes with code-authored anime character provenance, runtime/triangle, topology/reference and economic evidence gates.
 [[chat-to-animated-ad-pipeline]] — conversational workflow that turns a short product intake into a chained, AI-generated animated ad through LLM orchestration and an MCP video platform.
 [[claude-code-model-effort]] — Model/effort routing with explicit API versus Claude Code cache boundaries, task-class $/pass, early checks, and clean escalation handoffs.
 [[claude-cowork-seo-advanced-audits]] — detailed on-page and page-level backlink-gap extensions to the Claude Cowork SEO system.
@@ -808,6 +813,7 @@
 [[contextual-value-positioning]] — source-described framework for recalibrating self-perception by changing environments, comparison groups, and visible standards.
 [[continual-learning-for-agents]] — Harness/context improvement across production eval loops and Harness² within-task search, retained lessons, qualitative benchmarks and bounded trace-repair claims.
 [[continuous-router-worker-agents]] — Super-agent two-level architecture: continuous global Router, isolated task Workers, model/tool boundaries, batched Prefill and deferred sharding; architectural ideas rather than released features.
+[[customizable-character-animation-evidence]] — Complete source bodies separate customizable-character and 2,000+ animation claims, rig criticism/praise, UE5 comparison, cloth tweaks, Mixamo speculation, basketball and proposed chat/NPC uses from unverified delivery and asset provenance.
 [[cut-paper-multishot-video-prompt]] — Complete cut-paper video introduction and prompt: locked cast/props, thirteen timed shots, 12 fps, diegetic sound and global consistency, with one-shot and unseen-output claims bounded.
 [[decision-work-and-doing-work]] — source-described task boundary: humans decide requirements and acceptance; the agent executes bounded operational work.
 [[demand-generation-and-brand-associations]] — Jay Yang’s current/future demand distinction, PTL association-building, transformation-based niche, and attributed LTV:CAC effects, with complete examples.
@@ -918,7 +924,7 @@
 [[procedural-3d-scene-direction-prompts]] — Source-separated 3D direction briefs: full physical/time-budget prompts, asset-backed Koenji interactions and four complete Turkish giant prompts culminating in a timed 10-second shot; implementation and output claims bounded.
 [[procedural-browser-character-creation]] — Editable browser-human creation distinguishes image→tripo→astra cleanup, procedural parts and selfie/API-key identity input, with exact creator bodies and bounded fidelity/export evidence.
 [[procedural-character-release-effort-and-collaboration]] — Attributed quota/effort and reset rhetoric, evolving December 15–16 release promises, cleanup, future collaboration and tool-economics opinions; no verified repo, licence, spend or release.
-[[procedural-character-rigging-and-quality]] — Source-separated procedural-human quality evidence: hair/feet tradeoff, topology/rigging/skin/eye/physics questions, MetaHuman-fidelity concession and unanswered clothing/skeleton/creature scope.
+[[procedural-character-rigging-and-quality]] — Source-separated procedural-human rig/quality evaluation plus independent Tushar customizable-character claims; exact technical replies and unresolved animation, clothing, model and release evidence remain distinct.
 [[production-agent-fleets]] — Permanent production-agent fleet pattern: durable identity, shared-state stigmergy, repair/ship loops, institutional taste judges, exact human prompts and bounded founder evidence.
 [[production-ai-systems-foundations]] — Production AI foundations plus a distinct cache-aware context-engineering blueprint: Byte-0 prefix, Tree-sitter AST maps, hybrid retrieval, MMR and explicit context handoffs.
 [[programmatic-seo]] — Replicable SEO page patterns with an attributed human-reference-template variant, low-volume publishing guardrails, persistent artifacts and honest self-ranking boundaries.

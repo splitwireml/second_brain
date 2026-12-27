@@ -1,10 +1,10 @@
 ---
 title: "Character Modeling and Reproduction Evidence"
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-27
 type: concept
 tags: [3d, comparison, evaluation, coding, tools]
-sources: [raw/articles/thread-azakhary-2132220626429424111.md]
+sources: ["raw/articles/thread-azakhary-2132220626429424111.md", "raw/articles/thread-andrew_dizenzo-2136654728155296006.md"]
 ---
 
 # Character Modeling and Reproduction Evidence
@@ -129,3 +129,17 @@ https://x.com/rubywwwilde/status/2132769179426029669 — Tue Dec 15 09:26:11 +00
 like Character Creator 5 or Genesis 9?
 ```
 
+## Code-authored anime character: separate provenance and production gates
+
+The December 26, 2026 [[andrew-dizenzo]] source adds a distinct code-authored anime-character claim to this comparison hub. The creator says **Opus 5.6** makes **AAA models in code**, rejects **Meshy/Tripo/Blender** attribution, and offers source code/original prompt plus unnamed-product and Discord shortlinks. These are source claims/offers, not inspected implementation, recovered prompts, verified product identity or proof of AAA quality. The entity preserves the complete root and all seven creator replies. ^[raw/articles/thread-andrew_dizenzo-2136654728155296006.md]
+
+| Evaluation domain | Source evidence and unanswered acceptance contract |
+|---|---|
+| Provenance / reproduction | [[character-code-provenance-and-reproduction]] retains code-versus-video, live showcase and coat-length parameter-edit proposals, token-burning/failed-Opus attempts, Meshy budget comparison and credit-cost criticism. The `img2threejs`, `.glb`, animation, breakpoints and clothed/unclothed passage is a critic's question, not confirmed tooling. |
+| Geometry / runtime | [[character-code-geometry-and-runtime]] retains reader TypeScript/custom-engine claims, literal `update list -&gt; preview list`, cross-section/SDF/CAD proposals, **250k+ triangles** / **Eve from Stellar Blade at max LOD** challenge and demands for average **mobile/PC** and many-character testing. No implementation or performance result is supplied. |
+| Animation / references | [[character-code-animation-and-reference]] retains animation-ready topology/joint questions and speculative **3 months**, mouth blendshapes/walking, reference-art/**Misaki** reply, **Genshin Impact / Saori / Blue Archive** resemblance claims, and the free alternative's rig/expressions/phonemes/clothes/hairstyles/physics offer without identifying its products. |
+| Separate demos / models | The **1 min / 10 mins / 1 hour** Opus cat exercise and **Claude ten seconds / No Higgsfield** animation are other speakers' demos, not this character's timings or stack. Unversioned opus/astra, **Opus 5.6**, **Astra 6.3**, AGI rhetoric and the unidentified `fable` speculation remain speaker/source-separated; earlier Neon/Astra/fable/6 sol/Qwen4 anecdotes above are not substituted for these claims. |
+
+^[raw/articles/thread-andrew_dizenzo-2136654728155296006.md]
+
+**Synthesis:** evidence that geometry can be described by code is distinct from evidence for reproducible generation, efficient runtime, useful authoring interfaces, animation-ready topology or an economical complete production pipeline. [[agent-native-3d-engines]] offers a neighboring evaluation frame only. No engine identity, browser backend, code, prompt contents, media, reference licence, output file, model/version validation, token ledger or benchmark was recovered. All 97 local bodies were reviewed; substantive technical/numeric/critical bodies are preserved as complete literal blocks in the linked domain pages, while short praise and bare requests/links remain raw. ^[raw/articles/thread-andrew_dizenzo-2136654728155296006.md]
