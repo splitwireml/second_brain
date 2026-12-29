@@ -2,6 +2,83 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-29] ingest | thread-MohammedAshraf-2136887838734262741
+- Tweet ID: `2136887838734262741`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-28/2026-12-26/thread-MohammedAshraf-2136887838734262741.md`.
+- Classification: substantive_local_six_post_single_author_creature_engine_demo_thread_unverified_model_rig_animation_visual_release_and_future_access_claims.
+- Raw: `raw/articles/thread-MohammedAshraf-2136887838734262741.md`; complete local bytes preserved; SHA-256(source bytes): `3e52c19f8e611c0f2689d088e21a3f768c83c80bc7538a7b562336c020d2937a`.
+- Typed pages created: `entities/mohamed-ashraf.md`.
+- Typed pages touched: `entities/mohamed-ashraf.md`, `concepts/agent-native-3d-engines.md`, `concepts/procedural-character-rigging-and-quality.md`.
+- Summary: Preserved the complete local six-post Mohamed Ashraf thread, added the central creator entity, and reused mature agent-native engine and procedural rigging/quality concepts. Complete creator bodies retain Astra 6.3 build attribution, pure @threejs/no premade models, default rigging/animation, snow-leopard fur, dragon/tiny-praying-mantis/Fly/fish demonstrations and the distinct aspirational GPT Ada early-access request. All claims remain source-attributed and unverified; open source soon is not a confirmed release, linked media/code/release artifacts are unavailable, and no product name, adjacent toolchain or implementation is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256, live frontmatter sources/tags, resolving wikilinks and typed inbound links; 23 exact technical literals plus independent complete-body/numeric/omission review; one catalog entry per touched slug and one ingest heading; current live typed-page count 1429 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-29] ingest | thread-SmeshTalk-2136932537268060216
+- Tweet ID: `2136932537268060216`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-28/2026-12-26/thread-SmeshTalk-2136932537268060216.md`.
+- Classification: substantive_local_parody_promotion_and_mixed_audience_reception_thread_no_inspected_media_or_production_stack.
+- Raw: `raw/articles/thread-SmeshTalk-2136932537268060216.md`; complete local bytes preserved; SHA-256(source bytes): `dfd90529d7e99f3b578671b9fdf3285e4384bfd1e0acfc0cdd5142168cf53e7d`.
+- Typed pages created: `entities/smesh-talk.md`, `concepts/ai-parody-audience-reception.md`, `concepts/ai-parody-production-and-cost-evidence.md`.
+- Typed pages touched: `entities/smesh-talk.md`, `concepts/ai-parody-audience-reception.md`, `concepts/ai-parody-production-and-cost-evidence.md`, `concepts/ai-video-virality-formats.md`, `concepts/ai-parody-story-likeness-and-quality-evidence.md`.
+- Summary: Preserved the complete local Smesh Talk title-and-link parody promotion and reply thread. Added the central publishing-account entity and evidence-bounded reception/production concepts linked from the mature AI-video format hub. Mechanically retained selected complete root, critical, qualitative, assistant-request and numerical bodies. AI/parody labels, likeness and story judgments, Grok/platform questions, view assertions, GPU/bitcoin/data-center rhetoric and SAG/Hollywood framing remain attributed, not verified production facts. No media, prompt, model, workflow, creator authorship, cost, footprint, analytics or external continuation was inspected or inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256, live frontmatter sources/tags, resolving wikilinks and typed inbound links; 71 exact technical literals plus independent complete-body/numeric/omission review; one catalog entry per touched slug and one ingest heading; current live typed-page count 1429 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-29] ingest | thread-gznnk_-2136648780338618635
+- Tweet ID: `2136648780338618635`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-28/2026-12-26/thread-gznnk_-2136648780338618635.md`.
+- Classification: substantive_short_local_japanese_opencv_opus_5_6_tool_use_improvement_observation_with_120_second_thread_export_timeout_not_full_tutorial.
+- Raw: `raw/articles/thread-gznnk_-2136648780338618635.md`; complete local bytes preserved; SHA-256(source bytes): `6ca8f0ae70a1111068a29839059b6a3ae323243f67d676c25d811e07431a4b94`.
+- Typed pages created: `entities/gznnk.md`.
+- Typed pages touched: `entities/gznnk.md`, `concepts/image-guided-3d-iteration.md`, `concepts/procedural-3d-render-inspect-loop.md`.
+- Summary: Preserved the complete surviving Japanese OpenCV/Opus 5.6 post and exact thread-export timeout metadata. Added the central 凡ジニア (@gznnk_) author entity and bounded, source-separated observations in the existing image-guided iteration and render/inspect concepts. The author’s autonomous tool-use and improvement claims remain unverified; no 3D task, implementation commands, setup, prompts, configuration, OpenCV version, metrics, media or continuation are supplied, and no adjacent tutorial or toolchain is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256, live frontmatter sources/tags, resolving wikilinks and typed inbound links; 17 exact technical literals plus independent complete-body/numeric/omission review; one catalog entry per touched slug and one ingest heading; current live typed-page count 1429 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-29] ingest | article-こんな感じで服を分離しましたといってもopus-56-に各パーツ毎に各手法を試して１番良い結果を採用-2137011286655517086
+- Tweet ID: `2137011286655517086`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-28/2026-12-27/article-こんな感じで服を分離しましたといってもopus-56-に各パーツ毎に各手法を試して１番良い結果を採用-2137011286655517086.md`.
+- Classification: substantive_short_local_japanese_clothing_separation_workflow_observation_unverified_opus_5_6_per_part_method_selection_and_whole_first_body_fit_rationale.
+- Raw: `raw/articles/article-こんな感じで服を分離しましたといってもopus-56-に各パーツ毎に各手法を試して１番良い結果を採用-2137011286655517086.md`; complete local bytes preserved; SHA-256(source bytes): `fb3f588d25326b116cd3052eb7e9ed569cdc6943477ac9b19541b755cdc46207`.
+- Typed pages created: none.
+- Typed pages touched: `entities/gznnk.md`, `concepts/character-modeling-and-reproduction-evidence.md`.
+- Summary: Preserved the complete Japanese local post and updated the existing gznnk creator and mature character-modeling concept without creating a near-duplicate. The source says to ask Opus 5.6 to try each method for each clothing part and select the best result, and tentatively proposes building the whole before decomposition so clothing initially follows body shape while acknowledging separate-first construction. Complete Japanese wording and a detailed English execution contract are retained; candidate methods, scoring, model identity, implementation, media and quality remain unavailable or unverified. The earlier OpenCV observation stays separate and is not assigned to the clothing workflow.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256, live frontmatter sources/tags, resolving wikilinks and typed inbound links; 11 exact technical literals plus independent complete-body/numeric/omission review; one catalog entry per touched slug and one ingest heading; current live typed-page count 1429 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-29] ingest | thread-Che0dan-2137065298943766818
+- Tweet ID: `2137065298943766818`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-28/2026-12-27/thread-Che0dan-2137065298943766818.md`.
+- Classification: substantive_local_korean_12_post_opencv_3d_visual_inspection_tutorial_with_complete_prompt_and_separate_technical_critical_and_anecdotal_replies.
+- Raw: `raw/articles/thread-Che0dan-2137065298943766818.md`; complete local bytes preserved; SHA-256(source bytes): `a666f459c13856ad4b59b2354e42f8e37fbfe08951cdfef108e2fad6cc809570`.
+- Typed pages created: `entities/che0dan.md`, `concepts/opencv-3d-visual-inspection.md`.
+- Typed pages touched: `entities/che0dan.md`, `concepts/opencv-3d-visual-inspection.md`, `concepts/image-guided-3d-iteration.md`, `concepts/procedural-3d-render-inspect-loop.md`.
+- Summary: Preserved the complete local twelve-post Che0dan tutorial, added the central creator and a reusable OpenCV 3D visual-inspection supplement, and linked it from both mature iteration hubs without moving prior bodies. Mechanically retained the entire Korean root and quoted prompt plus all replies: four named diagnostic groups, Python/opencv-python exact install command, Claude Code/Codex/Antigravity surfaces, masks/cropped difference heatmaps, multiangle improvement gate, held-out 2–3 view/brightness cuts and 1–2 composite-sheet inspection cap. Third-party headless-package and fixed-camera/FOV/lighting advice remains separate. Hair questions, Italian one-hour/minutes critique, 80% confusion, creator responses, next-model speculation and astra 6.3 / 86%~95% to 99.9% anecdote remain attributed and unverified; no renderer, screenshot inspection, code, current support or measured accuracy is inferred. The gznnk observation remains an independent source.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256, live frontmatter sources/tags, resolving wikilinks and typed inbound links; 43 exact technical literals plus independent complete-body/numeric/omission review; one catalog entry per touched slug and one ingest heading; current live typed-page count 1429 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-29] ingest | thread-menrva33-2137319759200895113
+- Tweet ID: `2137319759200895113`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-28/2026-12-27/thread-menrva33-2137319759200895113.md`.
+- Classification: substantive_local_anatomy_mocap_announcement_excerpt_with_120_second_thread_export_timeout_unverified_capability_accuracy_open_source_and_collaboration_claims.
+- Raw: `raw/articles/thread-menrva33-2137319759200895113.md`; complete local bytes preserved; SHA-256(source bytes): `822869a953eedf46016fbbaca0d2ebc464b5c4f8b1db830ba4df1e7ac6879492`.
+- Typed pages created: `entities/menrva33.md`, `concepts/anatomical-motion-capture-evidence.md`.
+- Typed pages touched: `entities/menrva33.md`, `concepts/anatomical-motion-capture-evidence.md`, `concepts/pose-corrected-motion-generation.md`.
+- Summary: Preserved the complete surviving Marco (@menrva33) post and exact local export metadata. Added the central author and a reusable anatomical motion-capture evidence concept, linked from the mature pose-corrected-motion topic without conflating implementations. The complete body retains 1211 bookmarks, future female anatomy, credit burning for accuracy, open source and sport-scientist invitation, MCP, Agent Skill, real-time MoCap for individual animations, skin/skeleton/joint angles and Education. All capability, popularity, effort, accuracy, release and collaboration assertions remain attributed and unverified; no product name, code/repository/tool identity, license, media, interfaces, accuracy evidence or missing continuation is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256, live frontmatter sources/tags, resolving wikilinks and typed inbound links; 23 exact technical literals plus independent complete-body/numeric/omission review; one catalog entry per touched slug and one ingest heading; current live typed-page count 1429 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-29] ingest | thread-todayyearsold-2137174950687764924
+- Tweet ID: `2137174950687764924`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-28/2026-12-27/thread-todayyearsold-2137174950687764924.md`.
+- Classification: substantive_local_13_post_ai_parody_reaction_and_mixed_replies_unverified_media_identity_resource_and_medical_rhetoric.
+- Raw: `raw/articles/thread-todayyearsold-2137174950687764924.md`; complete local bytes preserved; SHA-256(source bytes): `bfef2d1e3510523967460729f23cea8ca93231cba92d4226151e3a2d1fb8328b`.
+- Typed pages created: `entities/todayyearsold.md`, `concepts/ai-parody-story-likeness-and-quality-evidence.md`.
+- Typed pages touched: `entities/todayyearsold.md`, `concepts/ai-parody-audience-reception.md`, `concepts/ai-parody-production-and-cost-evidence.md`, `concepts/ai-parody-story-likeness-and-quality-evidence.md`.
+- Summary: Preserved Today Years Old’s complete local thirteen-post reaction thread, added the central publishing-account entity, and extended the existing shared AI-parody reception and production/cost-evidence concepts. Mechanically retained the root’s anti-AI-versus-amusement tension, Home Alone/Dagestan and casting references, contradictory quality judgments, franchise 3/4 commentary, subjective 100% viewing preference, 50-home water rhetoric and medical-breakthrough rejoinder. Comments suggest thematic overlap with the earlier Smesh Talk source but do not establish the same media identity; no clip content, model, production stack, measured footprint, medical outcome or representative audience demand is inferred. Split the shared reception evidence at source/domain boundaries into a linked story/likeness/quality supplement, retaining all earlier complete bodies and sources.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact source payload and SHA-256, live frontmatter sources/tags, resolving wikilinks and typed inbound links; 21 exact technical literals plus independent complete-body/numeric/omission review; one catalog entry per touched slug and one ingest heading; current live typed-page count 1429 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
 ## [2026-12-27] ingest | thread-TusharXo-2136463814333981103
 - Tweet ID: `2136463814333981103`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-26/2026-12-25/thread-TusharXo-2136463814333981103.md`.
 - Classification: substantive local X thread: creator demo announcement and technical/critical community replies.

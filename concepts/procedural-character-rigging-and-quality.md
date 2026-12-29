@@ -1,10 +1,10 @@
 ---
 title: "Procedural Character Rigging and Quality"
 created: 2026-12-16
-updated: 2026-12-27
+updated: 2026-12-29
 type: concept
 tags: [3d, 3d-animation, evaluation, testing, workflow]
-sources: [raw/articles/thread-azakhary-2132220626429424111.md, raw/articles/thread-TusharXo-2136463814333981103.md]
+sources: ["raw/articles/thread-azakhary-2132220626429424111.md", "raw/articles/thread-TusharXo-2136463814333981103.md", "raw/articles/thread-MohammedAshraf-2136887838734262741.md"]
 ---
 
 # Procedural Character Rigging and Quality
@@ -171,3 +171,9 @@ https://x.com/neocronomicon/status/2132874533635858511 — Tue Dec 15 16:24:50 +
 [[tusharxo]] announces an unnamed customizable-character project with rigs and `2,000+ animations`, attributed to literal `opus 5.6`. The creator calls it work in progress, promises open source when done, reports `2 days progress`, suggests `cloth sim / bench tweak` for polish and answers `Yes!` to basketball moves with an unresolved link. These are separate source claims, not a verified release, toolchain, inventory, simulator or motion test. ^[raw/articles/thread-TusharXo-2136463814333981103.md]
 
 [[customizable-character-animation-evidence]] retains complete creator and substantive technical/critical bodies: imperfect-rig criticism versus clean-rig praise; a reader's `ue5 metahuman medium` comparison; speculative `mixamo` / `close to 2k` sourcing; clothes, model and animation-origin questions; and proposed 3D-chat/avatar/NPC/game uses. Comparison is not parity or engine use; proposed uses are not integrations. Repeated `@usecrayon` mentions do not establish product identity, and no media or shortened-link destination was inspected. This is independent of [[azakhary]]'s editor; neither source's implementation is imported into the other. ^[raw/articles/thread-TusharXo-2136463814333981103.md]
+
+## Independent prompted-creature engine claim (December 26, 2026)
+
+[[mohamed-ashraf]] claims an unnamed `Astra 6.3` engine for his game: prompt a creature, fully rigged and animated by default, `pure @threejs no premade models`. His snow-leopard fur reaction, same-engine dragon/tiny-praying-mantis claim, dragon `Fly` tease and fish claim are not inspected rig, animation, fur or species-generalization tests. Open source “soon” remains a future promise; the separate `GPT Ada` early-access request is aspirational, not the build model or granted access. ^[raw/articles/thread-MohammedAshraf-2136887838734262741.md]
+
+[[agent-native-3d-engines]] preserves all six complete creator bodies and the detailed claim/evidence contract. No linked media, code, release, skeleton/topology, deformation test, motion inventory, export, runtime, performance or licensing evidence is supplied. These unverified statements are independent of both [[azakhary]]'s browser-human editor and [[tusharxo]]'s customizable-character project; neither adjacent toolchain is imported. ^[raw/articles/thread-MohammedAshraf-2136887838734262741.md]

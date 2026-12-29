@@ -1,10 +1,10 @@
 ---
 title: "Pose-Corrected Motion Generation"
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-29
 type: concept
 tags: [workflow, generation, image-generation, prompt-engineering, video, evaluation]
-sources: [raw/articles/thread-Goguma_93-2134756083113844916.md, raw/articles/thread-dycwjb5992363-2134961447348408569.md]
+sources: [raw/articles/thread-Goguma_93-2134756083113844916.md, raw/articles/thread-dycwjb5992363-2134961447348408569.md, raw/articles/thread-menrva33-2137319759200895113.md]
 ---
 
 # Pose-Corrected Motion Generation
@@ -78,6 +78,10 @@ Mocap-quality procedural animation generated in just 0.56s.
 Even a small AI model can direct the character.
 Open-sourcing it soon. 🚀 https://t.co/sfkeoRuwz6
 ```
+
+## Separate anatomical motion-capture evidence
+
+[[menrva33]] claims an unnamed anatomy project has real-time MoCap for individual animations, skin/skeleton/joint angles, MCP and Agent Skill surfaces, and educational use. [[anatomical-motion-capture-evidence]] retains the complete surviving post, its 1211-bookmark and credit/accuracy claims, future female-anatomy scope, open-source assertion and sport-scientist invitation with explicit evidence gates. These are unverified claims, not another stage or implementation of GoGuMa's image-reference pipeline or TY's procedural-animation system; no shared model, capture method, interface or accuracy measurement is supplied. Thread expansion timed out after 120 seconds. ^[raw/articles/thread-menrva33-2137319759200895113.md]
 
 ## Related
 

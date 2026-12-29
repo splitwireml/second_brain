@@ -1,10 +1,10 @@
 ---
 title: "Procedural 3D Render\u2013Inspect Loop"
 created: '2026-12-16'
-updated: 2026-12-20
+updated: 2026-12-29
 type: concept
 tags: [3d, 3d-scene-generation, rendering, workflow, coding, video]
-sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md, raw/articles/thread-0xMovez-2133949526553567667.md, raw/articles/thread-thtbee_-2134001205936590962.md]
+sources: [raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md, raw/articles/thread-0xMovez-2133949526553567667.md, raw/articles/thread-thtbee_-2134001205936590962.md, raw/articles/thread-gznnk_-2136648780338618635.md, raw/articles/thread-Che0dan-2137065298943766818.md]
 contradictions: [browser-racing-game-build-prompts]
 ---
 
@@ -106,3 +106,19 @@ The introduction advertises a full Highwater log (36 tasks, one night, public si
 [[thtbee]] describes a transforming snake in Three.js using Gemini Helium, Antigravity `/swarm` and many iterations with Nano banana 3, not a one-shot. The creator reports around **2h 50 mins**, **30% of my 5H**, and separately answers **Ultra 5x**. These are unverified elapsed/usage/plan labels; `5H` accounting and the exact image-to-3D handoff are not supplied. Do not project this hub’s deterministic-time, Node.js/Playwright/WebGPU/TSL/Blender/export harness onto that demo. ^[raw/articles/thread-thtbee_-2134001205936590962.md]
 
 [[image-guided-3d-iteration]] preserves the literal root, creator replies and substantive technical/critical bodies. It separates the unanswered Nano workflow/prompt/repository questions from third-party Neon-led versus direct Helium preference, keyboard/mouse-driver timing, Opus 5.5 intelligence-index claim, tentative blind preference, lobster-roadmap anecdote and uninspected one-shot link. A suggested gauntlet loop is not evidence Bee used one; model identity, visual result and comparisons remain archival attribution, not independently verified capability. ^[raw/articles/thread-thtbee_-2134001205936590962.md]
+
+
+## Separate OpenCV tool-use observation — December 26, 2026
+
+[[gznnk]] (凡ジニア, @gznnk_) says that providing OpenCV lets the source-named Opus 5.6 use it autonomously to improve the work. [[image-guided-3d-iteration]] retains the complete Japanese post and exact export-error metadata. This is related tool-use/iteration evidence only: the source does not establish a 3D task, renderer or render–inspect implementation, and none of this hub’s harness is assigned to it. ^[raw/articles/thread-gznnk_-2136648780338618635.md]
+
+```text
+OpenCV 渡しとくと Opus 5.6 が自律的に使って改善してってくれるな。 https://t.co/2hasWvn0Vt
+```
+
+Thread expansion timed out after 120 seconds; that is exporter failure metadata, not task latency. No implementation commands, setup, prompt, configuration, OpenCV version, benchmark/quality metrics, media or continuation are supplied. Autonomous behavior, improvement and model identity remain attributed and unverified; no adjacent tutorial/toolchain is inferred or shortened link resolved. ^[raw/articles/thread-gznnk_-2136648780338618635.md]
+
+
+## Source-separated OpenCV comparison gates — December 27, 2026
+
+[[che0dan]] describes OpenCV-assisted character revision through silhouette masks, boundary heatmaps, cropped jaw defects and turnaround sheets. [[opencv-3d-visual-inspection]] mechanically preserves the full Korean root/prompt and all twelve local bodies, package/access-surface claims, held-out 2–3 views/brightness cuts and a 1–2 composite-sheet inspection budget; separate commenter advice fixes camera position/FOV/lighting and proposes opencv-python-headless for CLI/WSL/containers. No renderer, harness, actual accuracy or provenance link to gznnk is inferred; the astra 6.3 / 86%~95% to 99.9% reply remains anecdotal. ^[raw/articles/thread-Che0dan-2137065298943766818.md]

@@ -1,10 +1,10 @@
 ---
 title: "Agent-Native 3D Engines"
 created: "2026-12-20"
-updated: "2026-12-24"
+updated: 2026-12-29
 type: "concept"
 tags: ["3d", "rendering", "agent", "ai-agent", "agent-tool", "architecture", "comparison", "benchmark"]
-sources: ["raw/articles/thread-bndrw88-2134160684900602063.md", "raw/articles/thread-mansfieldrv6-2135269901132509199.md"]
+sources: ["raw/articles/thread-bndrw88-2134160684900602063.md", "raw/articles/thread-mansfieldrv6-2135269901132509199.md", "raw/articles/thread-MohammedAshraf-2136887838734262741.md"]
 ---
 
 # Agent-Native 3D Engines
@@ -93,3 +93,60 @@ The December 22, 2026 [[nick-smith]] / [[ilya-pion]] [[ashen-engine]] thread add
 [[agent-engine-release-and-accessibility]] preserves release, effort and onboarding bodies. **Ashen Core/repo: December 22, 2026, 4.00pm GMT** is distinct from a later reply saying glass/metal features are **a few days out**. **One night** versus **45 minutes** is unresolved; **without a GPU / regular Laptop / $100k of GPUs** is not a hardware benchmark. Guided Astra is not an answered Opus modeling/texturing contract. The absent **5 minute** YouTube texture tutorial, exact **“YouTube fastest hat and leather case”** wording and **Mac/Claude support on the 'forks' page** remain bounded offers/support claims. ^[raw/articles/thread-mansfieldrv6-2135269901132509199.md]
 
 Do not infer current product releases, model identities, commands, renderer architecture, local model compute or an integrated adjacent Blender/Three.js/studio stack. The two domain supplements preserve complete technical/critical/numeric bodies without creating a duplicate per-post engine concept. ^[raw/articles/thread-mansfieldrv6-2135269901132509199.md]
+
+## Prompted creatures: independent Astra 6.3 engine claim (December 26, 2026)
+
+[[mohamed-ashraf]] describes an unnamed engine built with literal `Astra 6.3` for his game: prompt a creature, with rigging and animation claimed by default, using `pure @threejs no premade models`. This adds **creature generation + rig/animation readiness + visual-detail evidence** to this evaluation frame; it is not Bob, Ashen, Tushar's character project or Avetis's editor, and does not establish a general agent API. ^[raw/articles/thread-MohammedAshraf-2136887838734262741.md]
+
+| Source posts | Preserved distinction | Evidence boundary |
+|---|---|---|
+| 1 | Astra 6.3 build attribution; fully rigged and animated by default; pure @threejs, no premade models; open source “soon” | Unverified creator claims; no model client, prompts, code, rig/topology, animation inventory or licence supplied. Future release promise is not a released repository. |
+| 2 | Creator's snow-leopard fur reaction | No inspected fur geometry/shader, simulation, realism metric or rendered media. |
+| 3–5 | Dragon and tiny praying mantis claimed to use the same engine; dragon `Fly` tease; fish support | No inspected species/scale generality, flight control, motion quality, locomotion system or fish artifact. `Fly` is literal UI/action wording, not an established API. |
+| 6 | Request to @thsottiaux for future `GPT Ada` early access | Aspirational future model use, not the model used to build this engine, granted access, a confirmed integration or an upgrade result. |
+
+All six bodies below are mechanically extracted from the local export, preserving spelling, `&amp;`, internal newlines and unresolved links. All capability, quality, model/version and release claims remain source-attributed and unverified. Linked media, code and release artifacts are unavailable locally; no destination was opened or source command executed. No Blender, WebGPU/TSL, asset generator, MCP, export format, hardware, latency or adjacent studio stack is inferred. [[procedural-character-rigging-and-quality]] supplies related acceptance questions, not test results for this engine. ^[raw/articles/thread-MohammedAshraf-2136887838734262741.md]
+
+### 1. Mohamed Ashraf (@MohammedAshraf)
+https://x.com/MohammedAshraf/status/2136887838734262741 — Sat Dec 26 18:12:16 +0000 2026
+```text
+ladies and gentlemen, allow me to blow your minds!!
+
+built this little engine with Astra 6.3 for my game
+
+prompt a creature, fully rigged &amp; animated by default
+
+pure @threejs no premade models xD
+
+I'll open source it soon https://t.co/kap3mIIyMh
+```
+
+### 2. Mohamed Ashraf (@MohammedAshraf)
+https://x.com/MohammedAshraf/status/2136887842618089503 — Sat Dec 26 18:12:17 +0000 2026
+```text
+still can't get over the fur on this snow leopard https://t.co/QwHdqoSggS
+```
+
+### 3. Mohamed Ashraf (@MohammedAshraf)
+https://x.com/MohammedAshraf/status/2136887846640488759 — Sat Dec 26 18:12:18 +0000 2026
+```text
+from a dragon to a tiny praying mantis, same little engine https://t.co/fgVpEhghik
+```
+
+### 4. Mohamed Ashraf (@MohammedAshraf)
+https://x.com/MohammedAshraf/status/2136887850264375386 — Sat Dec 26 18:12:19 +0000 2026
+```text
+of course i had to make a dragon lol. wait until i hit Fly https://t.co/nBElPdaSDo
+```
+
+### 5. Mohamed Ashraf (@MohammedAshraf)
+https://x.com/MohammedAshraf/status/2136887854043398367 — Sat Dec 26 18:12:20 +0000 2026
+```text
+and yes, it does fish too lol https://t.co/x7KiKoZFUF
+```
+
+### 6. Mohamed Ashraf (@MohammedAshraf)
+https://x.com/MohammedAshraf/status/2136887856752923046 — Sat Dec 26 18:12:21 +0000 2026
+```text
+@thsottiaux can't wait to push this engine even further with GPT Ada.. any chance i can prompt my way into early access? 👀
+```

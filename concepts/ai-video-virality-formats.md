@@ -1,10 +1,10 @@
 ---
 title: ai-video-virality-formats
 created: 2026-04-20
-updated: 2026-12-11
+updated: 2026-12-29
 type: concept
 tags: [content-marketing, seedance-2-0, tiktok, virality, ai-video, ai-ugc]
-sources: [raw/articles/frederikfeldt-ai-video-formats-2026-04-20.md, raw/articles/xarticle-every-viral-ai-video-format-explained-in-1-article-2074886930479620587.md, raw/articles/xarticle-how-i-predict-viral-videos-before-they-explode-2074798903124259223.md, raw/articles/xarticle-weve-generated-5b-views-heres-how-to-go-viral-ever-2082122676580098492.md, raw/articles/thread-Deserclaude-2131088324253344150.md, raw/articles/thread-finnardley-2131019245681050075.md]
+sources: [raw/articles/frederikfeldt-ai-video-formats-2026-04-20.md, raw/articles/xarticle-every-viral-ai-video-format-explained-in-1-article-2074886930479620587.md, raw/articles/xarticle-how-i-predict-viral-videos-before-they-explode-2074798903124259223.md, raw/articles/xarticle-weve-generated-5b-views-heres-how-to-go-viral-ever-2082122676580098492.md, raw/articles/thread-Deserclaude-2131088324253344150.md, raw/articles/thread-finnardley-2131019245681050075.md, raw/articles/thread-SmeshTalk-2136932537268060216.md]
 ---
 
 # ai-video-virality-formats
@@ -148,6 +148,12 @@ Finn says he built the skill himself, denies the suggested extra tweaks beyond o
 Third-party feedback is mixed: @OftenWrong reports one-shotting from a topic in **10 minutes**, and @max4scale says they tried it; neither provides an inspected result or controlled reproduction. @PiotrUr90378992 alleges a Maryland/Taiwan size error; @animiotics and @Itsyopahadiboy criticize jiggly graphics/shaky motion tracking; @MalpaniSaket praises smooth easing. @PhillipsCarter_ contrasts visual replication with **25M subs**, **8M views per long-form video**, thousands of patrons and audience trust; these are the reply's figures, not verified analytics. Other replies criticize writing, deliberate animation, originality and video quality. This is audience-response evidence, not an independently viewed-media benchmark. ^[raw/articles/thread-finnardley-2131019245681050075.md]
 
 The free-skill website is also described by viewers as a funnel requiring a link to an X post, with several reports of broken links, already-following gates and failed downloads. No linked destination or interface was inspected, so the actual gate, download format, access terms, YouTube monetization eligibility and any channel outcome remain unverified. Complete source-specific access, quality and model/cost distinctions are in [[explainer-video-skill-workflows]]; all other reply authors/bodies remain in immutable raw. ^[raw/articles/thread-finnardley-2131019245681050075.md]
+
+## Parody audience evidence: Smesh Talk (2026-12-26)
+
+[[smesh-talk]] posts “Home Alone 3: Lost in Dagestan” with a link but no production explanation. Substantive replies discuss script/story familiarity, likeness, perceived realism, cultural interpretation, “slop”, alternative endings and desire for a full film. [[ai-parody-audience-reception]] mechanically retains selected complete bodies; they establish only attributed reactions, not inspected-media quality, reliable virality or representative sentiment. ^[raw/articles/thread-SmeshTalk-2136932537268060216.md]
+
+[[ai-parody-production-and-cost-evidence]] separates unanswered app/platform/prompting and @grok requests from production proof, and retains the reader's 1500k-view assertion, $100 GPU-price joke, 100k bitcoin hypothetical, data-center/village rhetoric and SAG/Hollywood framing. Original export counts remain metadata, not measured performance. No video/audio, model/version, prompt, generator, renderer, editing stack, footprint or cost is recovered or inferred; other format sources on this page supply none of those missing details for this parody. ^[raw/articles/thread-SmeshTalk-2136932537268060216.md]
 
 ## Related
 

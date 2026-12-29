@@ -1,10 +1,10 @@
 ---
 title: "Image-Guided 3D Iteration"
 created: 2026-12-20
-updated: 2026-12-23
+updated: 2026-12-29
 type: concept
 tags: [3d, workflow, coding, image-generation, evaluation]
-sources: [raw/articles/thread-thtbee_-2134001205936590962.md, raw/articles/thread-Goguma_93-2134756083113844916.md]
+sources: [raw/articles/thread-thtbee_-2134001205936590962.md, raw/articles/thread-Goguma_93-2134756083113844916.md, raw/articles/thread-gznnk_-2136648780338618635.md, raw/articles/thread-Che0dan-2137065298943766818.md]
 ---
 
 # Image-Guided 3D Iteration
@@ -162,3 +162,27 @@ I have always been able to find new things that it improved on everytime
 ## Pose-corrected motion variant — December 20, 2026
 
 [[goguma-93]] describes a different, explicit seven-stage handoff: pre-divided movement parts → rough previz → generated corrected-pose images → reference-guided motion regeneration → timeline-specific natural-language fixes → intended use. [[pose-corrected-motion-generation]] mechanically preserves the complete Japanese surviving post, exact correction wording, Astra / Astra 6.3 cost-credit claim and simple-versus-complex-motion limits. This is not evidence for Bee’s image-to-geometry interface or an integrated Three.js/Antigravity/Nano banana stack; the new source names no renderer or motion engine. Thread expansion timed out after 120 seconds and its referenced videos are unavailable locally. ^[raw/articles/thread-Goguma_93-2134756083113844916.md]
+
+
+## OpenCV tool-use observation — December 26, 2026
+
+[[gznnk]] (凡ジニア, @gznnk_) observes that supplying OpenCV lets the source-named Opus 5.6 use it autonomously and improve the work. This is a short tool-availability/improvement observation, not a full tutorial or proof of a 3D task, image-to-geometry handoff, screenshot-feedback sequence or measured improvement. It is related iteration evidence only; it does not establish any existing source’s pipeline. ^[raw/articles/thread-gznnk_-2136648780338618635.md]
+
+Complete surviving Japanese body (mechanically retained):
+
+```text
+OpenCV 渡しとくと Opus 5.6 が自律的に使って改善してってくれるな。 https://t.co/2hasWvn0Vt
+```
+
+Exact exporter failure metadata, not an installation or implementation command:
+
+```text
+expand failure: Command '['npx', '--no-install', '@steipete/bird', 'thread', 'https://x.com/gznnk_/status/2136648780338618635', '--all', '--json']' timed out after 120 seconds
+```
+
+The 120-second timeout concerns thread export, not model/task latency. No implementation commands, setup, prompts, configuration, OpenCV version, metrics, media or continuation are supplied. The unresolved shortened link does not fill those gaps; model identity, autonomous behavior and improvement remain unverified source claims. No renderer, harness, image-processing algorithm, generated output or adjacent tutorial/toolchain is inferred. ^[raw/articles/thread-gznnk_-2136648780338618635.md]
+
+
+## OpenCV visual-inspection tutorial — December 27, 2026
+
+[[che0dan]]'s separate Korean tutorial supplies four named diagnostic groups, exact Python/opencv-python setup and Korean prompt, reference/render masks, cropped difference heatmaps and a multiangle improvement gate. [[opencv-3d-visual-inspection]] retains the complete root and all twelve bodies, 2–3 held-out angle/brightness cuts, 1–2 sheet inspections, separate headless/fixed-camera commenter advice and unverified accuracy/critical replies. It is independent of the gznnk observation above; no original-source identity, renderer, screenshot inspection or measured result is established. ^[raw/articles/thread-Che0dan-2137065298943766818.md]

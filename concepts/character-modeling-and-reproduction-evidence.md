@@ -1,10 +1,10 @@
 ---
 title: "Character Modeling and Reproduction Evidence"
 created: 2026-12-16
-updated: 2026-12-27
+updated: 2026-12-29
 type: concept
 tags: [3d, comparison, evaluation, coding, tools]
-sources: ["raw/articles/thread-azakhary-2132220626429424111.md", "raw/articles/thread-andrew_dizenzo-2136654728155296006.md"]
+sources: ["raw/articles/thread-azakhary-2132220626429424111.md", "raw/articles/thread-andrew_dizenzo-2136654728155296006.md", "raw/articles/article-こんな感じで服を分離しましたといってもopus-56-に各パーツ毎に各手法を試して１番良い結果を採用-2137011286655517086.md"]
 ---
 
 # Character Modeling and Reproduction Evidence
@@ -143,3 +143,34 @@ The December 26, 2026 [[andrew-dizenzo]] source adds a distinct code-authored an
 ^[raw/articles/thread-andrew_dizenzo-2136654728155296006.md]
 
 **Synthesis:** evidence that geometry can be described by code is distinct from evidence for reproducible generation, efficient runtime, useful authoring interfaces, animation-ready topology or an economical complete production pipeline. [[agent-native-3d-engines]] offers a neighboring evaluation frame only. No engine identity, browser backend, code, prompt contents, media, reference licence, output file, model/version validation, token ledger or benchmark was recovered. All 97 local bodies were reviewed; substantive technical/numeric/critical bodies are preserved as complete literal blocks in the linked domain pages, while short praise and bare requests/links remain raw. ^[raw/articles/thread-andrew_dizenzo-2136654728155296006.md]
+
+
+## Whole-first clothing separation: per-part method selection (December 27, 2026)
+
+[[gznnk]] (凡ジニア, @gznnk_) describes separating clothing with the source-named **Opus 5.6**. This is a distinct construction-order and per-part selection observation, not an implementation of any adjacent creator's character editor, geometry method or rigging workflow. ^[raw/articles/article-こんな感じで服を分離しましたといってもopus-56-に各パーツ毎に各手法を試して１番良い結果を採用-2137011286655517086.md]
+
+### English execution contract (source-described, not tested)
+
+| Stage / decision | What the post actually establishes |
+|---|---|
+| Construction order | Build the whole first, then decompose it to separate the clothing; the original representation and construction process are unspecified. |
+| Per-part exploration | Ask Opus 5.6 to try each method for each clothing part; no candidate method names, method count or per-part inventory are supplied. |
+| Selection | Adopt the best result for each part; the source provides no scoring rule, evaluation procedure or measured comparison. |
+| Body-shape rationale | The author reasons that clothing initially follows the body shape when the whole is built before decomposition; this is not verified fit, deformation, topology or rigging evidence. |
+| Alternative and confidence | Making the parts separately from the start might also work; whole-first decomposition is presented tentatively as another viable approach, not as proven superiority. |
+
+^[raw/articles/article-こんな感じで服を分離しましたといってもopus-56-に各パーツ毎に各手法を試して１番良い結果を採用-2137011286655517086.md]
+
+### Complete Japanese source body
+
+Mechanically extracted from the local export without changing its wording or unresolved link:
+
+```text
+こんな感じで服を分離しました。といっても、Opus 5.6 に各パーツ毎に各手法を試して１番良い結果を採用するようお願いしただけ。最初から分けて作ればいい気もするけど、全体を作ってから分解すれば身体の形状に最初から沿ってるわけなので、このやり方もアリなのかも？ https://t.co/08vYp6POPh
+```
+
+### Evidence and non-inference boundary
+
+No named separation algorithm, segmentation method, modeling tool, original prompt text, command, parameter, file format, code, mesh, rig or quantitative benchmark is supplied. Model identity, the separation result, best-result selection and the body-fit rationale remain attributed and unverified; no referenced media or shortened-link destination was inspected. Clothing separation is not proof of animation readiness, collision handling or cloth simulation. ^[raw/articles/article-こんな感じで服を分離しましたといってもopus-56-に各パーツ毎に各手法を試して１番良い結果を採用-2137011286655517086.md]
+
+The author's earlier OpenCV tool-use observation is a separate source, not evidence that OpenCV was used for clothing separation. Other sources on this page and [[procedural-character-rigging-and-quality]] provide comparison/evaluation context only; none supplies this post's missing methods or toolchain. ^[raw/articles/article-こんな感じで服を分離しましたといってもopus-56-に各パーツ毎に各手法を試して１番良い結果を採用-2137011286655517086.md]
