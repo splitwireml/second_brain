@@ -1,10 +1,10 @@
 ---
 title: "Agent-Native 3D Engines"
 created: "2026-12-20"
-updated: 2026-12-29
+updated: 2026-12-30
 type: "concept"
 tags: ["3d", "rendering", "agent", "ai-agent", "agent-tool", "architecture", "comparison", "benchmark"]
-sources: ["raw/articles/thread-bndrw88-2134160684900602063.md", "raw/articles/thread-mansfieldrv6-2135269901132509199.md", "raw/articles/thread-MohammedAshraf-2136887838734262741.md"]
+sources: ["raw/articles/thread-bndrw88-2134160684900602063.md", "raw/articles/thread-mansfieldrv6-2135269901132509199.md", "raw/articles/thread-MohammedAshraf-2136887838734262741.md", "raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md"]
 ---
 
 # Agent-Native 3D Engines
@@ -150,3 +150,24 @@ https://x.com/MohammedAshraf/status/2136887856752923046 — Sat Dec 26 18:12:21 
 ```text
 @thsottiaux can't wait to push this engine even further with GPT Ada.. any chance i can prompt my way into early access? 👀
 ```
+
+## Angelo: manual-first suite with agent interfaces, not an inferred agent-native engine
+
+[[jack-vinijtrongjit]] announces [[angelo]] 4.0, described as built on Blender 5.3.1 and fully usable manually, with optional own-plan/API/local-model AI. It therefore differs from Bob's or Ashen's engine positioning above. [[3d-scene-generation]] retains complete discipline-studio sections; [[procedural-character-rigging-and-quality]] retains human/avatar/capture/rigging contracts. No adjacent benchmark, renderer, model or studio stack transfers to Angelo. ^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+**Execution contract:** existing .blend scenes → Compact .blend Optimizer or reversible .angelo scene/workspace archives; angelo-lite claims zero-Blender conversion. C++ modifier-explosion guards, CPU Subsurf, million-quad Edit Mode entry and 100K-splat color baking are distinct claimed performance scopes; Metal/CUDA/OptiX acceleration is not evidence of identical backend coverage for every studio. Preserve up to 2.5× and 12.5× without importing Bob's ratios. Hardware, baseline/version, workload, time boundaries, reversibility tests and archive contents are unspecified. Unified cross-platform Headless MCP & CLI are advertised interfaces, not supplied commands, schemas or tested integrations. ^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+The exact bundled Codex 0.180.0 / extra-high thinking parenthetical below is retained without correction: the source does not explain the relationship among Gemini 4 Neon, OpenCode v2, Claude Code, Antigravity, Kimi, Qwen, MiniMax and DeepSeek. Do not infer shared compatibility, installability, provider routing, model identity or extra-high settings for each name. The 106-studio inventory, release, GPL-2.0 and capability/benchmark claims remain unverified; no code, launch film or linked artifact was inspected or executed. ^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+### Exact source section: Core Performance, Compact Archives & Unified AI/MCP
+
+```text
+Core Performance, Compact Archives & Unified AI/MCP
+• Compact .blend Optimizer & ultra-compact reversible .angelo scene/workspace archives (zero-Blender angelo-lite conversion)
+• Massive-scene C++ modifier explosion guards, up to 2.5× faster million-quad Edit Mode entry, faster CPU Subsurf, 12.5× faster 100K splat color baking & Metal/CUDA/OptiX acceleration
+• Unified cross-platform Headless MCP & CLI, bundled Codex 0.180.0 (extra-high thinking on Gemini 4 Neon, OpenCode v2, Claude Code, Antigravity, Kimi, Qwen, MiniMax, DeepSeek) & 106 built-in studios
+
+```
+
+^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+

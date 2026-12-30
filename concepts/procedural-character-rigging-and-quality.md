@@ -1,10 +1,10 @@
 ---
 title: "Procedural Character Rigging and Quality"
 created: 2026-12-16
-updated: 2026-12-29
+updated: 2026-12-30
 type: concept
 tags: [3d, 3d-animation, evaluation, testing, workflow]
-sources: ["raw/articles/thread-azakhary-2132220626429424111.md", "raw/articles/thread-TusharXo-2136463814333981103.md", "raw/articles/thread-MohammedAshraf-2136887838734262741.md"]
+sources: ["raw/articles/thread-azakhary-2132220626429424111.md", "raw/articles/thread-TusharXo-2136463814333981103.md", "raw/articles/thread-MohammedAshraf-2136887838734262741.md", "raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md"]
 ---
 
 # Procedural Character Rigging and Quality
@@ -177,3 +177,24 @@ https://x.com/neocronomicon/status/2132874533635858511 — Tue Dec 15 16:24:50 +
 [[mohamed-ashraf]] claims an unnamed `Astra 6.3` engine for his game: prompt a creature, fully rigged and animated by default, `pure @threejs no premade models`. His snow-leopard fur reaction, same-engine dragon/tiny-praying-mantis claim, dragon `Fly` tease and fish claim are not inspected rig, animation, fur or species-generalization tests. Open source “soon” remains a future promise; the separate `GPT Ada` early-access request is aspirational, not the build model or granted access. ^[raw/articles/thread-MohammedAshraf-2136887838734262741.md]
 
 [[agent-native-3d-engines]] preserves all six complete creator bodies and the detailed claim/evidence contract. No linked media, code, release, skeleton/topology, deformation test, motion inventory, export, runtime, performance or licensing evidence is supplied. These unverified statements are independent of both [[azakhary]]'s browser-human editor and [[tusharxo]]'s customizable-character project; neither adjacent toolchain is imported. ^[raw/articles/thread-MohammedAshraf-2136887838734262741.md]
+
+## Angelo: separate digital-human and motion handoff claims
+
+[[jack-vinijtrongjit]] describes [[angelo]] 4.0 all-quad UDIM heads/bodies with OpenXR 68 ↔ ARKit 52 mapping, local photo fitting and neck stitching; eye refraction/caustics/eyeshine and clean-room engine shaders; layered/anime-look puppets, hair/garments and avatar optimization. Multi-person capture sources → MoCap Doctor cleanup → reference-layer procedural rigs/correctives → jiggle, posing, shot-sculpt and motion/vehicle controls are listed capabilities, not an executed pipeline. Mesh/Bone → VRM/VRChat/Unreal/Godot and eye-shader VRChat/Unity/Unreal/Godot/Three.js handoffs need independent mapping, deformation, shader and runtime validation. The full two source sections retain every name and feature below. ^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+These unverified launch claims are independent of Avetis, Tushar and Mohamed's projects above; no model, capture setup, skeleton files, sample motion, measured quality or compatibility tests are provided. [[3d-scene-generation]] preserves the painting/splat, VFX, environment, CAD/print and release sections; [[agent-native-3d-engines]] preserves packaging/performance/MCP details. ^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+```text
+Digital Humans, Real-Time Eyes, 2.5D Puppets, Hair & Avatars
+• Parametric all-quad human heads & full bodies (UDIM, eyes/teeth/tongue, OpenXR 68 ↔ ARKit 52 bridge, neck stitching & local photo fitting)
+• Real-Time Cornea & Eye Studio with analytical refraction, per-light iris caustics, eyeshine & clean-room shaders for VRChat, Unity, Unreal, Godot & Three.js
+• 2.5D Layered Puppets & 360° 2D-look anime cheats, multi-view hair lock tracing & strand dynamics, tailored multilayer pattern garments & VRChat/VTuber Avatar Optimizer
+
+Cross-Platform MoCap, Modular Rigging & Animation
+• Live multi-person MoCap across macOS, Windows & Linux (Rokoko, Xsens MVN, OptiTrack, Mocopi, SlimeVR, C3D, monocular video-to-character capture & multi-camera solving) + MoCap Doctor cleanup
+• Modular Procedural Rigging with Reference Layers, Limb Twist-Bone Coil-Spring Weight Ramping & Game-Ready Corrective Bones
+• Body Jiggle physics (Mesh & Bone modes → VRM/VRChat/Unreal/Godot), Direct Surface Posing, Per-Shot Sculpt Layers, Live Multi-Pivot, Offset-Layer Knee Anti-Pop, Motion Video Reference Deck & Vehicle Rigging
+
+```
+
+^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]

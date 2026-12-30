@@ -2,6 +2,50 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-30] ingest | thread-joeydhansen-2137641296399667495
+- Tweet ID: `2137641296399667495`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-29/2026-12-28/thread-joeydhansen-2137641296399667495.md`.
+- Classification: raw-only-outside-domain-entertainment-unavailable-media.
+- Raw: `raw/articles/thread-joeydhansen-2137641296399667495.md`; complete local bytes preserved; SHA-256(source bytes): `d1c8d47e91a835804115ed1bec73e4db082706c9f69ecb1e197bb178f92afb72`.
+- Typed pages created: none.
+- Typed pages touched: none.
+- Summary: Preserved the complete local Joey Hansen media-reaction thread as immutable raw. The source author describes repeated viewing and amusement; replies include praise, criticism, football wordplay, tapping interpretations and an unexplained euro amount. No local body establishes the media subject or identity, original production authorship, AI involvement, a toolchain or a reusable in-domain workflow. No typed wiki pages were created or changed.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes); live frontmatter sources/tags, resolving links and typed inbound links; 23 exact source-specific literals and independent post/section review; unique catalog entries and ingest heading; current live typed-page count 1436 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-30] ingest | xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989
+- Tweet ID: `2137482960945491989`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-29/2026-12-28/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md`.
+- Classification: substantive_local_x_article_product_release_unverified_capability_licence_platform_version_benchmark_and_ai_compatibility_claims.
+- Raw: `raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md`; complete local bytes preserved; SHA-256(source bytes): `36659ca9febc42f2ba222f6263a68e1655d5797c5396f9358e9c500c6988bf34`.
+- Typed pages created: `entities/jack-vinijtrongjit.md`, `entities/angelo.md`.
+- Typed pages touched: `concepts/3d-scene-generation.md`, `concepts/procedural-character-rigging-and-quality.md`, `concepts/agent-native-3d-engines.md`, `entities/jack-vinijtrongjit.md`, `entities/angelo.md`.
+- Summary: Preserved the full local Angelo 4.0 article and added central Jack Vinijtrongjit and Angelo entities. Reused mature scene-generation, character-rigging/quality and agent-engine concepts; complete ordered source sections retain all release bullets, tools, platforms, formats, counts, versions, constraints, contributor names and resource labels. Added source-bounded execution contracts separating studio capabilities, motion/shader/export handoffs, archives, performance scopes and manual versus optional-AI interfaces. The unusual bundled-Codex/extra-high-thinking parenthetical is unchanged and unexplained. Release, GPL-2.0, support, capability and benchmark assertions remain unverified; the launch film and link destinations are unavailable, and no adjacent wiki implementation is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes); live frontmatter sources/tags, resolving links and typed inbound links; 83 exact source-specific literals and independent post/section review; unique catalog entries and ingest heading; current live typed-page count 1436 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-30] ingest | thread-dipanggilarman-2137469855402275095
+- Tweet ID: `2137469855402275095`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-29/2026-12-28/thread-dipanggilarman-2137469855402275095.md`.
+- Classification: raw-only-outside-domain-entertainment-unavailable-media.
+- Raw: `raw/articles/thread-dipanggilarman-2137469855402275095.md`; complete local bytes preserved; SHA-256(source bytes): `ed1cfd51bbbe3c94e457d6e8bef2e171b00b6dd90b17eef3dedcaadb6224672e`.
+- Typed pages created: none.
+- Typed pages touched: none.
+- Summary: Preserved the complete local Arman/Beyblade thread as immutable raw. Local bodies contain toy-match reactions, physical-toy explanations, contradictory AI-authenticity opinions and edit requests, but no demonstrated AI production or reusable content workflow. Linked media and original media authorship are unavailable. No typed wiki pages or mature concepts were changed.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes); live frontmatter sources/tags, resolving links and typed inbound links; 71 exact source-specific literals and independent post/section review; unique catalog entries and ingest heading; current live typed-page count 1436 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-30] ingest | thread-cybersecguyx-2137506987403542839
+- Tweet ID: `2137506987403542839`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-29/2026-12-28/thread-cybersecguyx-2137506987403542839.md`.
+- Classification: substantive_local_135_post_passkey_deployment_thread_with_source_bound_configuration_recovery_fallback_and_endpoint_criticism.
+- Raw: `raw/articles/thread-cybersecguyx-2137506987403542839.md`; complete local bytes preserved; SHA-256(source bytes): `9fca36abda81e4b03790914810d5647e6cc52b26fa6ddac31b9066befac4307d`.
+- Typed pages created: `concepts/passkey-deployment.md`, `concepts/passkey-fallback-and-service-support.md`, `concepts/passkey-recovery-and-shared-access.md`, `concepts/passkey-authentication-and-endpoint-boundaries.md`, `entities/cybersecguyx.md`.
+- Typed pages touched: `concepts/passkey-deployment.md`, `concepts/passkey-fallback-and-service-support.md`, `concepts/passkey-recovery-and-shared-access.md`, `concepts/passkey-authentication-and-endpoint-boundaries.md`, `entities/cybersecguyx.md`, `concepts/ai-security-debt-and-transparency.md`.
+- Summary: Preserved the complete local passkeys thread, created the central author entity and detailed deployment concept with fallback/support, recovery/shared-access and authentication/endpoint domain supplements. Retained complete creator and substantive technical/critical bodies with speaker attribution, exact Google/Microsoft/Apple configuration wording, named tools, numerical claims, questions and caveats. Provider availability, transfer/recovery assurances, product capabilities, biometric assertions, 2FA equivalences and session-protection criticism remain source claims, not validated behavior; no missing implementation, external destination, bypass or cryptanalytic work is inferred.
+- Local-source boundary: frozen local exports only; no Bird/X/API/web access, shortened-link resolution, source command execution or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes); live frontmatter sources/tags, resolving links and typed inbound links; 113 exact source-specific literals and independent post/section review; unique catalog entries and ingest heading; current live typed-page count 1436 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
 ## [2026-12-29] ingest | thread-MohammedAshraf-2136887838734262741
 - Tweet ID: `2136887838734262741`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-28/2026-12-26/thread-MohammedAshraf-2136887838734262741.md`.
 - Classification: substantive_local_six_post_single_author_creature_engine_demo_thread_unverified_model_rig_animation_visual_release_and_future_access_claims.

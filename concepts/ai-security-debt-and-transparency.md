@@ -1,10 +1,10 @@
 ---
 title: "AI security debt and transparency"
 created: "2026-12-20"
-updated: "2026-12-20"
+updated: "2026-12-30"
 type: "concept"
 tags: ["ai", "security", "software", "prediction"]
-sources: ["raw/articles/thread-eladgil-2133665154470683001.md"]
+sources: ["raw/articles/thread-eladgil-2133665154470683001.md", "raw/articles/thread-cybersecguyx-2137506987403542839.md"]
 ---
 
 # AI security debt and transparency
@@ -75,3 +75,7 @@ Elad acts like AI builds secure software. That is not true at all.
 ## Provenance
 
 Local root and reply numbering follow `thread-eladgil-2133665154470683001.md`. Complete claims above are the speakers’ statements, not independent findings. ^[raw/articles/thread-eladgil-2133665154470683001.md]
+
+## Defensive account-deployment evidence
+
+The Cybersecurity Guy’s December 28–29, 2026 thread adds a separate, source-bound defensive account-security case: [[passkey-deployment]] preserves enrollment and named settings while [[passkey-authentication-and-endpoint-boundaries]] separates reader session/endpoint criticism from cryptographic claims. Linked fallback and recovery supplements retain password/SMS, device loss, family/joint access and support questions. This is not evidence that the earlier AI-security predictions were validated, nor a cryptanalytic assessment. ^[raw/articles/thread-cybersecguyx-2137506987403542839.md]

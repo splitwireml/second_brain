@@ -1,10 +1,10 @@
 ---
 title: 3D Scene Generation
 created: 2026-06-07
-updated: 2026-12-24
+updated: 2026-12-30
 type: concept
 tags: [3d, 3d-vision, 3dgs, gaussian-splatting, generation]
-sources: ["raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md", "raw/articles/thread-0xMovez-2133949526553567667.md", "raw/articles/thread-Jackmudr-2134188507887173799.md", "raw/articles/thread-simonxxoo-2134247581077426198.md", "raw/articles/thread-KevinVaghasiya5-2135227113561284694.md"]
+sources: ["raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md", "raw/articles/thread-0xMovez-2133949526553567667.md", "raw/articles/thread-Jackmudr-2134188507887173799.md", "raw/articles/thread-simonxxoo-2134247581077426198.md", "raw/articles/thread-KevinVaghasiya5-2135227113561284694.md", "raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md"]
 related_entity: [[3d-vision]]
 ---
 
@@ -67,3 +67,94 @@ https://t.co/NMYg1Gy8ar
 > Export note: expand failure: Command '['npx', '--no-install', '@steipete/bird', 'thread', 'https://x.com/KevinVaghasiya5/status/2135227113561284694', '--all', '--json']' timed out after 120 seconds
 
 ^[raw/articles/thread-KevinVaghasiya5-2135227113561284694.md]
+
+## Angelo: manual-first discipline studios and production handoffs
+
+[[jack-vinijtrongjit]]'s December 28, 2026 announcement describes [[angelo]] 4.0 as a Blender 5.3.1-based suite with 100+ new features, free/open source under GPL-2.0 across macOS, Windows and Linux, and 100% manual operation or an own AI plan, API key or $0 local model. Release, licence, platform, capability and numerical claims are unverified source description. The complete source sections below preserve every bullet; the linked launch film “Skybridge Over Neo-Harbor”, Website, What’s New and GitHub destinations are unavailable, with no shortened link resolved. ^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+| Execution-contract domain | Source-described input → operation → handoff | Evidence / acceptance boundary |
+|---|---|---|
+| Surface and splat authoring | GPU dirty-tile 4K/UDIM layers, imported Photoshop .abr brushes, smart materials and painterly strokes; photo rectification/tiling, conforming decals and live weathering; animated meshes → deforming splat rigs → 4DGS SPZ/PLY | Material, rest binding, 180° wrap and armature/shape-key/cloth deformation claims require artifact-level checks; no settings, samples or tests supplied. |
+| Shots and reviews | Log plates / OCIO/ACES / 32-bit STMaps → VFX/compositing/camera/lookdev → Nuke or DaVinci Fusion scripts, OTIO/EDL/dailies, background queue and HTML Director A/B sheets | Listed interfaces, not supplied scripts or verified comp compatibility. QR phone pairing and VRAM diagnosis are claimed, not tested. |
+| Environment and simulation | Native botany / formations / roads / facades → LOD/impostor/wind, RVO2 NavMesh crowds, cached whitewater and FFT-reactive GPU MoGraph → crowd VAT and OpenVDB sequences | Preserve species/formation/instance counts and backend lists below; zero external assets applies to TreeGen, not the entire suite. |
+| Geometry, engineering and print | UV/shape-key-preserving edits and cages → scan/game cleanup, shader translation and VAT; CAD/BIM revisions, sketches, LiDAR/floor plans → IFC4X3/STEP/IGES/3DM/DXF, interiors, dielines and multi-filament 3MF preparation | 3-Way Revision Sync and cross-engine translators are advertised contracts, not demonstrated lossless interchange or supported-version matrices. |
+
+^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+[[procedural-character-rigging-and-quality]] holds the complete adjacent Digital Humans and MoCap sections with their skeleton/avatar/motion handoffs. [[agent-native-3d-engines]] holds the full core/performance/archive/MCP/CLI section and unusual bundled-Codex parenthetical unchanged. These are Angelo's own announcement domains, not additions to Movez/Astra 3D Studio, Teddy, Kevin/Pascal, Simon, Bob or Ashen implementations. No workflow order between separate studios, setup commands, API/MCP schema, model endpoint, configuration, benchmark methodology or integration tests are supplied. ^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+### Exact source section: intro
+
+```text
+
+Angelo 4.0 is out — our biggest release yet with 100+ new features, discipline studios, and deep C++ / GPU engine upgrades, built on Blender 5.3.1.
+
+Free & open source (GPL-2.0) across macOS, Windows, and Linux — 100% usable manually without AI, or with your own AI plan, API key, or $0 local model.
+
+What’s new in Angelo 4.0:
+
+```
+
+^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+### Exact source section: 3D PBR Painting, Painterly, Decals, Weathering & 4DGS
+
+```text
+3D PBR Painting, Painterly, Decals, Weathering & 4DGS
+• 4K/UDIM GPU dirty-tile PBR Layer Painter (Metal, CUDA, HIP, oneAPI & CPU), 20 Smart Materials, triplanar projection, alpha stencils & native Photoshop .abr brush importer
+• 3D Painterly Brushstroke Studio (rest-bound Gouache, Watercolor, Oil, Dry-Brush & Ink Wash), Photo Peel rectification + seamless tiling, Curved Conform & Wrap Decals (up to 180°), and live procedural Weathering & Thin-Shell Decay
+• Animated Mesh-to-3DGS & Triangle-Bound Splat Rigs that deform live with armatures, shape keys & cloth (+ 4DGS SPZ/PLY export)
+
+```
+
+^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+### Exact source section: VFX Shot Studio, Matchmove, Lookdev & Render Queue
+
+```text
+VFX Shot Studio, Matchmove, Lookdev & Render Queue
+• VFX Shot Studio: OCIO/ACES, Log plates, 32-bit STMaps, Shadow Catcher Pro, one-click Nuke & DaVinci Fusion comp scripts, OTIO/EDL & dailies
+• Matchmove & Plate Compositing, 1/2/3-point Perspective Camera Match, Physical Camera rigs, QR-paired Phone Virtual Camera, Cinema Lookdev & Halation, 2D/3D Storyboards
+• Non-blocking Background Render Queue with self-contained HTML Director A/B Review Sheets & GPU VRAM Doctor
+
+```
+
+^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+### Exact source section: Nature, Crowds, GPU Simulations & 100K Audio-FFT MoGraph
+
+```text
+Nature, Crowds, GPU Simulations & 100K Audio-FFT MoGraph
+• TreeGen Native Botany (2,137 built-in species, zero external assets, LODs, octahedral impostors & UE Pivot Painter 2.0 wind) + Painterly Foliage Canopies
+• Procedural Crowd Studio (10 formations, sidewalks, GPU/CPU RVO2 NavMesh avoidance & crowd VAT export) + Procedural Roads & Modular Facades
+• Unified Simulation Cache Manager (OpenVDB sequences + Metal/CUDA/HIP/oneAPI/CPU whitewater) & 100K GPU-instanced MoGraph with Audio-Reactive FFT Spectrum Engine
+
+```
+
+^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+### Exact source section: Hard-Surface, SubD Cages, Cross-Engine Shaders & CAD/BIM/3D Print
+
+```text
+Hard-Surface, SubD Cages, Cross-Engine Shaders & CAD/BIM/3D Print
+• Persistent Preserve UVs, Soft Selection heatmaps, Apply Modifiers Keeping Shape Keys, CAD Zebra/Curvature/Draft-Angle shaders, Low-LoD SubD Control Cages & Reverse-SubD cleanup
+• AI/Scan-to-Game-Ready pipeline, Paintable Bake Skew Cage, Cross-Engine Shader Translator (Unreal/Unity/Godot/Three.js) & Vertex Animation Textures (VAT)
+• Agentic CAD/BIM/Revit Remodeling with 3-Way Revision Sync (IFC4X3, STEP, IGES, 3DM, DXF), 2D Parametric CAD Sketcher, LiDAR Point Cloud to BIM, Floor-Plan-to-BIM & One-Click Interior Shots, Packaging Dielines & Multi-Filament 3MF Maker Print Prep
+
+```
+
+^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+
+### Exact source section: Huge thank you to our GitHub contributors and bug reporters on 4.0: ClinicalSuppression, 0007heiniger-coder, orangewk, Alan Cervantes (4lxn), LinkesAuge, and k1yr5!
+
+```text
+Huge thank you to our GitHub contributors and bug reporters on 4.0: ClinicalSuppression, 0007heiniger-coder, orangewk, Alan Cervantes (4lxn), LinkesAuge, and k1yr5!
+
+Watch the 4.0 launch film ("Skybridge Over Neo-Harbor") & download free:
+Website: https://t.co/AnjNvMY7FS
+What’s New: https://t.co/qrztUMrSrU
+GitHub: https://t.co/bbvrvWWnVc
+```
+
+^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
+

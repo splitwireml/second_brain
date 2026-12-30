@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-29 | Total pages: 1429
+> Last updated: 2026-12-30 | Total pages: 1436
 ## Entities
 <!-- People, programs, organizations, products, models -->
 
@@ -21,8 +21,11 @@
 [[0xwast3]] — X creator writing about graph-first design for high-scale AI-agent workflows.
 [[21xfortuna]] — X creator documenting an AI-assisted property-listing walkthrough service for Airbnb hosts.
 [[AlphaSignalAI]] — title: AlphaSignal AI
+[[angelo]] — Source-described Angelo 4.0 Blender 5.3.1-based manual/optional-AI studio suite; full technical domain maps, archive/agent interfaces and unverified release/GPL/performance boundaries.
 [[Atenov_D]] — title: AtenovD
 [[Bomx-qwoted-seo-backlinks-skill]] — title: qwoted-seo-backlinks-skill
+[[cybersecguyx]] — The Cybersecurity Guy, author of the local passkey rollout thread; complete creator statements, source metadata and unverified provider/recovery/2FA claims linked into defensive domain supplements.
+[[jack-vinijtrongjit]] — Jack Vinijtrongjit (@juminoz), source author of the Angelo 4.0 announcement, linked to complete studio/human/motion/engine detail; role, licence, capability and release claims bounded.
 [[JayaGup10]] — title: JayaGup10
 [[KeshWelch]] — title: Kesh Welch
 [[MichLieben]] — title: "Michel Lieben"
@@ -651,7 +654,7 @@
 [[1-bit-bonsai-bitnet-fine-tuning]] — title: 1-bit Bonsai & BitNet b1.58 Fine-Tuning on RTX 40 Series
 [[12-rule-claude-md-template]] — title: 12-Rule CLAUDE.md Template
 [[14-second-ai-vlog-method]] — source-described three-scene synthetic-UGC vlog workflow with fixed casting and manual QC.
-[[3d-scene-generation]] — Source-separated 3D scene-generation hub, extended with Kevin's complete Pascal/Blender/Codex architectural-design guide offer and explicit unavailable-guide/prompt/file boundaries.
+[[3d-scene-generation]] — Source-separated scene-generation hub plus complete Angelo painting/splat, VFX/review, environment/simulation, CAD/BIM/print and launch-resource sections; exact features and handoffs remain unverified.
 [[3d-studio-blender-and-generated-asset-handoffs]] — Complete Blender/asset-supplier sections and literal prompts: layer scripts, 960px proofs, GLB/Cycles, Tripo rig/credits, fal/Higgsfield handoffs, VFX claims and loop-count/missing-prompt tensions.
 [[3d-studio-creator-clarifications-and-critical-replies]] — Movez creator/critical archive plus literal Jack-thread tool, PBR/lighting/material, playtest and skepticism replies with separate authorship.
 [[3d-studio-custom-cpp-film-renderers]] — Complete C++ style-library commands, ferry-film and C++17/BVH/TIMELINE prompts, independent audiovisual review and Metal triangle/SPP/36-tap/audio/timing claims.
@@ -685,7 +688,7 @@
 [[agent-governance-taste-and-public-trust]] — Source-attributed enterprise guardrails, agent-selected tools and alternative problem-solving taste, with naming, identity-product and societal-consent critiques.
 [[agent-memory-architecture]] — Agent-scale memory principles, dual-loop consolidation and a distinct Inline & Spill/Chain of Recall reference graph for continuous Router history, with long-term memory limits explicit.
 [[agent-memory-systems]] — Agent memory systems spanning bounded storage ladders, atomic-note ADD/UPDATE/DELETE/NOOP, exact JSON contracts, retention decay and post-session fact extraction.
-[[agent-native-3d-engines]] — Agent-native 3D engine evidence spanning construction/footprint, physics/assets and a separate unnamed Astra 6.3 creature engine: six exact creator bodies, default rigs/animation, fur/species/Fly and future-release/GPT Ada boundaries.
+[[agent-native-3d-engines]] — Agent-engine evidence with distinct Angelo manual-first suite, scene/archive, C++/GPU performance and Headless MCP/CLI contracts; bundled-Codex parenthetical preserved without compatibility inference.
 [[agent-native-apps]] — agent-facing products built from triggers, tools, markdown skills, and bounded permissions.
 [[agent-native-canvas]] — local file-based canvas pattern exposing visual artifacts to AI agents and persistent scripts.
 [[agent-orchestration-patterns]] — title: Agent Orchestration Patterns
@@ -753,7 +756,7 @@
 [[ai-productivity]] — AI productivity through voice-first accountability and KV's measured task triage, human judgment and full reusable Project/GPT/Gem instruction contract.
 [[ai-recursive-improvement-science-and-hardware]] — Complete weak/strong recursive-self-improvement criteria and hardware/software co-design and physics forecasts; evidence and implementation boundaries remain explicit.
 [[ai-review-management-service]] — title: AI Review Management Service
-[[ai-security-debt-and-transparency]] — Complete AI/security-debt and transparency commentary with defensive-coverage and insecure-generation criticisms, without exploit procedures or capability validation.
+[[ai-security-debt-and-transparency]] — AI security-debt and transparency commentary, with a separate linked defensive passkey deployment case and endpoint/session evidence boundaries.
 [[ai-side-hustle-models]] — AI side-hustle models with Parker's complete picks-and-shovels framing, seven-lane timeline/price cheat sheet and evidence limits, linked to exact delivery contracts.
 [[ai-travel-companion-landing-hero]] — full-viewport cinematic landing-hero pattern for an AI travel companion, with glassmorphic navigation and specified CTA micro-interactions.
 [[ai-ugc]] — synthetic-UGC category spanning reference-led remakes, persona portfolios, research-first ad factories, locked references, and frame-level QA.
@@ -920,6 +923,10 @@
 [[paid-ad-research-and-market-diagnosis]] — Organic-to-paid gate, Andromeda/broad-targeting claims, three offer vectors and market filters, story bible/why-they-buy sheet/PCP, awareness and sophistication stages, big idea and belief research.
 [[paid-ads-agency-funnel]] — High-ticket B2B paid-social funnel with broad targeting, VSL/application variants, lead routing, setters, and pre-call nurture.
 [[painterly-point-cloud-transitions]] — Painterly point-cloud scene transitions: complete creator root and attributed replies, stretched/textured brush-stroke particles, restored cloud/particle/model layers and explicit framework/release evidence limits.
+[[passkey-authentication-and-endpoint-boundaries]] — Complete authenticator/2FA/hardware-key, biometric/privacy, file-folder, PGP/SSH-adjacent and session-protection criticisms, preserving attribution without exploit or cryptanalytic inference.
+[[passkey-deployment]] — Defensive passkey rollout: complete enrollment steps, Google/Microsoft/Apple configuration claims, email-first priority and named-tool boundaries; source-attributed, not current verified instructions.
+[[passkey-fallback-and-service-support]] — Complete password/SMS fallback, provider-support, bank/Chase, Google–Reddit and PlayStation questions, 2027 forecast and 4-digit/2026 allegation; all claims attributed and unverified.
+[[passkey-recovery-and-shared-access]] — Complete device-loss, backup, new-phone, multi-device, caregiver, executor, emergency and joint-account bodies; author recovery assurances distinguished from missing provider-specific procedures.
 [[peptide-marketing-distribution]] — Peptide distribution via human UGC, AI slideshows, AI UGC, and a source-described Instagram appointment-lead variant.
 [[persistent-agent-runtime-control]] — Full-duplex start/stop event handoff, channel reply norms, stateless cloud compute/database state, BYOM endpoint daemons and an independent progress-aware Watchdog.
 [[personal-brand-establishment]] — Personal brand as repeated worldview, proof and deliberate PTL associations, including transformation-centered niche strategy and foundation-first execution.
@@ -935,7 +942,7 @@
 [[procedural-3d-scene-direction-prompts]] — Source-separated 3D direction briefs: full physical/time-budget prompts, asset-backed Koenji interactions and four complete Turkish giant prompts culminating in a timed 10-second shot; implementation and output claims bounded.
 [[procedural-browser-character-creation]] — Editable browser-human creation distinguishes image→tripo→astra cleanup, procedural parts and selfie/API-key identity input, with exact creator bodies and bounded fidelity/export evidence.
 [[procedural-character-release-effort-and-collaboration]] — Attributed quota/effort and reset rhetoric, evolving December 15–16 release promises, cleanup, future collaboration and tool-economics opinions; no verified repo, licence, spend or release.
-[[procedural-character-rigging-and-quality]] — Source-separated human/customizable-character and prompted-creature rig/quality evaluation; distinct Astra 6.3/pure-Three.js default-rig/animation claims with unavailable motion, fur, release and future-model evidence.
+[[procedural-character-rigging-and-quality]] — Character rigging/quality evidence with separate Angelo digital-human, eye/avatar and cross-platform capture/rigging contracts; complete release sections and mapping/engine boundaries retained.
 [[production-agent-fleets]] — Permanent production-agent fleet pattern: durable identity, shared-state stigmergy, repair/ship loops, institutional taste judges, exact human prompts and bounded founder evidence.
 [[production-ai-systems-foundations]] — Production AI foundations plus a distinct cache-aware context-engineering blueprint: Byte-0 prefix, Tree-sitter AST maps, hybrid retrieval, MMR and explicit context handoffs.
 [[programmatic-seo]] — Replicable SEO page patterns with an attributed human-reference-template variant, low-volume publishing guardrails, persistent artifacts and honest self-ranking boundaries.
