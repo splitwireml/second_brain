@@ -1,10 +1,10 @@
 ---
 title: 3D Scene Generation
 created: 2026-06-07
-updated: 2026-12-30
+updated: 2026-12-31
 type: concept
 tags: [3d, 3d-vision, 3dgs, gaussian-splatting, generation]
-sources: ["raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md", "raw/articles/thread-0xMovez-2133949526553567667.md", "raw/articles/thread-Jackmudr-2134188507887173799.md", "raw/articles/thread-simonxxoo-2134247581077426198.md", "raw/articles/thread-KevinVaghasiya5-2135227113561284694.md", "raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md"]
+sources: ["raw/articles/xarticle-how-to-make-realistic-3d-scenes-with-gpt-63-astra--2132481408660623437.md", "raw/articles/thread-0xMovez-2133949526553567667.md", "raw/articles/thread-Jackmudr-2134188507887173799.md", "raw/articles/thread-simonxxoo-2134247581077426198.md", "raw/articles/thread-KevinVaghasiya5-2135227113561284694.md", "raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md", raw/articles/thread-askKlaus-2138261673022804210.md]
 related_entity: [[3d-vision]]
 ---
 
@@ -158,3 +158,10 @@ GitHub: https://t.co/bbvrvWWnVc
 
 ^[raw/articles/xarticle-angelo-40-is-out-our-biggest-release-yet-with-100--2137482960945491989.md]
 
+## Secondary Reddit relay: WebGL environment, not an identified creator workflow
+
+[[askklaus]]'s December 30 thread explicitly says **“not mine” / “someone did in reddit”** (post 12). Its root relays **opus 5.6 and Astra 6.3**, **no blender or game engine**, **just webGL**, **5 days of work** and **all code**; post 2's source shortlink remains unresolved. The separate sound sentence says **suno**, then **remastered by astra**, with no audio version or method. No creator identity, implementation, prompt, code, source destination or media was inspected. ^[raw/articles/thread-askKlaus-2138261673022804210.md]
+
+[[webgl-scene-reproduction-and-model-roles]] preserves complete model-role/source/prompt/play/code/FPS questions and suggestions for Fable 5.2/Unity, keeping Aimers's code-sound/engine anecdote and Genesis AI's distinct Claude/Genesis AI/Opus 5.5/Opus 5.6/Fable/Sonnet/Sol/Qwen4 game separate. No dual-model initial-world/refinement handoff, FPS figure, raw-WebGL implementation, Three.js/SDF/WebGPU, asset policy, renderer setting or release is inferred. ^[raw/articles/thread-askKlaus-2138261673022804210.md]
+
+[[webgl-scene-playability-and-audience-critique]] retains complete video-versus-game criticism, @lexx_aura/shader/lighting comparison, artifact-quality objections, future gameplay requests and attributed Kiki/Ghibli/IP reactions. These are textual evidence boundaries, not quality inspection, an identified original, a legal determination or proof of playability. ^[raw/articles/thread-askKlaus-2138261673022804210.md]

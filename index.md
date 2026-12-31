@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-30 | Total pages: 1436
+> Last updated: 2026-12-31 | Total pages: 1458
 ## Entities
 <!-- People, programs, organizations, products, models -->
 
@@ -16,19 +16,11 @@
 [[0xkenny1st]] — Kenny1st (@0xKenny1st), an X creator sharing source-described Claude skill-pack workflows for AI-generated 3D-scroll hero sections.
 [[0xmorlex]] — Morlex (@0xMorlex), source author of a short public skill-library promotion; Lauren/SpaceXAI affiliation and Grok Bot installation claims remain attributed, with the image unavailable.
 [[0xmovez]] — Movez course author and separate workshop/repository provenance, now linked to Jack’s secondary account with quota and anecdote attribution boundaries.
+[[0xprobabillity]] — 0xProbability (@0xProbabillity), source author of GlassDash launch and beta/platform clarifications; full creator bodies retain tentative research and unverified access claims.
 [[0xrishi]] — Rishi, source author of OpenGame GUI reference retrieval and game-vs-web interface polish; founder identity not inferred.
 [[0xsero]] — X creator documenting VRAM-bucketed local-model recommendations and hardware-fit tradeoffs.
 [[0xwast3]] — X creator writing about graph-first design for high-scale AI-agent workflows.
 [[21xfortuna]] — X creator documenting an AI-assisted property-listing walkthrough service for Airbnb hosts.
-[[AlphaSignalAI]] — title: AlphaSignal AI
-[[angelo]] — Source-described Angelo 4.0 Blender 5.3.1-based manual/optional-AI studio suite; full technical domain maps, archive/agent interfaces and unverified release/GPL/performance boundaries.
-[[Atenov_D]] — title: AtenovD
-[[Bomx-qwoted-seo-backlinks-skill]] — title: qwoted-seo-backlinks-skill
-[[cybersecguyx]] — The Cybersecurity Guy, author of the local passkey rollout thread; complete creator statements, source metadata and unverified provider/recovery/2FA claims linked into defensive domain supplements.
-[[jack-vinijtrongjit]] — Jack Vinijtrongjit (@juminoz), source author of the Angelo 4.0 announcement, linked to complete studio/human/motion/engine detail; role, licence, capability and release claims bounded.
-[[JayaGup10]] — title: JayaGup10
-[[KeshWelch]] — title: Kesh Welch
-[[MichLieben]] — title: "Michel Lieben"
 [[_bschmidtchen]] — title: "bschmidtchen"
 [[_heyrico]] — title: "heyrico"
 [[above-spec]] — title: AboveSpec
@@ -56,6 +48,7 @@
 [[alex-ziskind]] — title: Alex Ziskind
 [[alex_whedon]] — title: alexwhedon
 [[alexeixbt]] — Alexei (@alexeixbt), X article author documenting repeated-game boundaries, Tit for Tat reciprocity, and aggregate rather than round-by-round dominance.
+[[AlphaSignalAI]] — title: AlphaSignal AI
 [[alton-syn]] — title: Alton Syn
 [[alventra-marketing]] — Local-SEO agency whose source-described Cowork/Grok 20-prompt service spans audits, optimization and monthly execution; 22-prompt public extension remains distinct.
 [[an_engineer_log]] — title: "An Engineer's Log"
@@ -65,6 +58,8 @@
 [[andrej-karpathy]] — title: Andrej Karpathy
 [[andrew-dizenzo]] — andy (@andrew_dizenzo), source author claiming Opus 5.6 code-authored AAA character models, with complete creator bodies and unresolved code/prompt/product/Discord offers.
 [[andrus-better-stack]] — title: Andrus (Better Stack)
+[[angelo]] — Source-described Angelo 4.0 Blender 5.3.1-based manual/optional-AI studio suite; full technical domain maps, archive/agent interfaces and unverified release/GPL/performance boundaries.
+[[anshuc]] — Anshu (@anshuc), source author of an unnamed Emerald emulation/Metal graphics experiment; source-separated swarm priority/age scheduling, Pixal3D quality and apparently $7k/quota accounts remain unverified.
 [[anson-lin]] — Founder-content operator documenting repeatable X post formats: numbers, scars, build logs, proof receipts, contrast hooks, and outlier reuse.
 [[anstapnever]] — anstap (@anstapnever), source author of a twenty-entry GPT-6.3 Astra/Codex 3D/game toolkit tier list and reusable-repo clarification; engineer identity and capability claims unverified.
 [[anthropic]] — title: Anthropic
@@ -80,9 +75,11 @@
 [[ashen-engine]] — Source-described Ashen Engine/Ashen Core game engine; code-only physics, separate core/feature release, effort and Mac/Claude support claims unverified.
 [[ashpreet-bedi]] — title: Ashpreet Bedi
 [[ashwin-gopinath]] — title: Ashwin Gopinath
+[[askklaus]] — Klaus (@askKlaus), explicit secondary relay of another Reddit creator’s Opus 5.6/Astra 6.3 WebGL environment; non-ownership, separate Suno/Astra audio and unresolved source preserved.
 [[askokara]] — title: askOkara
 [[astra-3d-studio]] — Source-described 0xCodez-hosted code-only five-study 3D workshop: Node brief/doctor/three-pass capture, six-owner contracts and optional Blender/Unreal adapters; ownership/availability unverified.
 [[astra-bertelli]] — title: Astra Bertelli
+[[Atenov_D]] — title: AtenovD
 [[automation]] — title: Automation
 [[autoreason]] — title: Autoreason
 [[autoresearch]] — autonomous experiment loop spanning ML training and AI copy testing, with bounded agent-driven evaluation and researcher-steered next experiments.
@@ -110,6 +107,7 @@
 [[bloggersarvesh]] — Sarvesh Shrivastava, Alventra founder and source author of Claude/Cowork and Grok Bot-branded browser-SEO prompt systems; product/ranking claims remain attributed.
 [[bndrw88]] — Andrew (@bndrw88), source author of Bob’s four-post agent-engine announcement; product identity, Rattle attribution and speed/memory/file-size comparisons remain unverified.
 [[bob-3d-engine]] — Bob, a source-described 1.35mb/1.35 MB agent 3D engine with lights/path tracing and claimed Blender/Sculta advantages; repository, runtime and benchmarks unavailable.
+[[Bomx-qwoted-seo-backlinks-skill]] — title: qwoted-seo-backlinks-skill
 [[bonsai-27b]] — source-described ternary-compressed Qwen3.6-27B candidate for constrained VRAM; fit claims are contested.
 [[boring-localseo]] — title: Boring Local SEO
 [[borja]] — Borja (@borjafat), Distribb operator and X creator documenting practical AI visibility audits and SEO automation.
@@ -160,6 +158,7 @@
 [[coreyganim]] — title: coreyganim
 [[creatorpascal]] — Pascal — X creator whose four export-failed bare-URL bookmarks are tracked as recurring [[link-post]] provenance.
 [[cryptowluha]] — wluha (@cryptowluha), author of a twenty-repo Astra/Codex game-studio palette; complete article, six groups, snapshot stars and unresolved-link/guide boundaries preserved.
+[[cybersecguyx]] — The Cybersecurity Guy, author of the local passkey rollout thread; complete creator statements, source metadata and unverified provider/recovery/2FA claims linked into defensive domain supplements.
 [[cyrilXBT]] — X creator covering AI operating systems, Obsidian workflows, Hermes settings, and finish-line-first multi-agent architecture.
 [[dami-defi]] — title: Dami-Defi
 [[dan-greenheck]] — Dan Greenheck (@dangreenheck), source-attributed creator of Water Pro v4; months of rendering work, device profiling, shoreline detail and starter-pack plans remain bounded claims.
@@ -241,6 +240,7 @@
 [[gippp69]] — Gipp (@gippp69), source author documenting cache-aware Sonnet 5.5/Opus 5.5 task economics, usage accounting, and early clean handoffs.
 [[gittend0x]] — title: GitTrend
 [[gkisokay]] — title: Graeme
+[[glassdash]] — GlassDash, source-described Tesla-style mobile dashboard; launch features, platform/beta tensions, hardware/navigation criticism and unanswered integration requests remain attributed and unverified.
 [[glitchy]] — Source-described affiliate offer/library platform for physical-product sale commissions and separate creator affiliate branches.
 [[glm-ocr]] — title: GLM-OCR
 [[goguma-93]] — GoGuMa (@Goguma_93), source author of a seven-stage pose-corrected motion pipeline; Astra credit and quality claims remain attributed, with export timeout and unavailable videos.
@@ -303,10 +303,12 @@
 [[itsjoaki]] — title: Joaki
 [[itsreallyvivek]] — title: vivek
 [[jack]] — source author of the Buzz launch article on shared human/agent workspaces.
+[[jack-vinijtrongjit]] — Jack Vinijtrongjit (@juminoz), source author of the Angelo 4.0 announcement, linked to complete studio/human/motion/engine detail; role, licence, capability and release claims bounded.
 [[jackmudr]] — Jack (@Jackmudr), Chinese curator of Movez’s 3D workflow; literal root/clarifications and numerical/authorship limits, distinct from @jack.
 [[jacob-klug]] — Jacob Klug (@Jacobsklug), X article author documenting spec-driven autonomous coding loops with verifiers, trackers, and parallel runs.
 [[jakezward]] — Jake Ward (@jakezward), source author of a single-Google-AI-Overview, seven-day tracking, AI-pattern, citation-analysis, and page-building workflow.
 [[jay-yang]] — Jay Yang (@Jayyanginspires), source author of the 2027 marketing playbook linking future-demand associations, organic angle validation, copy frameworks and paid creative economics.
+[[JayaGup10]] — title: JayaGup10
 [[jayanth]] — title: Jayanth
 [[jenni-ai]] — Brand/client in Matt's UGC guide, with source-described $1M MRR, distinct attributed video-revenue anecdotes, and a 40-follower promotional-post gate.
 [[jev]] — TypeSafe AI System One model for typed, calibrated agent decisions rather than text generation.
@@ -321,6 +323,7 @@
 [[kamilpyc]] — Kamil Pyć, Skyfall author and publisher of the Gemma 4 E2B/Core AI desktop-action fine-tune; launch claims separated from primary corroboration.
 [[kangwook-lee]] — title: Kangwook Lee
 [[kanikabk]] — title: Kanika
+[[KeshWelch]] — title: Kesh Welch
 [[kevin-vaghasiya5]] — Kevin (@KevinVaghasiya5), source author of a free 18-page architectural-design guide promotion with Pascal/Blender/Codex roles; guide, prompts and files unavailable after a 120-second export timeout.
 [[khairallah-ai-agents-team]] — title: khairallah-ai-agents-team
 [[khairallah-al-awady]] — X creator focused on practical AI system design, from multi-agent courses to file-based loop and operating-doc workflows.
@@ -384,6 +387,7 @@
 [[michaelzguo]] — title: Michael Guo
 [[michel-lieben]] — Michel Lieben (@MichLieben), ColdIQ founder documenting API-led GTM and a complete five-step/15-day cold-email course with explicit human, evidence and deliverability gates.
 [[michele-catasta]] — Replit AI leader and X author writing about continual-learning loops for coding agents.
+[[MichLieben]] — title: "Michel Lieben"
 [[mightyking]] — X creator @mightyking identified in the local source as Stav Zilbershtein; source-described AI static-ad animation workflows.
 [[minimax]] — title: MiniMax
 [[minimax-m27]] — title: MiniMax-M2.7
@@ -516,6 +520,7 @@
 [[sajjaad-khader]] — title: sajjaad khader
 [[sam3-image]] — title: sam3-image
 [[sari-vz]] — X creator (@Sari__vz) sharing a curated UI/UX resource stack for Claude Code/Codex projects.
+[[satya-nadella]] — Satya Nadella (@satyanadella), author of a five-principle human-agency/AI-impact essay; exact external-model agent controls and historical/linked-source evidence limits retained.
 [[satyam-sales]] — title: Satyam Sales
 [[scenario]] — Scenario (@Scenario_gg), source publisher and music/sound-effects platform for Kinetic Film; MCP-generated audio remains separate from locally code-authored motion.
 [[scout]] — title: Scout
@@ -654,7 +659,7 @@
 [[1-bit-bonsai-bitnet-fine-tuning]] — title: 1-bit Bonsai & BitNet b1.58 Fine-Tuning on RTX 40 Series
 [[12-rule-claude-md-template]] — title: 12-Rule CLAUDE.md Template
 [[14-second-ai-vlog-method]] — source-described three-scene synthetic-UGC vlog workflow with fixed casting and manual QC.
-[[3d-scene-generation]] — Source-separated scene-generation hub plus complete Angelo painting/splat, VFX/review, environment/simulation, CAD/BIM/print and launch-resource sections; exact features and handoffs remain unverified.
+[[3d-scene-generation]] — Source-separated scene-generation hub with complete Angelo domains and an explicitly secondary Reddit/WebGL relay, linked to model-role/reproduction and playability/critical evidence without a merged stack.
 [[3d-studio-blender-and-generated-asset-handoffs]] — Complete Blender/asset-supplier sections and literal prompts: layer scripts, 960px proofs, GLB/Cycles, Tripo rig/credits, fal/Higgsfield handoffs, VFX claims and loop-count/missing-prompt tensions.
 [[3d-studio-creator-clarifications-and-critical-replies]] — Movez creator/critical archive plus literal Jack-thread tool, PBR/lighting/material, playtest and skepticism replies with separate authorship.
 [[3d-studio-custom-cpp-film-renderers]] — Complete C++ style-library commands, ferry-film and C++17/BVH/TIMELINE prompts, independent audiovisual review and Metal triangle/SPP/36-tap/audio/timing claims.
@@ -679,13 +684,13 @@
 [[agency-client-acquisition]] — zero-budget agency acquisition via warm contacts, proof, content, and outbound.
 [[agency-pricing-no-case-studies]] — title: Agency Pricing No Case Studies
 [[agent]] — title: AI Agent
-[[agent-assisted-3d-animation-and-game-toolkit]] — Source-separated 3D/game palettes: anstap tier list, wluha six-group twenty-repo snapshot and Alex ten-repo engine/MCP/asset supplement, with exact bodies, unresolved destinations and evidence boundaries.
+[[agent-assisted-3d-animation-and-game-toolkit]] — Source-separated 3D/game tool palettes and an attributed emulation/Metal remaster case, with exact workflow, model/token and asset/release evidence boundaries.
 [[agent-authorized-behavior-investigation]] — Authorized one-feature behavior tracing for cloud agents: exact REA MCP setup distinctions, evidence schema, legal rails, open-source fallback and unexecuted Notes example.
 [[agent-engine-release-and-accessibility]] — Agent-engine core versus feature release, one-night/45-minute effort tension, no-GPU/laptop rhetoric, guided asset generation and absent tutorial/fork-support evidence.
 [[agent-friendly-xcode-projects]] — project substrate for agent-operated Apple apps: low-noise builds, focused tests, runtime logs, safety rules, and local documentation.
 [[agent-game-engine-and-mcp-handoffs]] — Engine/MCP/asset handoff palette with ten exact repo labels, roles, stars and shortlinks; full creator and technical/critical replies, 455K versus 455.6K tension, absent demos and prospective model re-run.
 [[agent-game-physics-and-asset-evidence]] — Agent-game physical behavior versus asset/visual completeness: complete Ashen creator/Ilya, modeling/texturing and critical box-car/driver evidence, with bounded comparisons.
-[[agent-governance-taste-and-public-trust]] — Source-attributed enterprise guardrails, agent-selected tools and alternative problem-solving taste, with naming, identity-product and societal-consent critiques.
+[[agent-governance-taste-and-public-trust]] — Agent governance, taste and public trust, with Nadella’s separate model-external identity, task-limited access, readable activity record and authorized emergency-brake requirements.
 [[agent-memory-architecture]] — Agent-scale memory principles, dual-loop consolidation and a distinct Inline & Spill/Chain of Recall reference graph for continuous Router history, with long-term memory limits explicit.
 [[agent-memory-systems]] — Agent memory systems spanning bounded storage ladders, atomic-note ADD/UPDATE/DELETE/NOOP, exact JSON contracts, retention decay and post-session fact extraction.
 [[agent-native-3d-engines]] — Agent-engine evidence with distinct Angelo manual-first suite, scene/archive, C++/GPU performance and Headless MCP/CLI contracts; bundled-Codex parenthetical preserved without compatibility inference.
@@ -694,6 +699,8 @@
 [[agent-orchestration-patterns]] — title: Agent Orchestration Patterns
 [[agent-product-discovery-prompts]] — Exact Scout, Pain Miner and Competitor Mapper prompt contracts with bounded public research, CSV/table schemas, complaint scoring and explicit evidence gaps.
 [[agent-product-strategy-gates]] — Evidence-to-product decision gates using JTBD, Blue Ocean, Zero to One and 7 Powers, with CEO challenge modes, exact strategy prompts and unenforced-routing boundaries.
+[[agent-remaster-model-and-token-evidence]] — Source-separated 10B-token/$200/reset account and later apparently $7k claim, twice-exhausted Astra quota in 24 hours and Opus/demo-video exhaustion; no reconciled bill or normal quota entitlement.
+[[agent-remaster-swarm-workflow]] — Inventory/style-calibrated remaster swarm, native-Mac and merge-first tradeoffs; full priority/age scheduler, recursive-backlog, coverage-audit, TDD, simslim and Codex/persistence-mode questions with evidence limits.
 [[agent-saas-playbook]] — Productized agent business model: sell completed work rather than software seats by choosing paid workflows, shadowing humans, wrapping bounded autonomy with evals/logs/approvals, and selling pilots before productizing.
 [[agent-seo-citation-outreach]] — Full evaluation-query fan-out, honest third-party outreach and comparison-page prompts 16–18, with local/video interfaces, GEO exclusions and attributed case-study limits.
 [[agent-seo-context-and-data]] — Paul Vengeons’s exact SEO context/process and connected-data contracts, with a distinct Nicholas Dulait four-layer memory variant and preserved interface boundaries.
@@ -702,7 +709,7 @@
 [[agent-seo-publishing-and-links]] — Complete removal-diff approval and internal/homepage/deeplink prompts 12–15; exact anchors, top-three page evidence, authority timing and anti-fabrication safeguards.
 [[agent-seo-review-loop]] — Literal 90-day review, five-task Monday loop, six part acceptance checks and complete weekday/next-week plan; publishing limits, delay claims and evidence caveats preserved.
 [[agent-skills-framework]] — title: agent-skills-framework
-[[agent-swarm]] — title: Agent Swarm
+[[agent-swarm]] — Inventory/style-calibrated swarm patterns and source-bounded priority-versus-age backlog scheduling, with deferred-review, coverage and concurrency caveats.
 [[agent-teams]] — 2027 virtual-department prediction and terminology; source-attributed December 2026 extension with full linked domain evidence.
 [[agent-web-stack]] — title: Agent Web Stack
 [[agentic-organization-design]] — Agentic departments, smaller organizational shards and evals-versus-roadmaps proposals, with private-skill, verification and incumbent-diffusion counterpoints.
@@ -835,6 +842,8 @@
 [[dormant-account-distribution-arbitrage]] — claimed strategy of buying aged dormant X accounts as pre-existing distribution infrastructure for faceless niche pages.
 [[dua]] — Source-attributed Islamic supplication and repentance collection preserving Arabic, transliterations, translations, tawbah/dhikr/fasting practices and stated Quran/hadith references without theological verification.
 [[ecommerce-funnel-training]] — Six-stage DTC subscription funnel with pain-point pages, listicle pre-sell variants, quiz capture, aggressive early nurture, and education-first retention.
+[[emulator-memory-to-metal-renderer]] — Emulated-ROM memory versus custom Metal renderer; exact creator clarifications, eight-direction objection, emulator/state-mapping questions, per-type animation and unverified third-party comparison.
+[[emulator-platform-and-porting-requests]] — Exact unfulfilled analog pocket, Samsung s25, Switch 2, Steam Deck, 3ds, recomp launcher, Duo, Delta, Android/apk, PC/control, VR, Japanese and Xbox Rog Ally X requests; creator Mac/iOS support remains separate.
 [[enterprise-ai-failure-modes]] — Enterprise deployment failure taxonomy with a provider-attributed department-led transformation framework, gated rollout, anonymous case outcomes and unverified external-report claims.
 [[enterprise-ai-readiness-gap]] — Capability, understanding and deployment are different gaps; source-attributed December 2026 extension with full linked domain evidence.
 [[eval-engineering]] — Evals versus roadmaps is a question, not an evaluator design; source-attributed December 2026 extension with full linked domain evidence.
@@ -856,6 +865,13 @@
 [[game-glossary-rendering-and-materials]] — Exact rendering/material/animation definitions and prompts for atlases, instancing, LOD, filtering, blending, fog, PBR, shadows, shaders, UVs and depth, plus the Instant-Beauty stack.
 [[game-glossary-runtime-and-performance]] — Complete timing, collision and runtime-allocation definitions and prompts, retaining frame-pacing thresholds, pooling/spatial partitioning, CCD and the Smooth 60 FPS stack.
 [[game-glossary-world-ai-and-progression]] — World-building, enemy decision/pathing and progression definitions with complete prompts for grayboxing, terrain, navigation, procedural seeds, config tables, ECS/events, patrols, loot and XP.
+[[game-remaster-assistant-request-provenance]] — Complete bounded @grok/@Grok and @bot requests about truth, downloading, phone 17/Macbook compatibility and hypothetical copyright damages; no responses or integrations supplied.
+[[game-remaster-authenticity-and-reproduction]] — Complete competing authenticity, paid-promotion, fake-video and no-repository allegations plus unresolved code/gameplay requests; no independently inspected game, code or media.
+[[game-remaster-comparisons-and-extension-requests]] — Named fan/game comparisons and future extension wishes retained as requests, not current support: Johto/HG-SS, Golden Sun, Zelda, Chrono Trigger, TGOM, pokedaisy, ORAS/BDSP and other source titles.
+[[game-remaster-game-and-pack-requests]] — Prospective games, fan packs and battle requests, including exact shining/brilliant-title distinctions and Pokémon Stadium first-three-generation/move/team wishlist; no shipped support.
+[[game-remaster-legal-and-distribution-reactions]] — Attributed Nintendo/legal-risk, copyright, leak/torrent and release-disbelief rhetoric; no legal determination, threat endorsement or distribution advice.
+[[game-remaster-release-and-asset-provenance]] — Creator release intentions and ROM/asset exclusions, with separate harness/prompts-as-skill proposal, trees/houses versus Pokémon/character uncertainty and unresolved public access; no release or legal assurance.
+[[game-remaster-visual-quality-and-authorship]] — Exact visual/style, sprite-versus-3D, coverage, Milotic, per-type cocoon, trailer-prompt, authorship and soulless/slop critiques, including 1:11, 0:52, 1000x and ten-minute rhetoric.
 [[game-theory-life-strategy]] — practical game-theory framework extended with iterated-game cooperation, protected boundaries, Tit for Tat, and long-term aggregate dominance.
 [[game-ui-reference-grounding]] — Ground game UI briefs in game/type/style references, tactile/audio/motion criteria, and generated-versus-real-footage provenance.
 [[gaussian-splatting]] — Gaussian-splatting topic with source-separated painterly transitions and unverified Claude/video/mote reader comparisons to Tykra’s procedural SDF footage.
@@ -864,7 +880,7 @@
 [[generative-ui]] — Runtime interface patterns and protocol distinctions, with a source-attributed OpenUI/OpenRouter controlled-component recipe, setup commands, streaming/state boundaries and bounded model comparisons.
 [[glitchy-ai-income-system]] — Glitchy affiliate loops spanning Adaptive/MakeUGC, appointment leads, animation/CPI and physical-product offer selection with attributed payouts/EPC handoffs.
 [[goal-primitive]] — outcome-contract primitive for Claude Code/Codex/Hermes workflows: specify finish line, evidence, scope constraints, stop rules, and retry caps so agents iterate until verified or budget-exhausted.
-[[graph-engineering]] — dependency-first design for parallel AI-agent graphs, layered fan-in, and failure-aware orchestration.
+[[graph-engineering]] — Dependency-first graphs and failure accounting, with source-bounded inventory coverage, nine-gap audit objection and priority/age backlog proposal; no inspected coverage graph or implemented scheduler.
 [[grok-imagine-short-film-pipeline]] — source-specific Grok Imagine pipeline for beat bibles, reference assets, sealed prompts, generation, transitions, and editing.
 [[gtm-engineer]] — GTM engineering across the revenue team, with a detailed twelve-workflow acquisition taxonomy, shared enrichment/scoring core, and tiered sales handoffs.
 [[hermes-agent-24-7-automation-patterns]] — always-on Hermes patterns spanning schedules, memory, skills, retries, and a source-described Reddit research-to-draft review loop.
@@ -872,6 +888,7 @@
 [[hermes-tool-plugin-architecture]] — Hermes extension architecture plus a bounded MCP + Skill + desktop-presentation integration pattern, preserving the complete Meshy announcement and planned-launch evidence limit.
 [[higgsfield-claude-creative-agency]] — Claude + Higgsfield creative-production stack with model access, reference injection, tracking, skills, scheduled generation, and a UGC factory branch.
 [[html-as-agent-output-format]] — HTML as browser-native agent output, including source-described model-driven interactive explanation machines and deterministic recording contracts.
+[[human-agency-and-ai-impact]] — Five-principle AI-impact framework: invention-to-impact, outcome measures, human authority, learning institutions and cross-border cooperation; full attributed essay, exact controls and unprovided five-step boundary.
 [[human-in-the-loop]] — workflow architecture placing human judgment at goals, constraints, sampling, audit evidence, and final verdict checkpoints rather than every AI action.
 [[human-nature-meta-skill]] — Dan Koe framework treating human nature as the durable meta-skill beneath AI-era skills: survival, identity, and progress tensions translated into persuasion levers.
 [[hybrid-native-and-browser-rendering]] — Separates standard-material scene authoring, WebGPURenderer drawing and native hardware-traced lighting from browser rasterization; literal ThreeRT critic/bindless evidence retained.
@@ -899,7 +916,10 @@
 [[metacognition-human-ai-systems]] — computational-debugging framework for the human half of human–AI work: operating level, search phase, reality contact, and budget.
 [[mixture-of-experts]] — Sparse expert routing with source-bounded inference-time calibration, original-coefficient correction and unresolved quality/runtime/throughput replication disagreement.
 [[mobile-app-organic-virality]] — Organic mobile-app acquisition from visual ideas and repeatable short-form formats, including AI-assisted account portfolios, website format research, hook tests, human review, VA reporting and conflicting warmup prescriptions.
-[[model-agnostic-agent-harness]] — Model-swappable harness scaffolding with task-specific refinement and a distinct continuous event-driven Router/Worker, asynchronous runtime, BYOM/state and Watchdog architecture proposal.
+[[mobile-dashboard-device-and-navigation-feedback]] — Device-form-factor and regional navigation feedback: complete camera, OBD2, orientation, mapping, lifecycle and hardware requests, with numeric anecdotes and unverified reproduction boundaries.
+[[mobile-dashboard-platform-and-beta-access]] — Separate native mobile beta access, projected-car interfaces, full-Android head units and music integration; complete creator/platform/access bodies retain unresolved support and availability tensions.
+[[mobile-dashboard-value-trust-and-cost-evidence]] — Dashboard value, privacy, cost and evidence gates: complete launch/critical/numeric bodies and bounded bot/Grok requests; Tesla-style road vision is not verified vehicle control.
+[[model-agnostic-agent-harness]] — Model-swappable harness scaffolding and refinement, continuous Router/Worker designs, and source-bounded emulator-remaster control lessons without an available harness implementation.
 [[model-context-protocol]] — MCP protocol and tool-interface topic, extended with the complete TRELLIS.2 Turbo browser-versus-MCP excerpt, five unresolved links and exact thread-export timeout.
 [[model-driven-interactive-explanations]] — Model-driven HTML explanation machines: ten exact prompts, causal model and step interactions, still/frame checks, seeked recording/audio, isolated parallel builds, publishing and parameter exploration.
 [[model-self-evolution]] — Weak versus strong recursive self-improvement; source-attributed December 2026 extension with full linked domain evidence.
@@ -907,7 +927,7 @@
 [[moe-topk-calibration-routing-evidence]] — MoE calibration routing evidence: full Chinese root, original-top-eight denominator correction, claimed paper origin, source-specific interfaces and unverified memory/portability speculation.
 [[moe-topk-norm-calibration]] — Shared MoE top-k calibration method with separately attributed SGLang interfaces, coefficient/denominator correction, root metrics and conflicting reproduction evidence.
 [[motion-website-service-playbook]] — source-described productized motion-website workflow using Higgsfield MCP, Claude/Claude Code, reusable skills, and niche-specific reskinning.
-[[multi-agent-orchestration]] — Multi-agent coordination across handoffs, fleets, Router/Worker designs and a bounded self-organizing code-to-video crew claim; implementation and evidence boundaries retained.
+[[multi-agent-orchestration]] — Multi-agent coordination across gated handoffs, fleets and continuous routers, plus a source-bounded inventory/style-calibrated game swarm with contrasting deferred-review policy.
 [[multilingual-faceless-product-arbitrage]] — AI-assisted expansion of faceless digital products into underserved language markets with native review, local pricing, and local operators.
 [[niche-specificity-digital-product]] — Niche-specificity framework extended with portfolio-scale quantitative screening of pain, competition, intent, and willingness to pay.
 [[obsidian-ai-second-brain]] — Obsidian plus AI-agent pattern for persistent, local Markdown context and business-vault memory.
@@ -931,6 +951,7 @@
 [[persistent-agent-runtime-control]] — Full-duplex start/stop event handoff, channel reply norms, stateless cloud compute/database state, BYOM endpoint daemons and an independent progress-aware Watchdog.
 [[personal-brand-establishment]] — Personal brand as repeated worldview, proof and deliberate PTL associations, including transformation-centered niche strategy and foundation-first execution.
 [[persuasive-writing-hooks-and-structure]] — Five Cs, hook benefit×relevance×credibility/effort model, What-Why-How, But-Therefore and who-what-when-how CTA contracts with every literal example.
+[[pixal3d]] — Pixal3D model-card setup plus separately attributed on-device/cartoon use and lower-quality-than-Tripo/Meshy judgment; no verified shared revision, device backend or output contract.
 [[pixel-scene-delivery-and-installation]] — Complete Pixel Valley example, exact install fence and paths, Modes A/B/C, zero-API relay, malformed Pixel Barista module catalog, present limitations and future roadmap.
 [[pixel-scene-domino-and-layering]] — Complete stages 2–4: 5.25× domino refinement, V5.1 DP/V5.2 seams, exact erosion parameters, SHA-256 Clean Plate patches, character/water/export and 104-asset claims.
 [[pixel-scene-greybox-and-style]] — Complete stages 0–1: V6.0 Three.js 7-pass/six-export-group discrepancy, Depth16/navigation/scale and storybook or woodland C0 pilot approval with exact parameters.
@@ -976,6 +997,7 @@
 [[training]] — LLM training from pretraining through fine-tuning and reinforcement learning, with held-out evaluation.
 [[ugc]] — UGC category with Matt's detailed conversion-first four-stage human-creator workflow: format-first research, warmup, product-payoff hooks, comments, and portfolio propagation.
 [[ui-design]] — UI design principles and practical AI-assisted resource stack spanning design skills, component libraries, and UX heuristics.
+[[user-experience]] — User-experience discipline with a source-bounded mobile-dashboard case separating first-use access, platform compatibility, lifecycle behavior, regional navigation and trust from visual similarity.
 [[vibe-coding-landing-pages]] — layered prompting and reference-driven AI workflow for building and polishing landing pages.
 [[video-driven-mesh-animation]] — Bounded video-to-animated-mesh versus existing-model motion contracts, complete ActionMeshV2 source post, claimed topology/UV/texture preservation and unverified Blender handoff.
 [[video-generation]] — AI video generation models and reference-first, shot-specific production workflows.
@@ -986,7 +1008,9 @@
 [[wealth-day-balance-sheet-and-zero-audit]] — Wealth Day Blocks 0–3 with literal net-worth/runway/freedom/savings formulas, Alex figures, Enough prompt, complete Zero Audit, US-tax caveats and first-timer/veteran paths.
 [[wealth-day-decision-cards-and-crash-manual]] — Wealth Day Blocks 6–8 with all seven decision-card fields, complete Crash Letter prompts/urgent exceptions, Alex and blank Operating Manuals, and annual review questions.
 [[wealth-day-investor-audit-and-portfolio]] — Wealth Day Blocks 4–5: exact cash-flow-matched XIRR benchmark method, all six scored prompts/cutoffs, four portfolio layers, sleeve limits, Alex automation and evidence constraints.
-[[web-photorealism-camera-and-lighting]] — Source-separated camera/lighting realism and ThreeRT renderer-level lighting route, with native-versus-browser capability boundaries and unverified claims explicit.
+[[web-photorealism-camera-and-lighting]] — Source-separated camera/lighting and ThreeRT routes, plus a bounded WebGL relay’s shader/lighting comparison and unverified rendered-demo/FPS questions; no inferred renderer recipe.
+[[webgl-scene-playability-and-audience-critique]] — Complete video-versus-game, shader/lighting/@lexx_aura comparison, quality, Kiki/Ghibli and legal/originality audience reactions; media, identity, playability and legal conclusions unverified.
+[[webgl-scene-reproduction-and-model-roles]] — Complete source/prompt/model-role/FPS questions, Fable 5.2/Unity suggestions and separate Aimers code-sound, Genesis AI game-stack and engagement-numeric anecdotes; no recovered implementation.
 [[x-organic-b2b-sales]] — X/Twitter content-to-inbound framework now extended with founder post formats: build logs, failures, value posts, receipts, contrast hooks, and milestone chapters.
 [[xarticle-httpstcooyx7sflxbj-2074526361159626959]] — Export-failure placeholder for a Shubham Saboo X article whose local bookmark export retained only metadata and a t.co shortlink.
 

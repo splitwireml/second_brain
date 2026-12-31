@@ -1,10 +1,10 @@
 ---
 title: Pixal3D
 created: 2026-06-04
-updated: 2026-06-04
+updated: '2026-12-31'
 type: concept
 tags: [model, 3d, 3d-vision, computer-vision, image, open-source]
-sources: [raw/articles/tencentarc-pixal3d-huggingface-2026-06-04.md]
+sources: ["raw/articles/tencentarc-pixal3d-huggingface-2026-06-04.md", "raw/articles/thread-anshuc-2138314290339971079.md", "raw/articles/thread-anshuc-2138314292076458440.md"]
 ---
 
 # Pixal3D
@@ -60,3 +60,30 @@ Relative to the broader [[3d-vision]] landscape, Pixal3D is notable for emphasiz
 - [[computer-vision]]
 - [[3d-vision]]
 - [[lyra-2-0]]
+
+## Anshu's on-device humanoid conversion claim (2026-12-30)
+[[anshuc]] says humanoid modeling was too painful with Astra and reports using an on-device 2D-to-3D model named Pixal3D for the Emerald-remaster experiment. [[agent-remaster-swarm-workflow]] preserves the complete statement and surrounding native-Mac/iOS-simulator, Swift/C/ObjC and merge/follow-up lessons. This is a source-attributed device-deployment claim, not independent confirmation that the model-card implementation above runs on an iPhone/Mac or that this is the same revision. No device, weights, backend, quantization, conversion format, commands, API, export contract or performance figure is provided; do not import the card's CUDA-oriented setup or GLB output into his unspecified workflow. [[game-remaster-release-and-asset-provenance]] separates generated humanoids from the creator's supplied Pokémon 3D assets and ROM. ^[raw/articles/thread-anshuc-2138314290339971079.md]
+
+
+Earlier sections above retain their original source attribution: ^[raw/articles/thread-anshuc-2138314290339971079.md]
+
+## Separate workflow-source quality and modeling-scope replies
+Barron asks whether the “pixal3d diffusion model” makes sense only for humanoids; “diffusion” is the questioner's wording, not an independently established architecture/revision for this workflow. Anshu replies that it is good for anything but definitely lower quality than Tripo, Meshy, etc., and that the cartoony rather than photorealistic target made it acceptable. This is his qualitative judgment, not a benchmark or proof those other tools ran in this project. Scam Likely asks what supplied Pokémon 3D/non-human sprites; no answer is returned here. [[agent-remaster-swarm-workflow]] retains the source's original on-device 2D-to-3D claim, and [[game-remaster-release-and-asset-provenance]] keeps the separate GitHub-assets assertion; neither supplies a device/backend/revision/output or non-human pipeline contract. The model-card setup above remains a distinct source, not an inferred mobile deployment recipe. ^[raw/articles/thread-anshuc-2138314292076458440.md]
+
+### Complete selected bodies from the separate workflow export
+Bodies are selected mechanically, with their original internal and terminal newlines; each named speaker owns the claims. ^[raw/articles/thread-anshuc-2138314292076458440.md]
+#### Post 11. Barron Roth (@iamBarronRoth) — https://x.com/iamBarronRoth/status/2138340696914288920 — Wed Dec 30 18:25:25 +0000 2026
+```text
+@anshuc does the pixal3d diffusion model make most sense only for humanoids? Or other types of modeling as well?
+
+```
+#### Post 23. Anshu (@anshuc) — https://x.com/anshuc/status/2138368543427383409 — Wed Dec 30 20:16:04 +0000 2026
+```text
+@iamBarronRoth It's good for anything, though definitely lower quality than Tripo, Meshy, etc. In this case it was fine as I was going for a cartoony art style rather than photorealism
+
+```
+#### Post 31. Scam Likely (@scammed_likely) — https://x.com/scammed_likely/status/2138389188160762242 — Wed Dec 30 21:38:06 +0000 2026
+```text
+@anshuc what did you use for the pokemon 3d or other non-human sprites?
+
+```

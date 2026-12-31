@@ -2,6 +2,61 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2026-12-31] ingest | thread-askKlaus-2138261673022804210
+- Tweet ID: `2138261673022804210`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-30/2026-12-30/thread-askKlaus-2138261673022804210.md`.
+- Classification: substantive local thread; explicitly secondary Reddit relay, with separate audience requests/claims.
+- Raw: `raw/articles/thread-askKlaus-2138261673022804210.md`; full source bytes preserved; SHA-256(source bytes): `5f2d0903433e88a91ea8f3607425ab94317ae91ea2919cb20e1e66c4a6bfaca8`.
+- Typed pages created: `entities/askklaus.md`, `concepts/webgl-scene-reproduction-and-model-roles.md`, `concepts/webgl-scene-playability-and-audience-critique.md`.
+- Typed pages touched: `entities/askklaus.md`, `concepts/webgl-scene-reproduction-and-model-roles.md`, `concepts/webgl-scene-playability-and-audience-critique.md`, `concepts/3d-scene-generation.md`, `concepts/web-photorealism-camera-and-lighting.md`.
+- Summary: Preserved the full 55-post source and explicit not-mine/Reddit secondary attribution. Captured complete source-author, workflow, tool/model/version, numeric, reproduction, playability and critical bodies; kept Suno/Astra audio distinct, all role/FPS/prompt questions unanswered, lexx_aura a reader comparison, and Aimers/Genesis AI separate cases. No implementation, legal conclusion or inspected media inferred.
+- Local-source boundary: local frozen exports only; no Bird/X/API/web, shortened-link resolution, media generation or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes); live frontmatter sources/tags, resolving and typed inbound links, exact technical literals and independent complete-post/section review; unique catalog entries and ingest heading; current live typed-page count 1458 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-31] ingest | thread-anshuc-2138314292076458440
+- Tweet ID: `2138314292076458440`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-30/2026-12-30/thread-anshuc-2138314292076458440.md`.
+- Classification: substantive_local_37_post_workflow_reply_thread_with_repeated_root_and_complete_unique_creator_technical_numeric_critical_bodies.
+- Raw: `raw/articles/thread-anshuc-2138314292076458440.md`; full source bytes preserved; SHA-256(source bytes): `3aff919c3309dcf4a5b237cb850b6fb70e19a011ffb4b3216345e46053a533bb`.
+- Typed pages created: none.
+- Typed pages touched: `entities/anshuc.md`, `concepts/agent-remaster-swarm-workflow.md`, `concepts/agent-remaster-model-and-token-evidence.md`, `concepts/pixal3d.md`, `concepts/game-remaster-release-and-asset-provenance.md`, `concepts/game-remaster-legal-and-distribution-reactions.md`, `concepts/game-remaster-authenticity-and-reproduction.md`, `concepts/game-remaster-game-and-pack-requests.md`, `concepts/agent-swarm.md`, `concepts/graph-engineering.md`.
+- Summary: Source-separated Emerald-remaster workflow evidence preserves inventory/style/compile/merge lessons, priority-versus-age backlog scheduling, TDD/simslim/coverage objections, Pixal3D qualitative scope and Tripo/Meshy comparisons, apparently $7k and Astra/Opus quota exhaustion, unresolved ROM/asset/harness-skill release proposals, authenticity criticism and exact game requests without inferred implementation, legal clearance or verified pricing.
+- Local-source boundary: local frozen exports only; no Bird/X/API/web, shortened-link resolution, media generation or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes); live frontmatter sources/tags, resolving and typed inbound links, exact technical literals and independent complete-post/section review; unique catalog entries and ingest heading; current live typed-page count 1458 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-31] ingest | thread-anshuc-2138314290339971079
+- Tweet ID: `2138314290339971079`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-30/2026-12-30/thread-anshuc-2138314290339971079.md`.
+- Classification: substantive_local_387_post_agent_remaster_emulation_thread_with_complete_creator_technical_critical_numeric_bodies_and_unverified_harness_artifact_release_and_cost_claims.
+- Raw: `raw/articles/thread-anshuc-2138314290339971079.md`; full source bytes preserved; SHA-256(source bytes): `f5bc4926c9631b2866a9c418d6c190cac9e3486839af470e479901acaa7458a1`.
+- Typed pages created: `entities/anshuc.md`, `concepts/agent-remaster-swarm-workflow.md`, `concepts/emulator-memory-to-metal-renderer.md`, `concepts/agent-remaster-model-and-token-evidence.md`, `concepts/emulator-platform-and-porting-requests.md`, `concepts/game-remaster-release-and-asset-provenance.md`, `concepts/game-remaster-legal-and-distribution-reactions.md`, `concepts/game-remaster-authenticity-and-reproduction.md`, `concepts/game-remaster-visual-quality-and-authorship.md`, `concepts/game-remaster-comparisons-and-extension-requests.md`, `concepts/game-remaster-assistant-request-provenance.md`, `concepts/game-remaster-game-and-pack-requests.md`.
+- Typed pages touched: `entities/anshuc.md`, `concepts/agent-remaster-swarm-workflow.md`, `concepts/emulator-memory-to-metal-renderer.md`, `concepts/agent-remaster-model-and-token-evidence.md`, `concepts/emulator-platform-and-porting-requests.md`, `concepts/game-remaster-release-and-asset-provenance.md`, `concepts/game-remaster-legal-and-distribution-reactions.md`, `concepts/game-remaster-authenticity-and-reproduction.md`, `concepts/game-remaster-visual-quality-and-authorship.md`, `concepts/game-remaster-comparisons-and-extension-requests.md`, `concepts/game-remaster-assistant-request-provenance.md`, `concepts/game-remaster-game-and-pack-requests.md`, `concepts/agent-swarm.md`, `concepts/multi-agent-orchestration.md`, `concepts/model-agnostic-agent-harness.md`, `concepts/graph-engineering.md`, `concepts/agent-assisted-3d-animation-and-game-toolkit.md`, `concepts/pixal3d.md`.
+- Summary: Preserved the full frozen Anshu source and its central author, reused mature swarm/orchestration/graph/harness/toolkit/Pixal3D pages, and split complete attributed bodies by workflow domain. Inventory/coverage, exemplar calibration, platform/language/integration bottlenecks, ROM-memory/Metal architecture, device conversion, mixed-model/reset economics, evolving placeholder release and contradictory audience criticism retain exact details and evidence limits. No protected media, external continuation, missing implementation or named product identity was inferred.
+- Local-source boundary: local frozen exports only; no Bird/X/API/web, shortened-link resolution, media generation or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes); live frontmatter sources/tags, resolving and typed inbound links, exact technical literals and independent complete-post/section review; unique catalog entries and ingest heading; current live typed-page count 1458 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-31] ingest | thread-0xProbabillity-2138008877904040354
+- Tweet ID: `2138008877904040354`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-30/2026-12-29/thread-0xProbabillity-2138008877904040354.md`.
+- Classification: substantive_frozen_local_thread_product_launch_with_creator_clarifications_and_critical_beta_feedback.
+- Raw: `raw/articles/thread-0xProbabillity-2138008877904040354.md`; full source bytes preserved; SHA-256(source bytes): `3ecf060a8b527cc6ed080947fb331882d0616c9c62e319206e43dd82121d18e0`.
+- Typed pages created: `concepts/mobile-dashboard-platform-and-beta-access.md`, `concepts/mobile-dashboard-device-and-navigation-feedback.md`, `concepts/mobile-dashboard-value-trust-and-cost-evidence.md`, `entities/0xprobabillity.md`, `entities/glassdash.md`.
+- Typed pages touched: `concepts/mobile-dashboard-platform-and-beta-access.md`, `concepts/mobile-dashboard-device-and-navigation-feedback.md`, `concepts/mobile-dashboard-value-trust-and-cost-evidence.md`, `entities/0xprobabillity.md`, `entities/glassdash.md`, `concepts/user-experience.md`.
+- Summary: Preserved the complete GlassDash launch and reply thread; added author/product entities and source-separated platform/beta, device/navigation and value/trust/cost concepts, and updated the user-experience hub. Claims, criticism, assistant requests and availability tensions remain attributed and unverified.
+- Local-source boundary: local frozen exports only; no Bird/X/API/web, shortened-link resolution, media generation or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes); live frontmatter sources/tags, resolving and typed inbound links, exact technical literals and independent complete-post/section review; unique catalog entries and ingest heading; current live typed-page count 1458 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
+## [2026-12-31] ingest | xarticle-a-golden-age-for-the-living-2137211713187713495
+- Tweet ID: `2137211713187713495`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-30/2026-12-27/xarticle-a-golden-age-for-the-living-2137211713187713495.md`.
+- Classification: substantive local x_article.
+- Raw: `raw/articles/xarticle-a-golden-age-for-the-living-2137211713187713495.md`; full source bytes preserved; SHA-256(source bytes): `8f655ba266e91db747b547ca03b4e5e9c8e7646a2f829364932e60ac16758c0d`.
+- Typed pages created: `entities/satya-nadella.md`, `concepts/human-agency-and-ai-impact.md`.
+- Typed pages touched: `entities/satya-nadella.md`, `concepts/human-agency-and-ai-impact.md`, `concepts/agent-governance-taste-and-public-trust.md`.
+- Summary: Captured Nadella’s complete human-agency essay and all five principles, preserving printing/distribution and outcome analogies, exact agent identity/least-privilege/record/emergency-brake controls, incident-driven institutional learning and cross-border cooperation. Historical examples are attributed to his reading of Palmer; linked five steps, earlier posts, interview and book remain uninspected references.
+- Local-source boundary: local frozen exports only; no Bird/X/API/web, shortened-link resolution, media generation or inferred continuation.
+- Parent final verification: real-newline wrapper, exact payload and SHA-256(source bytes); live frontmatter sources/tags, resolving and typed inbound links, exact technical literals and independent complete-post/section review; unique catalog entries and ingest heading; current live typed-page count 1458 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
 ## [2026-12-30] ingest | thread-joeydhansen-2137641296399667495
 - Tweet ID: `2137641296399667495`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-29/2026-12-28/thread-joeydhansen-2137641296399667495.md`.
 - Classification: raw-only-outside-domain-entertainment-unavailable-media.
@@ -5263,3 +5318,7 @@ ed pre-existing issues.
 - Media: launch benchmark photo 365 vs 1,194 ms; later repository results differ and are retained separately. Two author videos sampled; final multistep frame shows one YETI in Amazon cart, not a purchase or independent live validation. Spoken Reminders command is retained but not visually confirmed. Installed cached Whisper base generated timestamped uncorrected transcripts locally.
 - Navigation: added all three new index entries exactly once; live typed-page count 1398 (entities=648, concepts=717, comparisons=15, queries=18). All five touched typed pages updated: 2026-12-23.
 - Lint: final linter AST parse passed; touched pages clean; 11 unchanged pre-existing global issues (7 orphans, 2 alias-link reports, log frontmatter and 1 unrelated author-field inconsistency), 0 tag issues and 0 new issues. Raw SHA-256s, all 15 retained author texts plus quote, 4 decoded images, 29 critical technical details, source references, resolving links, updated dates, exact index/log entries and typed-page total verified.
+
+## [2026-12-31] query | Nano Banana 3 sprite workflows
+- Quick local lookup; not filed as a new query page. Found [[pixel-barista]] character-sprite module coverage and the detailed [[isometric-pixel-scene-workflow]] cluster. Character module is catalog-level coverage, not a recovered full sprite-generation tutorial; repositories not checked.
+

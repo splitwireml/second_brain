@@ -1,10 +1,10 @@
 ---
 title: "Agent governance, taste and public trust"
 created: "2026-12-20"
-updated: "2026-12-20"
+updated: "2026-12-31"
 type: "concept"
 tags: ["agent", "ai-agent", "security", "product-design", "prediction"]
-sources: ["raw/articles/thread-eladgil-2133665154470683001.md"]
+sources: ["raw/articles/thread-eladgil-2133665154470683001.md", "raw/articles/xarticle-a-golden-age-for-the-living-2137211713187713495.md"]
 ---
 
 # Agent governance, taste and public trust
@@ -14,6 +14,12 @@ Gil distinguishes agent choice among human-friendly tools, things good for human
 His PR objection to 'swarms' favors teams, departments, collaborators or friends. Replies reinforce the controllability distinction, while others question whether optimistic framing addresses displacement, consent, regulatory backlash, concentrated early scientific access or loss of control. Geoffrey Miller's hostile reception is evidence of disagreement, not a representative poll; political and doomsday assertions are likewise attributed opinions.
 
 Karl Mehta's reply is an unverified promotional claim for TrustModelAI's ANS (Agent Name Service), GoDaddy collaboration, Linux Foundation project status, Cisco/Salesforce/Infoblox backing and X.509 TrustCerts carrying TrustScore. These identity and credit-score analogies are not evidence of enforcement efficacy or compatibility. No certificates, protocols or integrations were tested. Related: [[agent-teams]], [[eladgil]], [[ai-security-debt-and-transparency]].
+
+## December 2026: human authority outside the model
+
+In “A Golden Age for the Living” (December 27, 2026), [[satya-nadella]] treats sufficiently capable models and agents as insider risks because important-system access allows mistakes or compromise. He separates the supply of intelligence from authority over it: controls must sit outside the model, with every agent having its own identity, access limited to what the task requires, a human-readable record of what it did, and an emergency brake anyone authorized can pull. This specifies governance requirements, not a demonstrated identity system, permission schema, log format or tested stop mechanism. ^[raw/articles/xarticle-a-golden-age-for-the-living-2137211713187713495.md]
+
+The broader five-principle impact framework and complete essay are in [[human-agency-and-ai-impact]]: shorten invention-to-impact lag, measure outcomes rather than benchmarks alone, keep authority with people, build learning institutions and collaborate across borders. Nadella’s linked external five steps are not included; only his stated incident-to-evaluation/safeguard learning proposal is available. The Renaissance examples are his Palmer-derived analogies, not independently verified history. ^[raw/articles/xarticle-a-golden-age-for-the-living-2137211713187713495.md]
 
 ## Complete source sections — attributed archival text
 

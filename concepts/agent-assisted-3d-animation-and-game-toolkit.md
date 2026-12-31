@@ -1,17 +1,16 @@
 ---
 title: "Agent-Assisted 3D Animation and Game Toolkit"
 created: 2026-12-15
-updated: 2026-12-24
+updated: 2026-12-31
 type: concept
 tags: [3d, 3d-animation, tools, skills, coding, workflow, video, comparison]
-sources: [raw/articles/thread-anstapnever-2131756494874108124.md, raw/articles/thread-azakhary-2132220626429424111.md, raw/articles/xarticle-gpt-63-astra-with-these-20-github-repos-is-a-whole-2134216810031366356.md, raw/articles/thread-de1lymoon-2135112808962404354.md]
+sources: ["raw/articles/thread-anstapnever-2131756494874108124.md", "raw/articles/thread-azakhary-2132220626429424111.md", "raw/articles/xarticle-gpt-63-astra-with-these-20-github-repos-is-a-whole-2134216810031366356.md", "raw/articles/thread-de1lymoon-2135112808962404354.md", "raw/articles/thread-anshuc-2138314290339971079.md"]
 related_entity: [[anstapnever]]
 ---
 
 # Agent-Assisted 3D Animation and Game Toolkit
 ## Scope and reusable distinction
 A source-described selection palette for agent-assisted modeling, animation, games and browser worlds, not one integrated production stack. [[anstapnever]] frames it as `20 GitHub repos` for `GPT-6.3 Astra` and `Codex`; the alleged OpenAI-engineer leak, model identity/availability and tier rankings are unverified source claims. This bounded supplement preserves detail without displacing the separate Carrera and launch-video toolchains in [[code-first-launch-video-production]]. ^[raw/articles/thread-anstapnever-2131756494874108124.md]
-
 Synthesis from the descriptions: asset/model creation, reference/style analysis, reusable skills/prompts, scene composition, rigging, procedural motion, physics and web/AR presentation are different jobs. A skill count is not a renderer or an installed capability; a shared tier does not establish interoperability. `REA Video` is preserved literally, not equated with an existing similarly named product. ^[raw/articles/thread-anstapnever-2131756494874108124.md]
 ## Tier positions
 | Source tier | Entries in original order |
@@ -21,13 +20,10 @@ Synthesis from the descriptions: asset/model creation, reference/style analysis,
 | B | Awesome Astra Prompts, Open 3D Skills, Animation Skills, React Three Fiber |
 | C | Spark, TRELLIS.2, UniRig, Procedural Animals |
 | D | Manim, Rapier, Model Viewer |
-
 The source's entire workflow is `Pick a repo → type your idea → get a 3D world.`; the following complete root retains every literal description and count, including `630`, `79`, `94`, `56` and `200+`. It supplies neither a stage-to-tool assignment nor a tested build. ^[raw/articles/thread-anstapnever-2131756494874108124.md]
 ## Evidence boundaries and replies
 No engineer name, affiliation proof, leak artifact, benchmark method, hands-on test or demonstrated result is supplied. The promised guide is unavailable; all twenty root shortened links and the additional nistal reply link remain unresolved. Repository identity, destination, version, licence, downloads, installation/stack/renderer and model reality cannot be inferred from names. No exact build prompt, commands, configuration, file/asset contracts or complete production procedure is available. ^[raw/articles/thread-anstapnever-2131756494874108124.md]
-
 nistal argues models can work natively or find tools; the creator's reply says repos avoid reinventing Blender. Big Kid Nation asks @grok whether it is true; Jack doubts it; Motion Clerk asks the engineer's name; REXOR asks which tools were actually used. haydar's industry-displacement concern and the praise from AbuAfnaanAI/Nabendu are reactions, not capability evidence. All replies below retain their own attribution rather than becoming creator-endorsed claims. ^[raw/articles/thread-anstapnever-2131756494874108124.md]
-
 The separate [[ai-motion-animation-app-demo-toolkit]], [[playable-web-game-brief]] and [[3d-vision]] pages provide adjacent task context, not recovered instructions. Do not import Carrera's tools, Remotion/HTML/Playwright/ffmpeg workflows or Meshy's Hermes integration into this source. ^[raw/articles/thread-anstapnever-2131756494874108124.md]
 ## Browser-human construction versus tool selection
 [[azakhary]]'s separate [[procedural-browser-character-creation]] thread adds an editable-human method, not another repository tier: earlier image → tripo → astra cleanup was hard to maintain, motivating procedural human parts; a separately claimed full-body-selfie input requires literal `nano banan api key`. Its `GPT-6.3 Astra`, half-of-`500$`-plan and browser Three.js claims remain attributed. Complete creator/technical replies are split by modeling/reproduction, rigging/quality, engine handoffs and release/effort domains. The creator explicitly concedes it is not close to MetaHuman; repository, licence, export, performance and release remain unverified. No tool from the palette above is inferred to have been used. ^[raw/articles/thread-azakhary-2132220626429424111.md]
@@ -198,3 +194,6 @@ All twenty shortened URLs remain unresolved. Repo identity/ownership, licence, r
 
 ## Engine, MCP and asset handoffs (Alex, 2026-12-21)
 [[de1lymoon]] adds a distinct ten-repository Gemini 4 Neon + GPT-6.3 Astra / Antigravity palette, preserved with its complete root and substantive replies in [[agent-game-engine-and-mcp-handoffs]]. The rounded star snapshots sum to 455.6K versus the source’s 455K headline; six demos are claimed but absent. Beginner scope, .tscn/diff and pure-Rust claims, unassigned model roles, prospective opus 5.6 re-run and Tripo/Meshy omissions remain attributed; no integrated build or canonical shortlink destination is inferred. ^[raw/articles/thread-de1lymoon-2135112808962404354.md]
+
+## Emulation, assets and platform iteration (Anshu, 2026-12-30)
+[[anshuc]] adds a distinct unnamed Emerald-emulation graphics experiment, not another repo palette: [[agent-remaster-swarm-workflow]] retains 1500-agent inventory/graph/%-coverage and style-exemplar controls, on-device [[pixal3d]] humanoid conversion, native Mac versus iOS simulator, Swift compile-time/C/ObjC advice and merge-before-review/follow-ups. [[emulator-memory-to-metal-renderer]] separates ROM-memory reading/custom Metal from a full remake; [[game-remaster-release-and-asset-provenance]] bounds own-ROM/GitHub models, personal risk, planned IP exclusions/placeholders and current Mac/iOS limits. [[agent-remaster-model-and-token-evidence]] retains 10B/24-hour, $200/reset and Claude/Gemini Neon roles without a verified harness, model-routing configuration, artifact or portable runtime. ^[raw/articles/thread-anshuc-2138314290339971079.md]

@@ -1,10 +1,10 @@
 ---
 title: Agent Swarm
 created: 2026-05-04
-updated: 2026-07-25
+updated: '2026-12-31'
 type: concept
 tags: [agent, ai-agent, multi-agent, architecture, coordination]
-sources: [raw/articles/thread-defileo-2050656413006053793.md, raw/articles/xarticle-youre-not-slow-youre-single-threaded-a-complete-gu-2059320043478081976.md, raw/articles/xarticle-graph-engineering-how-to-run-1000-ai-agents-in-par-2079899723947712845.md]
+sources: ["raw/articles/thread-defileo-2050656413006053793.md", "raw/articles/xarticle-youre-not-slow-youre-single-threaded-a-complete-gu-2059320043478081976.md", "raw/articles/xarticle-graph-engineering-how-to-run-1000-ai-agents-in-par-2079899723947712845.md", "raw/articles/thread-anshuc-2138314290339971079.md", "raw/articles/thread-anshuc-2138314292076458440.md"]
 related_entity: [[moonshot-ai]]
 ---
 
@@ -65,3 +65,12 @@ Prompts written at the wrong abstraction level cause the “fragile” behavior 
 - [[moonshot-ai]] — publisher of swarm-capable models
 - [[defileo]] — author who first documented the K2.6 swarm architecture in the wiki
 - [[rohit]] — later source emphasizing throughput, memory, and handoff bottlenecks
+
+## Inventory-backed graphics swarm: Anshu's bounded case
+[[anshuc]] reports 1500 Astra agents, 10B tokens and 24 hours for an unnamed Emerald graphics/emulation experiment. [[agent-remaster-swarm-workflow]] preserves the complete creator workflow: region/sprite/move inventory and dependency graph with % coverage; human/Astra Littleroot and first-battle exemplar; on-device [[pixal3d]] for humanoids; native Mac rather than iOS-simulator contention; Swift compile-latency critique/C/ObjC recommendation; merge vaguely-correct compiling work before detailed review, then file follow-ups. This is a throughput/verification tradeoff, not proof of concurrency, complete quality or a general safe merge policy. No graph/harness/runtime/worker trace is supplied. [[agent-remaster-model-and-token-evidence]] separates mixed-model totals, exceptional quota resets and disputed cost claims. ^[raw/articles/thread-anshuc-2138314290339971079.md]
+
+
+Earlier sections above retain their original source attribution: ^[raw/articles/thread-anshuc-2138314290339971079.md]
+
+## Priority-versus-age follow-up scheduling
+[[anshuc]] reports the best of several tried approaches as P0-4 task priorities plus X% of agent slots for highest priority and (100-X)% for oldest tasks to avoid indefinite backlog; Piefayth reports recursive follow-ups and prioritizing/delegating a pile. [[agent-remaster-swarm-workflow]] retains both complete bodies, unanswered 1500-agent/computer/Codex/persistence-mode questions, TDD and simslim counterproposals. No concrete X, scheduler implementation, concurrency trace, stopping rule or measured fairness guarantee is supplied; deferred review remains a source-specific throughput tradeoff, not a universal merge policy. ^[raw/articles/thread-anshuc-2138314292076458440.md]

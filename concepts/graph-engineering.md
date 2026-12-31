@@ -1,10 +1,10 @@
 ---
 title: Graph Engineering
 created: 2026-07-25
-updated: 2026-08-07
+updated: '2026-12-31'
 type: concept
 tags: [agent, ai-agent, multi-agent, orchestration, architecture, agent-systems, workflow, tools]
-sources: [raw/articles/xarticle-graph-engineering-how-to-run-1000-ai-agents-in-par-2079899723947712845.md, raw/articles/github-block-buzz-readme-2026-08-07.md, raw/articles/github-block-buzz-workflow-schema-2026-08-07.md]
+sources: ["raw/articles/xarticle-graph-engineering-how-to-run-1000-ai-agents-in-par-2079899723947712845.md", "raw/articles/github-block-buzz-readme-2026-08-07.md", "raw/articles/github-block-buzz-workflow-schema-2026-08-07.md", "raw/articles/thread-anshuc-2138314290339971079.md", "raw/articles/thread-anshuc-2138314292076458440.md"]
 related_entity: [[0xwast3]]
 ---
 
@@ -48,3 +48,12 @@ The source identifies three recurring breaks: context collapse at large fan-in, 
 - [[0xwast3]]
 - [[buzz]]
 - [[buzz-for-graph-loop-pipelines]]
+
+## Inventory and visible coverage in a remaster swarm
+[[anshuc]] says Astra inventoried every region, sprite and move and made a huge dependency graph so the human could inspect % coverage; he claims this prevented progress misrepresentation. [[agent-remaster-swarm-workflow]] retains that claim plus exemplar-style calibration, shared-iOS-simulator contention, native Mac builds and merge-first/follow-up policy. This adds domain-inventory completeness as a proposed graph-accountability surface, not an inspected graph or proof every sprite/tile/move was correct. The root's 1500 agents/10B tokens/24 hours and reset-dependent mixed-model economics remain separate claims in [[agent-remaster-model-and-token-evidence]]; no node schema, actual coverage denominator or scheduler is supplied. ^[raw/articles/thread-anshuc-2138314290339971079.md]
+
+
+Earlier sections above retain their original source attribution: ^[raw/articles/thread-anshuc-2138314290339971079.md]
+
+## Coverage correctness versus progress and queue age
+The separate [[anshuc]] workflow export adds Clear Inference's report of an audit finding no missing days but 9 other gaps and a question about falsely covered regions; that audit is their own anecdote, not a validation or failure measurement of Anshu's graph. Anshu's separate P0-4, X% highest-priority/(100-X)% oldest-task scheduler proposal addresses follow-up backlog, not dependency correctness or an audited coverage denominator. [[agent-remaster-swarm-workflow]] retains complete bodies and unanswered scope/runtime questions. Earlier no-scheduler wording above refers to the first export; no executable scheduler, selected X, graph schema, fairness proof or test is supplied by this reply either. ^[raw/articles/thread-anshuc-2138314292076458440.md]

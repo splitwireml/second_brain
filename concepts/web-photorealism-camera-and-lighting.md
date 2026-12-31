@@ -1,10 +1,10 @@
 ---
 title: "Web Photorealism: Camera and Lighting"
 created: 2026-12-23
-updated: 2026-12-24
+updated: 2026-12-31
 type: concept
 tags: [3d, rendering, composition, design, evaluation]
-sources: [raw/articles/thread-ty_kra_lab-2134730857613074644.md, raw/articles/thread-pradeepXkapoor-2135257487913910450.md, raw/articles/thread-ThreeRT3D-2134642529807303011.md]
+sources: [raw/articles/thread-ty_kra_lab-2134730857613074644.md, raw/articles/thread-pradeepXkapoor-2135257487913910450.md, raw/articles/thread-ThreeRT3D-2134642529807303011.md, raw/articles/thread-askKlaus-2138261673022804210.md]
 ---
 
 # Web Photorealism: Camera and Lighting
@@ -161,3 +161,9 @@ This was with opus 5.5 by the way. https://t.co/Fuzr0aByed
 [[threert]] introduces [[threert-hybridrenderer]] as an add-on for Three.js r187’s WebGPURenderer using standard materials, with hardware ray tracing for dynamic global illumination, reflections and shadows. [[hybrid-native-and-browser-rendering]] preserves the complete creator technical bodies, custom-shader criticism and reply, and proposed bindless discussion. The key boundary is explicit: browser preview uses standard three.js rasterization; hybrid ray tracing requires the standalone ThreeRT client, “Open in ThreeRT” and a supported device. These are December 20–22, 2026 source claims, not tested runtime or compatibility facts. ^[raw/articles/thread-ThreeRT3D-2134642529807303011.md]
 
 EdinburghRT is described as a walkable Edinburgh’s Royal Mile / Old Town recreation with changing weather and afternoon-to-night lighting. UE5 Lumen/GTA6 is a broad creator analogy, “6.3 Astra” is the creator’s model label, native WebGPU hardware ray queries are claimed, and WebGPU bindless is only proposed; neither current browser hardware-ray-query support nor implemented bindless is established. MIT licensing for the client/renderer is claimed but unverified. No Tykra SDF, Kapoor prompt, Blender or adjacent studio toolchain is inferred for ThreeRT. ^[raw/articles/thread-ThreeRT3D-2134642529807303011.md]
+
+## Separate WebGL relay: requested shader/lighting refinement, not a recipe
+
+In [[askklaus]]'s December 30 secondary relay, the source author explicitly disclaims ownership and points to someone on Reddit through an unresolved shortlink. The relayed opus 5.6/Astra 6.3/no-blender/no-game-engine/just-webGL/five-day/all-code claims do not establish Tykra's SDF/camera/exposure, Kapoor's Three.js or ThreeRT's hybrid lighting. Suno-made sound allegedly remastered by astra is a separate audio claim, not part of the lighting pipeline. ^[raw/articles/thread-askKlaus-2138261673022804210.md]
+
+[[webgl-scene-playability-and-audience-critique]] preserves post 25's complete @lexx_aura video-gen-concept/3D-cutscene comparison and requested **more detailed shaders and lighting**, plus post 26's video-artifact/quality objection. These are attributed reader judgments, not a recovered shader, checked original/reference, measured visual quality or completed refinement pass. [[webgl-scene-reproduction-and-model-roles]] retains unanswered rendered-demo/smoothness and raw-WebGL/FPS-drop questions; none supplies a performance figure or evidence of real-time gameplay. No media was inspected, and no renderer recipe or external source was retrieved. ^[raw/articles/thread-askKlaus-2138261673022804210.md]
