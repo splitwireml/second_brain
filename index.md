@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-31 | Total pages: 1458
+> Last updated: 2027-01-02 | Total pages: 1461
 ## Entities
 <!-- People, programs, organizations, products, models -->
 
@@ -39,6 +39,7 @@
 [[aiishadahir]] — X creator @aiishadahir (H’s mom), with source-attributed Quranic narrative and supplication threads; repentance prayers, spiritual claims and religious references remain unverified.
 [[aisearchio]] — AI Search (@aisearchio), X creator announcing a source-described realtime GF simulator with controllable streaming video and open weights.
 [[aiwithremy]] — AI with Remy (@aiwithremy), author of a source-described Claude six-tool MCP stack for automation, research, scraping, and browser work.
+[[ajian-motion]] — Ajian Motion, source-described 6.5 skeletal-motion generator with Codex/any-AI top-level design, MIT engine/examples claim, 200 examples and bounded root-motion/retargeting evidence.
 [[akshay-pachaar]] — X creator on knowledge graphs, Jev evaluation and Harness² harness refinement, with a separately attributed Opik trace-to-fix-to-regression-test claim.
 [[alejandro-sanchez]] — Pushscroll founder/operator documenting a $0-budget organic short-form video path for a source-claimed $1M+ screen-time app.
 [[alessandro]] — title: Alessandro
@@ -196,7 +197,7 @@
 [[dra]] — Dra (@draprints), X creator/operator documenting funding-triggered LinkedIn and email outbound systems for B2B businesses.
 [[dspy]] — title: DSPy
 [[dsqjaffa]] — jaffa (@dsqjaffa), source author of Jev/Virlo research and a nine-prompt Claude content-marketing guide with exact task contracts and evidence boundaries.
-[[dycwjb5992363]] — TY (@dycwjb5992363), author of a 0.56s procedural-animation announcement with small-AI direction and future open-source claims; implementation and quality unverified.
+[[dycwjb5992363]] — TY (@dycwjb5992363), source author of an earlier unnamed 0.56s announcement and a separate explicitly named Ajian Motion 6.5 update; release, quality and integration claims remain attributed.
 [[ecom-amin]] — Amin (@eCom_Amin), an e-commerce operator documenting AI advertorial workflows for Google Ads.
 [[ecomrads-mcp]] — source-described MCP connector for Claude-driven video generation; availability and routing unverified.
 [[eden]] — source-described creator research and semantic knowledge-library platform by Dan Koe.
@@ -926,6 +927,8 @@
 [[moe-topk-calibration-reproduction-evidence]] — MoE calibration reproduction evidence: Basalt/Spark anecdotes versus corrected CUDA/RTX 5090 LiveBench results, full high/xhigh timings and necessarily-long-output boundary.
 [[moe-topk-calibration-routing-evidence]] — MoE calibration routing evidence: full Chinese root, original-top-eight denominator correction, claimed paper origin, source-specific interfaces and unverified memory/portability speculation.
 [[moe-topk-norm-calibration]] — Shared MoE top-k calibration method with separately attributed SGLang interfaces, coefficient/denominator correction, root metrics and conflicting reproduction evidence.
+[[motion-generator-design-and-release-evidence]] — Complete Ajian Motion creator bodies: 6.5/MIT/200 examples, skeletal previews, AI top-level design, calibration, 30-minute and scale claims, uncertain combiner push, retargeting and release caveats.
+[[motion-transition-retargeting-and-adoption-evidence]] — Complete motion-transition/custom-rig/Unity-1168/godot/HY-montion and numeric/critical/adoption evidence, with bounded @bot/@grok requests and missing-head joke.
 [[motion-website-service-playbook]] — source-described productized motion-website workflow using Higgsfield MCP, Claude/Claude Code, reusable skills, and niche-specific reskinning.
 [[multi-agent-orchestration]] — Multi-agent coordination across gated handoffs, fleets and continuous routers, plus a source-bounded inventory/style-calibrated game swarm with contrasting deferred-review policy.
 [[multilingual-faceless-product-arbitrage]] — AI-assisted expansion of faceless digital products into underserved language markets with native review, local pricing, and local operators.
@@ -957,7 +960,7 @@
 [[pixel-scene-greybox-and-style]] — Complete stages 0–1: V6.0 Three.js 7-pass/six-export-group discrepancy, Depth16/navigation/scale and storybook or woodland C0 pilot approval with exact parameters.
 [[pixel-scene-quality-and-feedback]] — Complete creator follow-ups and technical/critical replies: 1-2 tuning rounds, optional 128-color claim, model instability, pixel/vector questions, Witchbrook boundary and unanswered transparency-edge concern.
 [[playable-web-game-brief]] — Source-separated browser-game briefs and full linked polish glossary, with artifact-runtime/hosting reaction evidence kept separate from game identity, implementation and verified play.
-[[pose-corrected-motion-generation]] — GoGuMa pose-correction and TY procedural-animation evidence, with a separately linked unnamed anatomical MoCap project whose access, accuracy and release claims remain unverified.
+[[pose-corrected-motion-generation]] — Source-separated GoGuMa pose-correction, TY unnamed procedural/Ajian Motion 6.5 generation and anatomical MoCap evidence, with linked complete creator/transition/retargeting evidence.
 [[prediction-market-calibration-bot]] — Prediction-market estimator pattern: Beta-Binomial shrinkage, priors, credible intervals, hierarchical buckets, and Brier/log-loss calibration before sizing trades.
 [[procedural-3d-render-inspect-loop]] — Source-separated render/inspect workflow hub with independent OpenCV observation and linked Korean visual-inspection tutorial, fixed-comparison/held-out gates and attributed unverified accuracy claims.
 [[procedural-3d-scene-direction-prompts]] — Source-separated 3D direction briefs: full physical/time-budget prompts, asset-backed Koenji interactions and four complete Turkish giant prompts culminating in a timed 10-second shot; implementation and output claims bounded.
@@ -1015,6 +1018,7 @@
 [[xarticle-httpstcooyx7sflxbj-2074526361159626959]] — Export-failure placeholder for a Shubham Saboo X article whose local bookmark export retained only metadata and a t.co shortlink.
 
 ## Comparisons
+
 
 
 

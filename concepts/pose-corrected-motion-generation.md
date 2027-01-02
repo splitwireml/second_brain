@@ -1,10 +1,10 @@
 ---
 title: "Pose-Corrected Motion Generation"
 created: 2026-12-23
-updated: 2026-12-29
+updated: 2027-01-02
 type: concept
 tags: [workflow, generation, image-generation, prompt-engineering, video, evaluation]
-sources: [raw/articles/thread-Goguma_93-2134756083113844916.md, raw/articles/thread-dycwjb5992363-2134961447348408569.md, raw/articles/thread-menrva33-2137319759200895113.md]
+sources: [raw/articles/thread-Goguma_93-2134756083113844916.md, raw/articles/thread-dycwjb5992363-2134961447348408569.md, raw/articles/thread-menrva33-2137319759200895113.md, raw/articles/thread-dycwjb5992363-2138961160070390031.md]
 ---
 
 # Pose-Corrected Motion Generation
@@ -82,6 +82,16 @@ Open-sourcing it soon. 🚀 https://t.co/sfkeoRuwz6
 ## Separate anatomical motion-capture evidence
 
 [[menrva33]] claims an unnamed anatomy project has real-time MoCap for individual animations, skin/skeleton/joint angles, MCP and Agent Skill surfaces, and educational use. [[anatomical-motion-capture-evidence]] retains the complete surviving post, its 1211-bookmark and credit/accuracy claims, future female-anatomy scope, open-source assertion and sport-scientist invitation with explicit evidence gates. These are unverified claims, not another stage or implementation of GoGuMa's image-reference pipeline or TY's procedural-animation system; no shared model, capture method, interface or accuracy measurement is supplied. Thread expansion timed out after 120 seconds. ^[raw/articles/thread-menrva33-2137319759200895113.md]
+
+## Ajian Motion 6.5: separate named generator and integration evidence
+
+In the **January 1, 2027** source, [[dycwjb5992363]] explicitly names [[ajian-motion]], describes skeletal-motion generation directed through **Codex**, and announces **6.5**, **200 example clips** and an **MIT License** claim for engine and examples. The preview may use a different character; TY says the demo model is unchanged but quality improved. AI's role is top-level motion design; the creator's Claude/any-AI assertion is not a verified adapter. This named source neither establishes identity with TY's earlier unnamed 0.56s demo nor adds a stage to GoGuMa's pose-correction or Marco's MoCap pipeline. ^[raw/articles/thread-dycwjb5992363-2138961160070390031.md]
+
+Treat motion generation, preview appearance, retargeting, engine import and transition correctness as separate acceptance contracts. TY says custom-rig retargeting is simple and someone tested it; asked about root-motion chaining, foot sliding and hip snaps, TY cites local tests and a combiner but is unsure it was pushed. The Unity per-frame bone-reset anecdote reports another person's dragon sinking despite **1168 green tests**, not an Ajian Motion reproduction. A **godot** leg/ankle complaint and planned trial do not prove Godot support. ^[raw/articles/thread-dycwjb5992363-2138961160070390031.md]
+
+The product is a generator, not merely an animation bundle: TY says 200 examples took **30 minutes**, suggests **500/1000/10000** are possible, mentions object pickup beyond locomotion, and says calibration effort limited example count. These are attributed claims, not benchmarks or export guarantees. **HY-montion** is an unanswered comparison whose creator says they are unfamiliar; **@bot/@grok** requests supply no assistant result or 2D support. The missing-head joke is unfinished character art, not a headless API. ^[raw/articles/thread-dycwjb5992363-2138961160070390031.md]
+
+[[motion-generator-design-and-release-evidence]] mechanically preserves complete substantive creator wording, and [[motion-transition-retargeting-and-adoption-evidence]] preserves the technical, critical, numeric, platform, assistant-request and adoption evidence. No repository, installation, configuration, command, file format, skeleton mapping, license text, media or external destination was fetched or inferred. ^[raw/articles/thread-dycwjb5992363-2138961160070390031.md]
 
 ## Related
 

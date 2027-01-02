@@ -2,6 +2,17 @@
 
 > Chronological record of all wiki actions. Append-only.
 
+## [2027-01-02] ingest | thread-dycwjb5992363-2138961160070390031
+- Tweet ID: `2138961160070390031`; source file: `/Users/mali/Development/x-bookmarks/data/run-2027-01-01/2027-01-01/thread-dycwjb5992363-2138961160070390031.md`.
+- Classification: substantive_local_x_thread; frozen 92-post local thread with creator, technical, numeric and critical replies.
+- Raw: `raw/articles/thread-dycwjb5992363-2138961160070390031.md`; complete 23534-byte source payload preserved; SHA-256(source bytes): `f5ab37ae1496e76f5bbeec0bb68d90dacb20e510ddeeefbb0edde9fb9bbec4d5`.
+- Typed pages created: `entities/ajian-motion.md`, `concepts/motion-generator-design-and-release-evidence.md`, `concepts/motion-transition-retargeting-and-adoption-evidence.md`.
+- Typed pages touched: `entities/ajian-motion.md`, `concepts/motion-generator-design-and-release-evidence.md`, `concepts/motion-transition-retargeting-and-adoption-evidence.md`, `entities/dycwjb5992363.md`, `concepts/pose-corrected-motion-generation.md`.
+- Summary: Preserved the complete frozen Ajian Motion thread and selected complete English/Chinese creator, technical, critical, numeric and assistant-request bodies. Named 6.5 generator, Codex/Claude/any-AI top-level design, MIT engine/examples assertion, 200-example framing, calibration and 30-minute/500/1000/10000 claims remain source-attributed. Retargeting assurances and object pickup are distinct from unverified custom-rig/engine contracts; tentative combiner publication, Unity per-frame bone reset and 1168-tests anecdote, godot trial intention, unanswered HY-montion comparison, authenticity criticism, assistant requests and unfinished-head joke retain their evidence boundaries. Earlier unnamed 0.56s, GoGuMa and anatomical implementations remain separate.
+- Local-source boundary: frozen local files only; no Bird/X/API/web, shortened-link resolution, source execution or inferred continuation.
+- Parent final verification: real-newline wrapper, byte-identical payload and SHA-256(source bytes); live YAML sources/taxonomy, resolving links and typed inbound links; 92 exact technical literals, independent 92-post review and 51 complete bodies; one catalog entry per touched slug and one exact ingest heading; current live typed-page count 1461 matches index.md.
+- Lint: AST parse passed; touched files clean; 11 unrelated pre-existing global findings, exact same issue set as parent baseline (linter exit 0).
+
 ## [2026-12-31] ingest | thread-askKlaus-2138261673022804210
 - Tweet ID: `2138261673022804210`; source file: `/Users/mali/Development/x-bookmarks/data/run-2026-12-30/2026-12-30/thread-askKlaus-2138261673022804210.md`.
 - Classification: substantive local thread; explicitly secondary Reddit relay, with separate audience requests/claims.
